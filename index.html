@@ -24,10 +24,21 @@ select{font:800 19px system-ui;color:inherit;min-width:94px;min-height:44px;back
 .board{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px auto}
 .board div{margin:0;min-height:62px}.board .active{background:#bc9aff;box-shadow:0 3px #241831}
 @media(max-height:680px){.board div,label{min-height:44px;padding:5px 10px}.board{margin:12px auto}section{padding:6px 0}}
+
+.board{grid-template-columns:repeat(2,minmax(0,1fr))}
+.board div{gap:6px;overflow-wrap:anywhere;text-align:left}
+.board b{flex:none}
+section{overflow-wrap:anywhere}
+.aliases{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.aliases input{width:100%;min-width:0;background:#fffaf0;color:inherit;border:2px solid;border-radius:12px;padding:10px;font:700 16px system-ui;min-height:46px}
+.aliases input:disabled{display:none}
+.plain{background:transparent;box-shadow:none;border:0;text-decoration:underline;font-size:15px;min-height:44px}
+#warning{color:#982d1d;font-weight:bold}
+@media(max-height:700px){footer{gap:9px}section p{margin:10px auto;font-size:16px}}
 </style>
 <main><header><button type="button" class="logo" aria-label="KRACH! – Zum Hauptmenü" onclick="goHome()"><b>KRACH<em>!</em></b></button><button aria-label="Spielregeln" onclick="showRules()">?</button></header><section></section><footer></footer></main>
 <dialog id="leave"><h2>Spiel beenden?</h2><p>Der Punktestand geht dabei verloren.</p><button class="go" onclick="this.closest('dialog').close()">Weiterspielen</button><button onclick="this.closest('dialog').close();goHome(true)">Zum Hauptmenü</button></dialog>
-<dialog id="rules" aria-labelledby="how"><h2 id="how">So geht’s</h2><p>Mach das Geräusch ohne Wörter oder Gesten vor. Alle anderen raten. Bei längeren Karten reicht die richtige Idee.</p><p><strong>Teamspiel</strong>Nur das eigene Team rät. Pro Runde hat jedes Team einen Versuch. Ein Treffer zählt einen Punkt, Passen gibt keinen Punkt. Wer am Ende die meisten Punkte hat, gewinnt.</p><p><strong>Freies Spiel · Überspringen</strong>Du bleibst dran und bekommst eine neue Karte.</p><p><strong>Handy weitergeben</strong>Die Karte verschwindet. Gib das Handy weiter. Die nächste Person deckt selbst auf.</p><p>Der Browser merkt sich auf diesem Gerät auch übersprungene Karten. Nach 1.500 Karten wird neu gemischt.</p><button class="go" onclick="rules.close()">Verstanden</button><button onclick="goHome()">Zum Hauptmenü</button></dialog>
+<dialog id="rules" aria-labelledby="how"><h2 id="how">So geht’s</h2><p>Mach das Geräusch ohne Wörter oder Gesten vor. Alle anderen raten. Bei längeren Karten reicht die richtige Idee.</p><p><strong>Teamspiel</strong>Nur das eigene Team rät. Pro Runde hat jedes Team einen Versuch. Ein Treffer zählt einen Punkt, Passen gibt keinen Punkt. Vor dem nächsten Aufdecken und im Endstand könnt ihr die letzte Wertung korrigieren. Wer die meisten Punkte hat, gewinnt.</p><p><strong>Freies Spiel · Überspringen</strong>Du bleibst dran und bekommst eine neue Karte. Mit „Zur vorigen Karte“ kannst du den letzten Sprung rückgängig machen.</p><p><strong>Handy weitergeben</strong>Die Karte verschwindet. Gib das Handy weiter. Die nächste Person deckt selbst auf.</p><p>Der Browser merkt sich auf diesem Gerät auch übersprungene Karten. Nach 1.500 Karten wird neu gemischt.</p><button class="go" onclick="rules.close()">Verstanden</button><button onclick="goHome()">Zum Hauptmenü</button></dialog>
 <script>
 const body=document.querySelector('section'),foot=document.querySelector('footer')
 const art=`<svg viewBox="0 0 340 245" aria-hidden="true"><g stroke="#241831" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
@@ -265,12 +276,27 @@ function pick(){
  draw('open')
 }
 let game=null
-const names=['Blitz','Echo','Bass','Funk']
+const defaults=['Blitz','Echo','Bass','Funk']
+let previous=-1
+function safeName(value){
+ return value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+}
+function teamNames(){
+ return game.scores.map((_,i)=>safeName(game.labels?.[i]||defaults[i]))
+}
+function correction(){
+ if(!game.turn||typeof game.hit!=='boolean')return ''
+ const i=(game.turn-1)%game.scores.length
+ return action('correct',teamNames()[i]+(game.hit?' · Treffer zurücknehmen':' · Treffer nachtragen'),'plain')
+}
+function showInputs(n){
+ body.querySelectorAll('input').forEach((input,i)=>input.disabled=i>=n)
+}
 const action=(id,label,style='go')=>'<button data-act="'+id+'" class="'+style+'">'+label+'</button>'
 function saveView(){
  try{
   if(mode==='home'||mode==='setup')sessionStorage.removeItem(sessionKey)
-  else sessionStorage.setItem(sessionKey,JSON.stringify({id:current,view:mode==='open'?'hidden':mode,game}))
+  else sessionStorage.setItem(sessionKey,JSON.stringify({id:current,previous,view:mode==='open'?'hidden':mode,game}))
  }catch{try{sessionStorage.removeItem(sessionKey)}catch{}}
 }
 function display(html,buttons){
@@ -280,25 +306,30 @@ function display(html,buttons){
  window.scrollTo(0,0)
 }
 function board(){
+ const names=teamNames()
  const best=Math.max(...game.scores)
  return '<div class="board">'+game.scores.map((n,i)=>'<div class="'+((mode==='result'?n===best:i===game.turn%game.scores.length)?'active':'')+'">'+names[i]+' <b>'+n+'</b></div>').join('')+'</div>'
 }
 function draw(view){
  mode=view
+ const names=game?teamNames():defaults
  if(view==='home')return display(art+'<h1>KRACH!</h1><p>Mach ein Geräusch. Wer errät es?</p>',action('free','Freies Spiel')+action('setup','Teamspiel','purple'))
  if(view==='setup'){
   const select=(title,opts)=>'<label>'+title+'<select>'+opts.map(n=>'<option>'+n+'</option>').join('')+'</select></label>'
-  return display('<strong>Teamspiel</strong><h2>Wer spielt mit?</h2><p>Bildet Teams mit je mindestens zwei Personen. Nur das eigene Team rät.</p>'+select('Teams',[2,3,4])+select('Runden',[3,5,7])+'<p>Eine Karte pro Team und Runde. Jeder Treffer bringt einen Punkt.</p>',action('start','Teams anzeigen')+action('home','Zurück','skip'))
+  const inputs=defaults.map((name,i)=>'<input maxlength="14" autocomplete="off" aria-label="Name für Team '+(i+1)+'" placeholder="'+name+'" '+(i>=2?'disabled':'')+'>').join('')
+  display('<strong>Teamspiel</strong><h2>Wer spielt mit?</h2><p>Mindestens zwei Personen je Team. Nur das eigene Team rät.</p>'+select('Teams',[2,3,4])+select('Runden',[3,5,7])+'<small>Teamnamen · optional</small><div class="aliases">'+inputs+'</div><div role="alert" id="warning"></div><p>Eine Karte pro Team und Runde. Jeder Treffer bringt einen Punkt.</p>',action('start','Teams anzeigen')+action('home','Zurück','skip'))
+  body.querySelectorAll('select')[0].onchange=e=>showInputs(Number(e.target.value))
+  return
  }
  if(view==='result'){
   const leaders=names.filter((_,i)=>game.scores[i]===Math.max(...game.scores))
-  return display('<strong>Endstand</strong><h2>'+(leaders.length===1?'Team '+leaders[0]+' gewinnt!':'Gleichstand!')+'</h2>'+board()+'<p>'+(leaders.length===1?'Starker Auftritt!':'Gemeinsam vorn · '+leaders.join(' & '))+'</p>',action('again','Revanche')+action('home','Hauptmenü','skip'))
+  return display('<strong>Endstand</strong><h2>'+(leaders.length===1?'Team '+leaders[0]+' gewinnt!':'Gleichstand!')+'</h2>'+board()+'<p>'+(leaders.length===1?'Starker Auftritt!':'Gemeinsam vorn · '+leaders.join(' & '))+'</p>',action('again','Revanche')+action('home','Hauptmenü','skip')+correction())
  }
  const team=game?'Team '+names[game.turn%game.scores.length]:''
  const title=game?'<strong>Runde '+(1+Math.floor(game.turn/game.scores.length))+' / '+game.rounds+'</strong>':''
- if(view==='open')return display(title+'<article><strong>'+(team||'Nur für dich')+'</strong><h2>'+words[current]+'</h2></article><p>'+(game?'Mach das Geräusch für dein Team vor.':'Mach das Geräusch vor. Die anderen raten.')+'</p>',game?action('hit','Erraten · +1')+action('miss','Passen · 0 Punkte','skip'):action('pass','Handy weitergeben')+action('skip','Überspringen','skip'))
+ if(view==='open')return display(title+'<article><strong>'+(team||'Nur für dich')+'</strong><h2>'+words[current]+'</h2></article><p>'+(game?'Mach das Geräusch für dein Team vor.':'Mach das Geräusch vor. Die anderen raten.')+'</p>',game?action('hit','Erraten · +1')+action('miss','Passen · 0 Punkte','skip'):action('pass','Handy weitergeben')+action('skip','Überspringen','skip')+(valid(previous)?action('undo','Zur vorigen Karte','plain'):''))
  if(view==='hidden')return display(title+'<h2>Karte verdeckt</h2><p>'+(team||'Du')+' '+(game?'ist':'bist')+' noch dran.</p>',action('show','Wieder anzeigen'))
- if(game)return display(title+'<h2>'+team+'</h2>'+board()+'<p>'+(game.turn?'Handy an '+team+' weitergeben.':'Teilt euch auf die angezeigten Teams auf. '+team+' beginnt.')+' Wechselt euch beim Vormachen ab.</p>',action('card','Karte aufdecken'))
+ if(game)return display(title+'<h2>'+team+'</h2>'+board()+'<p>'+(game.turn?'Handy an '+team+' weitergeben.':'Teilt euch auf die angezeigten Teams auf. '+team+' beginnt.')+' Wechselt euch beim Vormachen ab.</p>',action('card','Karte aufdecken')+correction())
  display(art+'<h2>Du bist dran!</h2><p>Halte das Handy so, dass nur du die Karte siehst.</p>',action('card','Karte aufdecken'))
 }
 function play(id){
@@ -306,19 +337,36 @@ function play(id){
   case 'setup':draw('setup');break
   case 'start':{
    const [count,rounds]=Array.from(body.querySelectorAll('select'),s=>Number(s.value))
-   game={scores:Array(count).fill(0),rounds,turn:0}
+   const inputs=body.querySelectorAll('input')
+   const labels=defaults.slice(0,count).map((name,i)=>inputs[i]?.value?.trim()||name)
+   if(new Set(labels.map(n=>n.toLowerCase())).size<count){
+    document.getElementById('warning').textContent='Bitte wählt unterschiedliche Teamnamen.'
+    return
+   }
+   game={scores:Array(count).fill(0),rounds,turn:0,labels}
    draw('pass');break
   }
-  case 'again':game.turn=0;game.scores.fill(0);current=-1;draw('pass');break
+  case 'correct':{
+   if(!game?.turn||!['pass','result'].includes(mode)||typeof game.hit!=='boolean')return
+   game.scores[(game.turn-1)%game.scores.length]+=game.hit?-1:1
+   game.hit=!game.hit
+   draw(mode);break
+  }
+  case 'again':delete game.hit;game.turn=0;game.scores.fill(0);current=-1;draw('pass');break
   case 'hit':case 'miss':
    if(mode!=='open'||!game)return
-   if(id==='hit')game.scores[game.turn%game.scores.length]++
+   game.hit=id==='hit'
+   if(game.hit)game.scores[game.turn%game.scores.length]++
    current=-1
    draw(++game.turn===game.rounds*game.scores.length?'result':'pass');break
   case 'home':goHome();break
-  case 'pass':draw('pass');break
+  case 'pass':previous=-1;draw('pass');break
   case 'show':draw('open');break
-  case 'free':case 'card':case 'skip':pick();break
+  case 'undo':
+   if(!game&&mode==='open'&&valid(previous)){current=previous;previous=-1;draw('open')}
+   break
+  case 'skip':previous=current;pick();break
+  case 'free':case 'card':previous=-1;pick();break
  }
 }
 foot.addEventListener('click',event=>{
@@ -335,6 +383,7 @@ function goHome(force=false){
   return
  }
  game=null
+ previous=-1
  current=-1
  draw('home')
 }
@@ -352,11 +401,13 @@ function init(){
   if(g&&Array.isArray(g.scores)&&[2,3,4].includes(g.scores.length)&&[3,5,7].includes(g.rounds)&&Number.isInteger(g.turn)&&g.turn>=0&&g.scores.every(n=>Number.isInteger(n)&&n>=0&&n<=g.rounds)){
    const end=g.scores.length*g.rounds
    if((data.view==='result'&&g.turn===end)||(g.turn<end&&(data.view==='pass'||(data.view==='hidden'&&valid(data.id))))){
+    if(!Array.isArray(g.labels)||g.labels.length!==g.scores.length||!g.labels.every(n=>typeof n==='string'&&n.length<=14))delete g.labels
     game=g;current=data.view==='hidden'?data.id:-1
     return draw(data.view)
    }
   }
   if(data&&!g&&valid(data.id)&&['pass','hidden'].includes(data.view)){
+   previous=data.view==='hidden'&&valid(data.previous)?data.previous:-1
    current=data.id
    return draw(data.view)
   }

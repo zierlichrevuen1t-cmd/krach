@@ -15,4 +15,10 @@ Die unveränderte frühere Fassung liegt in original.html.
 
 Mit Node.js im Projektordner `node test.cjs` ausführen. Die Tests prüfen alle Kombinationen von Teamzahl und Rundenzahl, Siege, Gleichstände, Kartenwechsel, Neuladen und Revanchen.
 
-[Jetzt spielen](https://krach-solo-8k3p.tealbroom64.chatgpt.site/?v=10)
+## Korrekturen beim Spielen
+
+Im freien Spiel holt „Zur vorigen Karte“ die zuletzt übersprungene Karte zurück, solange das Handy noch nicht weitergegeben wurde.
+
+Im Teamspiel könnt ihr eigene Namen eintragen oder die Vorschläge übernehmen. Vor dem Aufdecken der nächsten Karte und am Spielende lässt sich der letzte Treffer zurücknehmen oder nachtragen. Das Ergebnis wird sofort neu berechnet.
+
+[Jetzt spielen](https://krach-solo-8k3p.tealbroom64.chatgpt.site/?v=11)
