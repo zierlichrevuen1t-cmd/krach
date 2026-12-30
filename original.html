@@ -1,0 +1,340 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fff6de"><title>Krach! • Geräusche raten</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff6de;color:#241831;font:17px system-ui,sans-serif;text-align:center}main{max-width:460px;margin:auto;padding: max(16px,env(safe-area-inset-top)) 22px max(24px,env(safe-area-inset-bottom));min-height:100svh;display:flex;flex-direction:column}header,nav{display:flex;align-items:center;justify-content:space-between}button{font:800 18px system-ui;color:inherit;cursor:pointer;background:#fffaf0;border:2.5px solid;border-radius:17px;box-shadow:0 4px #241831;min-height:56px;padding:10px;width:100%;touch-action:manipulation}button:active{transform:translateY(3px);box-shadow:none}header button{width:44px;min-height:44px;padding:0;border-radius:50%;box-shadow:0 2px;font-size:21px}b,h1,h2{font-family:Arial,sans-serif;font-weight:1000;letter-spacing:-.06em}b{font-size:27px;transform:rotate(-5deg)}em{color:#f65137}section{margin:auto 0;padding:16px 0}h1{font-size:clamp(72px,20vw,96px);margin:0;transform:rotate(-5deg);line-height:1;text-shadow:3px 4px #bc9aff;-webkit-text-stroke:2px}h2{font-size:42px;margin:12px 0;line-height:1.04}p{line-height:1.45;margin:16px auto;max-width:340px}small,strong{display:block;font-size:14px;font-weight:750}strong{letter-spacing:.1em;text-transform:uppercase}small{margin-top:16px}footer{display:grid;gap:14px}.go{background:#ff714f;font-size:21px;min-height:62px}svg{display:block;margin:auto;width:100%;height:clamp(155px,32svh,310px)}.mini{height:clamp(100px,21svh,190px)}nav{gap:7px;margin:12px 0 20px}i{height:10px;border:2px solid;border-radius:6px;flex:1;background:#fff}.on{background:#b18bff}.play{background:#bda0ff;width:auto;min-width:175px;margin:8px 0 16px}.yes{background:#aff396}.no{background:#ff9883}button:disabled{opacity:1;color:inherit}dialog{border:3px solid;border-radius:24px;width:min(90%,400px);background:#fff6de;color:inherit;padding:22px}dialog::backdrop{background:#23152c88}dialog button{margin:8px 0}.beat{animation:bop .24s ease infinite alternate}@keyframes bop{to{transform:rotate(4deg) scale(1.05)}}@media(prefers-reduced-motion:reduce){.beat{animation:none}}@media(max-height:650px){section{padding:9px 0}p{margin:10px auto}footer{gap:10px}h2{font-size:34px}}
+
+.count{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:12px}.count button{width:55px;font-size:26px}.count output{font-size:32px;font-weight:900;min-width:50px}button:disabled{opacity:.45}article{background:#c9aeff;border:3px solid;border-radius:26px;box-shadow:0 6px;padding:30px 12px;margin:24px 0;transform:rotate(-2deg)}article h2{overflow-wrap:anywhere;hyphens:auto;font-size:clamp(29px,8vw,40px)}.plus{font-size:32px;font-weight:900}section>svg{max-height:27svh}h1{font-size:clamp(60px,19vw,84px)}
+
+html{-webkit-text-size-adjust:100%}h2{overflow-wrap:anywhere}button{font-family:system-ui,sans-serif}
+@media(max-height:710px){section>svg{max-height:21svh}h2{font-size:34px}article{padding:16px 10px;margin:16px 0}}
+@media(max-height:610px){main{padding: max(8px,env(safe-area-inset-top)) 16px max(12px,env(safe-area-inset-bottom))}section>svg{max-height:17svh}h1{font-size:52px}p{font-size:16px;line-height:1.3}article h2{margin:6px 0;font-size:26px}strong{letter-spacing:.04em}}
+@media(orientation:landscape) and (max-height:520px) and (min-width:560px){
+main{display:grid;max-width:900px;grid-template-columns:58% 42%;grid-template-rows:auto 1fr;align-items:center;padding:8px max(18px,env(safe-area-inset-left),env(safe-area-inset-right)) 12px}
+header{grid-column:span 2}section{padding:4px 12px}footer{padding:0 10px}section>svg{display:none}h2{font-size:30px}article{padding:6px;margin:8px 0}article h2{font-size:23px}p{margin:8px auto}.plus{font-size:20px}}
+header .logo{width:auto;border:0;background:transparent;box-shadow:none;border-radius:6px;display:flex;align-items:center}
+.logo b{display:block}
+article h2{line-height:1.13;text-wrap:balance;font-size:clamp(26px,7.5vw,36px)}
+@media(max-height:610px){article h2{font-size:25px}}
+@media(orientation:landscape) and (max-height:520px){article h2{font-size:22px}}
+.skip{background:transparent;box-shadow:none;border:2px solid #241831;min-height:50px;font-size:17px}
+@media(max-height:610px){footer{gap:10px}.go{min-height:56px}}
+dialog p{font-size:16px}
+</style>
+<main><header><button type="button" class="logo" aria-label="KRACH! – Zum Hauptmenü" onclick="goHome()"><b>KRACH<em>!</em></b></button><button aria-label="Spielregeln" onclick="showRules()">?</button></header><section></section><footer></footer></main>
+<dialog id="rules" aria-labelledby="how"><h2 id="how">So geht’s</h2><p>Mach das Geräusch ohne Wörter oder Gesten vor. Alle anderen raten. Bei längeren Karten reicht die richtige Idee.</p><p><strong>Überspringen</strong>Du bleibst dran und bekommst eine neue Karte.</p><p><strong>Handy weitergeben</strong>Die Karte verschwindet. Gib das Handy weiter. Die nächste Person deckt selbst auf.</p><p>Der Browser merkt sich auf diesem Gerät auch übersprungene Karten. Nach 1.500 Karten wird neu gemischt.</p><button class="go" onclick="rules.close()">Verstanden</button><button onclick="goHome()">Zum Hauptmenü</button></dialog>
+<script>
+const body=document.querySelector('section'),foot=document.querySelector('footer')
+const art=`<svg viewBox="0 0 340 245" aria-hidden="true"><g stroke="#241831" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="169" cy="225" rx="97" ry="7" fill="#241831" stroke="none"/>
+<path fill="none" stroke-width="10" d="M137 168l-5 41m64-41 9 40M110 109Q58 98 56 152m177-60q45 12 49 52"/>
+<path fill="#fffdf3" d="M57 139q-19-3-21 17t17 19q17-1 14-18 10 5 10-5t-20-13M282 132q19-3 21 17t-17 19q-17-1-14-18-10 5-10-5t20-13"/>
+<path fill="#ff714f" d="M141 201q-10-12-29-3-23 6-16 22h48zM196 201q10-12 29-3 23 6 16 22h-48z"/>
+<g transform="rotate(-9 170 110)"><rect x="98" y="23" width="151" height="164" rx="25" fill="#8151d8"/><rect x="89" y="17" width="146" height="164" rx="25" fill="#bb97ff"/>
+<circle cx="162" cy="119" r="52" fill="#241831"/><circle cx="162" cy="119" r="40" fill="#ff7655"/><path d="M141 112q20 16 42 0-5 44-32 24z" fill="#241831"/><path d="M154 133q9-10 18-3-6 10-18 3" fill="#ffb5cc" stroke="none"/>
+<g fill="#241831"><ellipse cx="142" cy="46" rx="7" ry="13"/><ellipse cx="181" cy="46" rx="7" ry="13"/></g><path stroke="#fff" d="M141 41v3m39-3v3"/><path stroke="#ff583c" stroke-width="8" d="M112 58h11m77 0h11"/></g>
+<path fill="#ffcf39" d="M17 53l24 7-4-21 32 41-24-5 5 19zM264 63l12-38 7 15 26-18-18 33-5-11z"/><path fill="none" stroke="#fb5939" stroke-width="7" d="M53 16l8 13M300 80l19-7M19 113l13-1M305 102l12 4"/></g></svg>`
+const words=`Hund|Katze|Kuh|Schaf|Ente|Pferd|Elefant|Löwe|Affe|Hahn
+Frosch|Biene|Eule|Schlange|Schwein|Möwe|Wolf|Specht|Delfin|Ziege
+Feuerwehr|Motorrad|Hubschrauber|Dampflok|Rennwagen|Flugzeug|Traktor|Fahrradklingel|Autohupe|Rakete
+Gewitter|Regen|Wind|Meeresrauschen|Lagerfeuer|Wasserfall|Wecker|Türklingel|Staubsauger|Föhn
+Bohrmaschine|Mixer|Wasserkocher|Toilettenspülung|Telefon|Rasenmäher|Quietschende Tür|Kuckucksuhr|Trompete|Geige
+Schlagzeug|Operngesang|Schnarchen|Niesen|Schluckauf|Gähnen|Zähneputzen|Gurgeln|Husten|Lachen
+Weinendes Baby|Herzschlag|Kuss|Schlürfen|Kauen|Applaus|Platzender Ballon|Popcorn|Tischtennis|Schreibmaschine
+Kettensäge|Roboter|Gespenst|Laser|Feuerwerk|Flipperautomat|Quietscheente|Fotoapparat|Klirrender Schlüssel|An die Tür klopfen
+Esel|Truthahn|Gans|Küken|Taube|Krähe|Papagei|Nachtigall|Klappernder Storch|Kanarienvogel
+Seehund|Walgesang|Hyäne|Bär|Wildschwein|Hirsch röhrt|Fauchender Tiger|Maus|Meerschweinchen|Fledermaus
+Grille|Stechmücke am Ohr|Fliege am Fenster|Klapperschlange|Galoppierende Pferde|Hund schüttelt sich|Schnurrende Katze|Hühnerstall|Gorilla trommelt|Krokodil schnappt zu
+Hamster im Laufrad|Heulender Welpe|Katze mit Haarballen|Fisch schnappt nach Luft|Kaninchen knabbert|Elefant spritzt Wasser|Adler|Pinguinkolonie|Pfau|Hagel auf dem Dach
+Schneelawine|Vulkanausbruch|Erdbeben|Bachplätschern|Tropfender Wasserhahn|Knackendes Eis|Raschelndes Laub|Knarrender Baum|Steinschlag|Wind heult im Schornstein
+Schritte im Schnee|Sprung in eine Pfütze|Blubbernder Schlamm|Geysir|Echo in den Bergen|Sandsturm|Knackender Ast|Kieselsteine am Strand|Scheibenwischer|Blinker
+Platter Reifen|Quietschende Bremsen|Motor springt nicht an|Autotür zuschlagen|Einparkhilfe|Rückwärtsfahrender Lkw|Waschstraße|Reifen auf Schotter|Moped|Skateboard
+Rollschuhe|Fahrradpumpe|Straßenbahnglocke|U-Bahn fährt ein|Bahnschranke|Zug auf Schienen|Schiffshorn|Motorboot|Ruderboot|Segel flattert
+Anker fällt ins Wasser|Sonar|U-Boot taucht ab|Heißluftballon|Düsenjet|Propellerflugzeug|Drohne|Fallschirm öffnet sich|Bus öffnet die Türen|Müllabfuhr
+Betonmischer|Bagger|Dampfwalze|Gabelstapler|Pferdekutsche|Radkappe rollt davon|Autoalarm|Mikrowelle|Kaffeemühle|Espressomaschine
+Milch aufschäumen|Toaster springt hoch|Dunstabzugshaube|Geschirrspüler|Kühlschrank brummt|Schnellkochtopf|Elektrisches Messer|Spiegelei brät|Wasser kocht über|Suppe umrühren
+Teig kneten|Gemüse hacken|Eier aufschlagen|Kartoffeln schälen|Käsereibe|Pfeffermühle|Dosenöffner|Korkenzieher quietscht|Getränkedose öffnen|Limonade einschenken
+Eiswürfel im Glas|Cocktailshaker|Mit Gläsern anstoßen|Strohhalm im leeren Glas|Durstiges Trinken|In einen Apfel beißen|Chips essen|Knuspriges Brot schneiden|Bonbon auspacken|Kaugummiblase platzt
+Maiskolben abknabbern|Sprühsahne|Ketchupflasche fast leer|Spaghetti durchbrechen|Keks zerbricht|Waschmaschine schleudert|Wäschetrockner|Dampfbügeleisen|Nähmaschine|Elektrorasierer
+Munddusche|Dusche|Badewanne läuft leer|Seifenspender|Sprühflasche|Rollladen hochziehen|Schlüssel im Schloss|Tür fällt ins Schloss|Reißverschluss|Klettverschluss
+Quietschende Matratze|Schaukelstuhl|Treppe knarrt|Streichholz anzünden|Glas zerbricht|Topfdeckel klappert|Besteck fällt herunter|Stuhl über Boden ziehen|Boden fegen|Teppich ausklopfen
+Fenster putzen|Luftmatratze aufpumpen|Ballon verliert Luft|Rauchmelder|Hammer auf Nagel|Handsäge|Presslufthammer|Schleifmaschine|Akkuschrauber|Schweißgerät
+Laubbläser|Rasensprenger|Gartenschere|Schaufel in Kies|Klebeband abrollen|Schere schneidet Papier|Papier zerreißen|Papier zerknüllen|Zeitung aufschlagen|Kugelschreiber klicken
+Bleistift anspitzen|Kreide auf der Tafel|Tacker|Locher|Computertastatur|Mausklick|Drucker|Papierschredder|Kopierer|Faxgerät
+Einwahlmodem|Vibrierendes Handy|Besetztzeichen|Kassette zurückspulen|Supermarktkasse|Münzen zählen|Geldautomat|Automatische Schiebetür|Fahrstuhl kommt an|Rolltreppe
+Bahnhofsdurchsage|Schulgong|Kirchenglocken|Standuhr schlägt zwölf|Windspiel|Metronom|Triangel|Xylophon|Kastagnetten|Tamburin
+Rassel|Gong|Pauke|Becken zusammenschlagen|Bassgitarre|E-Gitarre|Ukulele|Banjo|Harfe|Kontrabass
+Klavier|Kirchenorgel|Akkordeon|Dudelsack|Mundharmonika|Blockflöte|Panflöte|Saxofon|Klarinette|Posaune
+Tuba|Alphorn|Didgeridoo|Jodeln|Beatboxen|Summen|Pfeifen|Chorprobe|Schallplatte mit Sprung|DJ beim Scratchen
+Mikrofon pfeift|Trommelwirbel|Flüstern|Schluchzen|Kichern|Seufzen|Stöhnen|Keuchen|Zähneklappern|Zähneknirschen
+Räuspern|Nase putzen|Schniefen|Rülpsen|Pupsen|Bauchknurren|Schmatzen|Zunge schnalzen|Prusten|Erschrocken Luft holen
+Auf heißen Tee pusten|Unter Wasser lachen|Yoga-Atmung|Schlucken|Keuchen nach dem Sprint|Kitzelattacke|Baby brabbelt|Mit vollem Mund lachen|Über Flaschenhals pusten|Vor Kälte zittern
+Kerzen auf der Torte|Lippen flattern|High Heels|Flipflops|Gummistiefel im Matsch|Schleichende Schritte|Marschieren|Treppen hochrennen|Durch hohes Gras laufen|Stepptanz
+Fingerknacken|Basketball dribbeln|Fußballschuss|Tennisaufschlag|Golfabschlag|Bowlingstrike|Billardkugeln|Boxsack|Schiedsrichterpfeife|Torjubel
+Vuvuzela|Seilspringen|Trampolin|Schwimmen|Kopfsprung|Taucher mit Atemgerät|Skifahren|Schlittschuhlaufen|Bogenschießen|Hantel fällt zu Boden
+Achterbahn|Geisterbahn|Autoscooter|Karussell|Hau den Lukas|Schaukel quietscht|Losbude mit Glücksrad|Partytröte|Konfettikanone|Wunderkerze
+Würfeln|Karten mischen|Dominosteine fallen um|Spieluhr|Spielzeugauto aufziehen|Bausteinturm stürzt ein|Seifenblasen platzen|Kreisel|Murmelbahn|Luftpolsterfolie
+Hexenlachen|Drache spuckt Feuer|Dinosaurier|Zombie|Vampir beißt zu|Ufo landet|Außerirdischer funkt|Raumschiff im Hyperraum|Zeitmaschine|Schwertkampf
+Ritterrüstung|Holzbein an Deck|Schatztruhe öffnet sich|Kanonenschuss|Pfeil fliegt vorbei|Rasselnde Zugbrücke|Riese stampft|Spukschloss um Mitternacht|Videospiel startet|Extra-Leben
+Endgegner besiegt|Spiel vorbei|Computer stürzt ab|Roboter mit leerem Akku|Fernsehrauschen|Radio sucht Sender|Filmprojektor|Zahnarztbohrer|Pulsmesser|Rollendes Krankenbett
+Pflaster abziehen|Krücken auf Fliesen|Haarschnitt beim Friseur|Tattoomaschine|Massagegerät|Hund trinkt Wasser|Katze kratzt an der Tür|Hund knurrt|Katze faucht|Hund kaut auf Quietschtier
+Papagei pfeift|Hund buddelt|Katzenkampf|Hund hechelt|Katze schleckt Milch|Heulende Hundemeute|Hund an der Leine|Hund jagt Katze|Pferd schnaubt|Hufe auf Asphalt
+Kuh mit Glocke|Kühe melken|Henne legt ein Ei|Ferkel am Trog|Schafe mit Glöckchen|Kuh kaut Gras|Pferd scharrt|Gänse greifen an|Froschkonzert|Enten landen im See
+Hühner picken Körner|Murmeltier pfeift|Fuchs bellt|Elster|Schwarm fliegt auf|Flügelschlag|Brüllaffe|Seelöwen am Hafen|Kojote|Eichhörnchen knackt Nuss
+Wespennest|Biber nagt am Baum|Rentier mit Glöckchen|Wildgänse am Himmel|Wal bläst Wasser|Hai schnappt zu|Krabbe klappert|Hummel brummt|Frosch fängt Fliege|Wölfe im Chor
+Bär frisst Honig|Pferd springt ins Wasser|Esel zieht Wagen|Küken schlüpft|Affen kreischen|Spatz im Vogelbad|Pinguin rutscht ins Meer|Lava blubbert|Sturm am Fenster|Fels stürzt ins Tal
+Donner in der Ferne|Welle trifft Felsen|Regentropfen im Eimer|Regen auf Zelt|Schirm klappt auf|Grölen im Tunnel|Waldbrand|Wasserstrudel|Staudamm bricht|Lawinenwarnsirene
+Baum fällt um|Lagerfeuer auspusten|Ast peitscht zurück|Schritte im Herbstlaub|Schneeball trifft Fenster|Zelt im Wind|Felsbrocken rollt|Sumpf saugt Schuh ein|Tropfsteinhöhle|Hochwasser im Keller
+Auf Eis einbrechen|Luft aus Reifen lassen|Reifen aufpumpen|Zentralverriegelung|Motor aufheulen lassen|Motor abwürgen|Handbremse anziehen|Autofenster hochfahren|Gänge schalten|Auspuff knallt
+Tanken|Auto schleudert|Motorhaube zuknallen|Blechschaden|Reifenwechsel|Starthilfe geben|Auto im Tunnel|Drängler hupt|Truckhupe|Mautschranke
+Cabrioverdeck|Auto im Schlamm|Auto auf Kopfsteinpflaster|Auspuff mit Loch|Motorradkorso|Roller springt an|Fahrradkette springt ab|Fahrrad schalten|Speichen mit Spielkarte|Bremsendes Fahrrad
+Dreirad mit Hupe|E-Scooter entsperren|Longboard auf Pflaster|Inlineskater bremst|Skateboard springt|Fahrrad über Bordstein|Fahrradschloss öffnen|Zugpfeife|Zug bremst|Schaffner pfeift
+Güterwagen kuppeln|Zugtüren piepsen|Zug fährt vorbei|Schlafwagen|Straßenbahn in der Kurve|Zug über Brücke|Ticket entwerten|Lok lässt Dampf ab|Zug holpert beim Anfahren|Zwei Züge kreuzen sich
+Flugzeug landet|Flieger hebt ab|Anschnallzeichen|Flugzeugturbulenzen|Fahrwerk ausfahren|Propeller springt an|Flugshow|Segelflieger im Wind|Koffer auf Förderband|Passkontrolle stempelt
+Gepäck fällt um|Notrutsche bläst sich auf|Sicherheitskontrolle piept|Schiff legt ab|Quietschendes Steuerrad|Schiff im Sturm|Schiffsglocke|Paddeln im Kanu|Jetski|Bootsmotor startet
+Seil durch Flaschenzug|Schiff rammt Eisberg|Wasser im Boot|Schaufelraddampfer|Fährrampe fällt|Aufblasbare Schwimmweste|Mähdrescher|Kran schwenkt|Schneepflug|Abschleppwagen
+Dampfmaschine|Kehrmaschine|Schneemobil|Oldtimerhupe|Eiswagen|Polizeisirene|Panzerketten|Quad im Gelände|Seifenkistenrennen|Türsummer
+Gegensprechanlage|Schlüssel fällt runter|Briefschlitz klappert|Türkette einhängen|Türstopper federt|Zahlenschloss drehen|Schloss schnappt zu|Drehtür quietscht|Perlenvorhang|Vorhang aufziehen
+Fenster knallt zu|Klingelstreich|Badlüfter|Zahnpastatube ausdrücken|Mund ausspülen|Badewasser einlassen|Duschvorhang zuziehen|Nasse Füße auf Fliesen|Sprudelbad|Abfluss verstopft
+Saugglocke|Gluckerndes Waschbecken|Wasserrohr platzt|Toilettendeckel fällt|Klopapier abrollen|Kleiderbügel fällt|Gürtel schließen|Druckknöpfe öffnen|Hose reißt|Gummiband schnalzt
+Jacke ausschütteln|Reißverschluss klemmt|Schmuck klimpert|Armbanduhr aufziehen|Papiertuchspender|Schuhsohle quietscht|Wecker wegdrücken|Federbett aufschütteln|Kissenschlacht|Bett bricht ein
+Aus dem Bett fallen|Schlaflied summen|Schlafwandler|Schlafsack schließen|Wasserbett|Babyfon rauscht|Wiege schaukelt|Zahnbürste surrt im Koffer|Schnarcher schreckt auf|Wischmopp auswringen
+Schwamm ausdrücken|Staubsauger frisst Socke|Saugroboter stößt an|Wäscheleine reißt|Waschmaschine hüpft|Hemden im Wind|Bügelbrett aufklappen|Abfalleimer mit Pedal|Mülltüte schütteln|Mülleimer umwerfen
+Sprühdose schütteln|Schrubber auf Fliesen|Flaschen im Altglas|Wanduhr tickt|Ventilator|Klimaanlage|Heizung gluckert|Heizkörper klopft|Wärmflasche füllen|Lichtschalter
+Sicherung fliegt raus|Glühbirne platzt|Neonröhre flackert|Stromausfall|Feuerzeug|Kerze auspusten|Holz nachlegen|Eimer läuft über|Kaffeefilter gluckert|Teebeutel ausdrücken
+Zuckerwürfel fällt|Löffel in der Tasse|Kaffeevollautomat|Kaffee einschenken|Sahne schlagen|Schneebesen in Schüssel|Milch kocht über|Honig aus der Flasche|Cornflakes einschütten|Milch gluckert aus Tüte
+Geschirr stapeln|Spülmaschine einräumen|Teller zerbricht|Blech fällt zu Boden|Topf auskratzen|Schublade mit Besteck|Salatschleuder|Küchenmaschine blockiert|Messerschärfer|Mörser
+Backofen öffnen|Salzstreuer|Küchenwaage piept|Pfannkuchen wenden|Frittieren|Schnitzel klopfen|Grill anzünden|Bratwurst brutzelt|Fleischwolf|Deckel hüpft auf Kochtopf
+Pizza schneiden|Nudeln abgießen|Waffeleisen piept|Suppe pusten|Teig ausrollen|Kronkorken abhebeln|Sprudelwasser öffnen|Wein eingießen|Trinkflasche quetschen|Trinkpäckchen anstechen
+Korken zieht Luft|Blechdose zerdrücken|Gluckern im Flaschenhals|Eiswürfel aus der Form|Milchshake schlürfen|Singendes Weinglas|Nüsse knacken|Karotte durchbeißen|In Zitrone beißen|Scharfe Chili essen
+Zunge verbrannt|An einer Gräte husten|Eiswaffel knacken|Zahn fällt ins Glas|Zahnstocher bricht|Chipstüte öffnen|Schokolade zerbrechen|Wassermelone essen|Kirschkern spucken|Brötchentüte
+Alufolie knittern|Frischhaltefolie abreißen|Milchtüte aufreißen|Joghurtdeckel abziehen|Vakuumbeutel öffnen|Brotmaschine|Ei platzt beim Kochen|Kühlschrankalarm|Müllschlucker|Schraube fällt in Dose
+Werkzeugkoffer öffnen|Nagel herausziehen|Blech verbiegen|Blechschere|Stemmeisen|Schraubstock|Bandsäge|Lötkolben zischt|Nagelpistole|Axt trifft Holz
+Schleifpapier|Tapete abziehen|Farbrolle|Farbeimer fällt um|Leiter ausklappen|Leiter kippt um|Bohrer trifft Metall|Fliesen abschlagen|Dachziegel rutschen|Beton wird gegossen
+Rüttelplatte|Abrissbirne|Gerüst bricht ein|Gießkanne|Gartenschlauch|Heckenschere|Schubkarre|Laub harken|Spaten sticht in Erde|Äste häckseln
+Gummihammer|Brunnenpumpe|Wasser aus Regentonne|Gartenzaun quietscht|Hängematte reißt|Blumentopf fällt um|Luftpumpe quietscht|Aktenordner schließen|Briefumschlag aufreißen|Briefmarke ablecken
+Stempel auf Papier|Korrekturroller|Kugelschreiber fällt|Radiergummi|Buch fällt zu|Lineal am Tischrand|Rechenmaschine|Tafel wischen|Schulranzen zuklicken|Klasse begrüßt Lehrkraft
+Stifte kratzen auf Papier|Flüstern im Unterricht|Pausenhof|Kreide bricht|Papierflieger landet|Schulstuhl kippt um|Schüler schläft ein|Sporthalle hallt|Schulbus fährt ab|Lautsprecher knackt
+Um Ruhe bitten|Bürostuhl rollt|Klebebandspender|Diktiergerät|Anrufbeantworter|Warteschleife|Besprechung mit Schnarcher|Papierstau|Scanner|Drucker ohne Papier
+Mausrad|Festplatte rattert|Diskette einwerfen|Nachrichtenton|Handy fällt aufs Gesicht|Akkuwarnung|Telefon wählt|Drehscheibentelefon|Freizeichen|Schlechter Empfang
+Anruf abgelehnt|Flipperkugel klemmt|Fehlermeldung|Spracherkennung hängt|Computer fährt hoch|Videocall friert ein|Schallplatte auflegen|Videorekorder|Ton rückwärts|Zeitlupe
+Zeitraffer|Lautstärke aufdrehen|Kratzen im Kopfhörer|Boxen dröhnen|Radiowecker|Funkgerät|Morsezeichen|Feuermelder testen|Alarmanlage abschalten|Tresor knacken
+Code eingeben|Kartenleser piept|Kasse öffnet sich|Warenband|Einkaufswagen rumpelt|Tüte reißt|Flaschen im Einkaufswagen|Kassenzettel drucken|Fahrkartenautomat|Drehkreuz
+Münze fällt in Automaten|Snackautomat|Kaugummiautomat|Parkticket ziehen|Schranke schlägt zu|Rolltor klemmt|Hotelklingel|Hoteltür fällt zu|Eiswürfelmaschine|Staubsauger zieht Vorhang
+Großstadtverkehr|Hupkonzert|Menschenmenge|Marktschreier|Tauben fliegen auf|Baustelle am Morgen|Briefkasten klappert|Paket wird abgestellt|Schirm im Sturm|Autoscooter stoßen zusammen
+Zuckerwattemaschine|Jahrmarktsirene|Achterbahn bergauf|Freier Fall|Riesenrad knarzt|Berg-und-Tal-Bahn|Dosenwerfen|Kinder im Bällebad|Clownshupe|Feuerspucker
+Peitschenknall|Jongleur patzt|Zaubertrick misslingt|Publikum klatscht im Takt|Publikum buht|Bühnenvorhang|Orchester stimmt sich ein|Theaterdonner|Pianist verspielt sich|Mikrofontest
+Orgelpfeife|Kazoo|Flöte aus einer Karotte|Glockenspiel|Holzblock|Bongos|Cajón|Schuhplattler|Löffel als Trommelstöcke|Waschbrett als Instrument
+Regenmacher|Klangschale|Ratsche|Bassdrum|Blaskapelle|Marschmusik|Polka|Walzer|Jazzgesang|Rap ohne Worte
+Stimme nach Helium|Stimmbruch|Schiefer Gesang|Brummender Basschor|Singen unter der Dusche|Cello|Mandoline|Spieluhr läuft aus|Verstimmte Gitarre|Gitarrensaite reißt
+Klavierdeckel knallt|Spielzeugklavier|Schiefe Blockflöte|Tusch für den Sieger|Großer Jubel|Anerkennendes Raunen|Enttäuschtes Publikum|Grillen nach dem Witz|Erleichterung|Angstschrei
+Böses Knurren|Verblüfftes Staunen|Verliebter Seufzer|Ungeduldig auf Tisch tippen|Unterdrücktes Lachen|Wutanfall|Kind quengelt|Baby quietscht|Baby trinkt Fläschchen|Kind imitiert Auto
+Kind will nicht schlafen|Baby mit Schluckauf|Baby lacht|Baby schläft ein|Baby rasselt|Schnuller fällt raus|Kindergeburtstag|Schnaufen beim Heben|Treppensteigen außer Atem|Muskelkater
+Zeh angestoßen|Rücken knackt|Schmerzhafte Massage|Schuh drückt|Bauchweh|Schluckauf beim Trinken|Sich verschlucken|Hustenanfall beim Lachen|Auf die Zunge beißen|Sprechen mit Schnupfen
+Niesen unterdrücken|An Pfeffer riechen|Gähnen beim Sprechen|Albtraum|Im Schlaf lachen|Aufwachen mit Schreck|Badewasser zu heiß|Luftpumpe am Blutdruckgerät|Tief ein- und ausatmen|Zahnarztsauger
+Defibrillator lädt|Rollstuhl|Krankenhausdurchsage|EKG-Alarm|Krankenwagen fährt vorbei|MRT|Inhaliergerät|Gips wird abgesägt|Verband abrollen|Spritze beim Arzt
+Brausetablette im Glas|Fitnessstudio|Kniebeugen|Liegestütze|Rudergerät|Laufband|Heimtrainer|Gewichtheben|Boxkampf|Karateschrei
+Kung-Fu-Film|Boxer geht zu Boden|Fechtduell|Judowurf|Schiedsrichter pfeift dreimal|Lattenknaller|Elfmeter|Torwart hält|Fußball prallt ab|Fangesang
+Schlusspfiff und Jubel|Basketball im Netz|Basketball am Ring|Volleyballaufschlag|Handballtor|Gummiball hüpft|Badminton|Tennisschrei|Squash|Golfball im Loch
+Minigolf|Bowlingkugel in der Rinne|Kugel fällt ins Loch|Dartpfeil trifft|Hockeyschläger|Baseballschlag|Kricket|Frisbee fliegt|Hundertmeterlauf|Startschuss
+Staffelwechsel|Weitsprung in Sand|Stab bricht beim Sprung|Marathonziel|Pferderennen|Radrennen|Boxenstopp|Rennstart|Schneekanone|Skispringen
+Skisturz|Ski anschnallen|Snowboard|Eishockey|Puck gegen Bande|Bobbahn|Schnee schippen|Eiskratzer|Schneematsch|Freibad
+Sprungbrett federt|Bauchklatscher|Wasserrutsche|Bademeister pfeift|Arschbombe|Schnorcheln|Luftblasen unter Wasser|Wasser ausspucken|Handtuch ausschlagen|Wildwasserfahrt
+Boot kentert|Kiesel hüpft auf Wasser|Krabben im Eimer|Angelrolle surrt|Fisch zappelt|Wasser aus dem Stiefel|Strandball im Wind|Wanderstock|Bergsteiger am Seil|Kletterhaken einschlagen
+Seil surrt durch Karabiner|Steine im Schuh|Rucksack abwerfen|Wanderer außer Atem|Zelt aufbauen|Zeltreißverschluss|Campingkocher|Eule weckt Camper|Mücken im Zelt|Fahnenmast im Wind
+Kreisel stößt gegen Glas|Kugelbahn mit Glocke|Baukasten auskippen|Kuscheltier quietscht|Luftballon aufblasen|Luftballon fliegt weg|Ballon reibt am Pulli|Badewanne läuft über|Blechroboter|Aufziehmaus
+Spielzeugzug|Trillerpfeife|Wasserfarbe ausspülen|Springteufel|Brettspiel auspacken|Spielfigur ziehen|Würfelbecher|Geld auf den Tisch werfen|Pokerchips|Kartenspiel auffächern
+Schachfigur umwerfen|Schachuhr|Sand rieselt auf Blech|Tischkicker|Airhockey|Kugel im Labyrinth|Hüpfseil schlägt auf|Kinderrutsche|Kinderkarussell dreht|Wippe
+Sandkasten|Fangen spielen|Versteckspiel|Blind gegen Tür laufen|Reise nach Jerusalem|Abzählreim summen|Drachen steigen lassen|Gummitwist|Seilziehen|Dosenstelzen
+Kino beginnt|Popcorntüte raschelt|Kinozuschauer schnarcht|Horrorfilm-Schreck|Lachspur im Fernsehen|Filmklappe|Actionfilm-Explosion|Stummfilmklavier|Western-Duell|Cowboystiefel mit Sporen
+Lasso kreist|Pferd jagt Dampflok|Flucht auf dem Pferd|Dieb im Museum|Alarm im Museum|Tresortür öffnet sich|Verfolgungsjagd|Polizeifunk|Handschellen klicken|Gefängnistür
+Ausbruch mit Feile|Wachhund schlägt an|Glas wird geschnitten|Gitter verbiegt sich|Kettenrasseln|Knarrender Sarg|Werwolf|Hexenkessel|Hexenbesen fliegt|Klapperndes Skelett
+Tür im Gruselkeller|Schritte auf dem Dachboden|Poltergeist|Flüsternde Geister|Kreischende Fledermäuse|Horrorclown|Zauberstab explodiert|Qualmender Hexenbesen|Riese gähnt|Meerjungfrau singt
+Zwerg im Bergwerk|Verwandlung in eine Maus|Drachenflügel|Brücke bricht ein|Zerplatzter Zauber|Kristallkugel springt|Zauberer verschwindet|Ritterturnier|Ritter fällt vom Pferd|Bogensehne reißt
+Flammender Pfeil|Burg wird gestürmt|Königliche Fanfare|Barde singt|Kutsche rast davon|Schleifstein|Markt im Mittelalter|Wirtshausrauferei|Piratenlied|Entern eines Schiffes
+Säbel rasseln|Schatz wird ausgegraben|Goldmünzen rieseln|Pirat lacht|Pirat fällt ins Meer|Fass rollt über Deck|Mast bricht|Schiff geht unter|Korken ploppt ins Wasser|Urzeitvogel
+Dinosaurier stampft|Dino schlüpft|Raubsaurier jagt|Mammut|Feuer mit Steinen|Steinwerkzeug|Trommeln im Dschungel|Liane schwingt|Tiger schleicht|Tempelfalle
+Rollender Fels im Tunnel|Astronaut atmet|Raketenstufe löst sich|Raumstation funkt|Raumschiff dockt an|Luftschleuse|Meteor schlägt ein|Alien lacht|Laserduell|Schutzschild
+Raumschiffalarm|Raumschiff wird eingesaugt|Roboter geht|Roboter stottert|Roboter tanzt|Roboter fährt hoch|Roboter wird geölt|Computer piept|Funken sprühen|Maschine fährt herunter
+Hydraulikarm|Zahnräder rattern|Förderband stoppt|Spielkonsole startet|Figur springt|Bonusmünzen im Spiel|Spiel pausieren|Falsche Antwort|Quizbuzzer|Jackpot
+Timer läuft ab|Level geschafft|Schatztruhe voller Münzen|Rennspiel-Crash|Laserkanone lädt|Silvester um Mitternacht|Tischfeuerwerk|Böller|Rakete pfeift|Knallerbsen
+Silvesterrakete zündet nicht|Neujahrsjubel|Weihnachtsglocken|Weihnachtsmann lacht|Rentierschlitten|Geschenk auspacken|Weihnachtspapier schneiden|Nussknacker|Kinder reißen Pakete auf|Geburtstagslied summen
+Geburtstagsgäste klingeln|Überraschungsparty|Geschenkschleife öffnen|Party im Nachbarhaus|Discobeat|Karaoke|Polonaise|Tänzer stolpert|Partytröte geht kaputt|Gähnender Partygast
+Hochzeitsglocken|Dosen am Hochzeitsauto|Hochzeitsmarsch|Schluchzen bei der Trauung|Buffet eröffnet|Besteck ans Glas klopfen|Niesen beim Gruppenfoto|Fotoblitz lädt|Serienaufnahme|Selfie-Timer
+Sofortbildkamera|Fotoalbum durchblättern|Ballonhund knoten|Schüssel dreht sich|Löffel fällt ins Spülbecken|Schranktür klemmt|Schublade fällt raus|Messer fällt zu Boden|Topf kocht trocken|Deckel fliegt vom Topf
+Fisch in der Pfanne|Übervolle Einkaufstasche|Missglückter Toast|Kuchen fällt runter|Kekse heimlich essen|Katze sieht Staubsauger|Maus trifft Katze|Papagei imitiert Telefon|Hahn weckt Hund|Hund rennt im Schlaf
+Pferd scheut|Hund frisst Schuhe|Wachhund schläft ein|Hund beim Tierarzt|Katze jagt Vogel|Maus in der Küche|Hund fährt Auto|Baby trifft Hund|Baby hört Staubsauger|Baby mag Brei nicht
+Papa tritt auf Baustein|Opa schläft vorm Fernseher|Mama singt Baby in Schlaf|Kissen platzt|Wecker fällt runter|Niesen in der Kirche|Lachen bei der Beerdigung|Schluckauf beim Singen|Lachen in der Bibliothek|Handy in der Badewanne
+Leise Tür knallt zu|Föhn gegen Fliege|Mücke beim Einschlafen|Bonbon im Kino auspacken|Limonade schäumt über|Zahnbürste fällt ins Klo|Toaster löst Alarm aus|Staubsauger gegen Vorhang|Socken auf glattem Boden|Tellerstapel kippt
+Badeente im Abfluss|Radio unter der Dusche|Mit Papprolle trompeten|Sänger hat Schluckauf|Schlagzeug fällt um|Orchester endet zu früh|Trompeter geht Luft aus|Schallplatte bremst ab|Gitarre fällt um|Frosch singt Oper
+Geiger reißt Saite|Gesang im Tunnel|Schlagzeug mit Kochtöpfen|Rhythmus mit Flaschen|Pfeifen beim Wandern|Konzert im Regen|Traktor beim Rennen|Lkw verliert Ladung|Fahrrad fährt in Pfütze|Roller mit Fehlzündung
+Rückwärts in die Mülltonne|Autotür auf Finger|Hund im Beiwagen|Auto mit leerem Tank|Moped vor Ampel|Radfahrer bergauf|Zug fährt vor der Nase ab|Tauchender Elefant|Ente mit Schluckauf|Ziege im Chor
+Affe spielt Trommel|Pferd mit Schnupfen|Schwein im Schlamm|Hahn verschläft|Kuh auf Glatteis|Maus mit Megafon|Elefant niest|Schlange mit Schluckauf|Frosch mit Echo|Biene im Glas
+Huhn läuft vor Fuchs weg|Hexe hat Husten|Skelett tanzt|Gespenst bekommt Angst|Vampir beim Zahnarzt|Drache hat Schluckauf|Zombie im Fahrstuhl|Riese schleicht|Werwolfwelpe|Piraten mit Seekrankheit
+Roboter verliebt sich|Ritter auf Treppe|Monster frisst Chips|Dinosaurier niest|Zeitreise zu den Dinos|Bergsteiger ruft ins Tal|Skifahrer im Tiefschnee|Schneeball im Kragen|Rentier mit Schnupfen|Winterstiefel ausziehen
+Eis fällt vom Dach|Schlittschuhsturz|Zähneklappern im Eisbad|Skistock bricht|Schlitten gegen Baum|Eishockeytor|Lawine nach einem Ruf|Urlauber schnarcht am Pool|Taucher niest|Bademeister springt rein
+Seehund klatscht|Möwe klaut Pommes|Wal taucht ab|Sonnencreme fast leer|Schlauchboot sinkt|Flaschen im Picknickkorb|Sandburg wird weggespült|Kokosnuss fällt|Surfer stürzt ins Meer|Sommergewitter am Strand
+Fahrstuhlmusik|Kind pustet ins Mikrofon|Nudelsuppe schlürfen|Katze auf Feuerwehrleiter|Gurgelnder Opernsänger|Esel beim Zahnarzt|Hündchen baden|Zelt bricht zusammen|Gebiss fällt ins Glas|Drahtesel mit Achter
+Karaoke im Auto|Elefant im Porzellanladen|Trampolin reißt|Wecker im Froschteich|Polizeihund auf Spur|Schlagzeug im Treppenhaus|Schnupfen beim Trompeten|Ritter niest im Helm|Affe schält Banane|Pferd zieht Pflug
+Quietschendes Gummihuhn|Münze dreht sich|Luftballon an den Lippen|Schnippender Blechfrosch|Sparschwein zerschlagen|Jo-Jo|Knallfrosch|Wundertüte aufreißen|Pfeil mit Saugnapf|Springseil im Ventilator
+Kaffee durch die Nase|Strohhalm macht Blasen|Eiswürfel im Mixer|Kaffeemaschine verkalkt|Senftube spritzt|Niesen im Schlaf|Zahnlücke pfeift|Gläser zersingen|Brezel zerbricht|Glückskeks aufbrechen
+Einkaufswagen eiert|Koffer platzt auf|Schnarcher im Flugzeug|Schluckauf im Aufzug|Türklingel bleibt hängen|Sprung aufs Sofa|Staubwolke löst Niesen aus|Trommeln auf dem Bauch|Schlüssel bricht ab|Lampe fällt um
+Fahrrad mit rostiger Kette|Pferd im Tunnel|Bellen durch die Wand|Klapperndes Fenster|Wind pfeift durchs Schloss|Pfeifender Wind im Kamin|Flatterndes Sonnensegel|Klopfen an der Scheibe|Wespe in der Limo|Wasser in der Gießkanne
+Taucher mit Schluckauf|Kanu fährt über Steine|Anker wird eingeholt|Seil reißt|Schiff wird getauft|Flaschenpost entkorken|Krake versprüht Tinte|Pirat spielt Akkordeon|Meerjungfrau taucht ab|Möwenschwarm am Hafen
+Schnarchender Drache|Vampir zischt im Licht|Kobold kichert|Geist in der Flasche|Riese hustet|Hund wird zum Frosch|Fliegendes Pferd|Zauberspiegel zerbricht|Frosch wird geküsst|Dino im Hühnerstall
+Quietschendes Raumschiff|Roboter frisst Schrauben|Druckluft zischt|Raumhelm öffnet sich|Satellit sendet Signale|Alien macht Musik|Roboter lernt bellen|Computer wird überlastet|Flugauto landet|Zeitlupe beim Niesen
+Käfer auf dem Rücken|Igel schnauft|Specht auf Blech|Schwein grunzt im Schlaf|Hund jagt Staubsauger|Katze schnuppert|Bär erwacht im Frühling|Greifvogel im Sturzflug|Entenküken im Wasser|Schlange im Gras`.split(/[|\n]/)
+const help=document.getElementById('rules')
+const historyKey='krach.history.1500.v1', sessionKey='krach.turn.1500.v1'
+let state={used:[],recent:[],first:-1}, mode='home',current=-1,lastTap=-Infinity,unsaved=false
+const ids=words.map((_,i)=>i)
+const valid=id=>Number.isInteger(id)&&id>=0&&id<words.length
+// Similar sounds are spaced apart in one shared deck.
+const themes=[
+ /hund|welpe|bell|hechel|dogge/,/katz|miau|schnurr/,/pferd|hufe|galopp|pony|reiten|kutsche/,
+ /eule|hahn|henne|küken|papagei|vogel|möwe|taube|krähe|specht|gans|ente\b|gänse|huhn|hühner/,
+ /biene|fliege\b|mücke|grille|wespe|hummel/,/frosch|kröte/,/schwein|kuh|ziege|schaf|esel/,
+ /flugzeug|flieger|turbinen|düsenjet|borddurchsage|fahrwerk|abheben|propeller|landung/,
+ /\bzug|bahn|lokomotive|dampflok|schaffner|güterwagen/,/schiff|boot|segel|paddel|fähre/,
+ /auto|motor|moped|lkw|reifen|rennw|auspuff|traktor|hupe|hupen|brems/,/radfahr|fahrrad|dreirad/,
+ /schlaf|schnarch|wecker|gähn|traum|bett/,/lachen|kichern|lacht|kitzel/,/weinend|baby|kleinkind|schnuller/,
+ /schluckauf|husten|niest|nies|schnupfen|nase|schnief/,/pups|rülps|bauchknurr/,/wind|sturm|gewitter|donner|hagel|regen/,
+ /wasser|plätscher|dusche|tropf|abfluss|planschen|welle|schwimm|taucher|brunnen|pool/,
+ /koch|pfanne|brät|grill|brutzel|topf|herd|suppe/,/kaffee|milch|einschenken|schlürf|trink|strohhalm|glucker/,
+ /essen|kau[et]|schmatz|beiß|knabber|knusper|keks|chips|apfel/,/ballon|luftmatratze|luftpumpe/,
+ /staubsaug|saugroboter|föhn|gebläse|ventilator/,/bohr|säge|schleif|hämmer|hammer|nagel|baustelle/,
+ /tür|fenster|schloss|schlüssel|klingel/,/handy|telefon|anruf|smartphone|wähl/,/alarm|sirene|feuerwehr|polizei|feuermelder/,
+ /papier|zeitung|buch|brief|folie|tüte/,/computer|drucker|tastatur|laptop|scanner|fehler|fax/,
+ /gitarre|bass|geige|saite|banjo|harfe|klavier|orgel/,/flöte|trompete|posaune|horn|fanfare|blaskapelle/,
+ /schlagzeug|trommel|pauke|rhythmus|rassel/,/singt|gesang|chor|singen|lied|oper|karaoke|sänger/,
+ /glocke|glocken|gong|uhr|wecker|metronom/,/ball\b|torjubel|fußball|tennis|schiedsrichter|stadion/,
+ /ski|schnee|schlitten|schlittschuh/,/monster|geist|gespenst|grusel|werwolf|zombie|hexe|vampir|skelett/,
+ /roboter|alien|ufo|raum|laser|rakete|astronaut/,/pirat|ritter|schwert|burg|drache|zauber|riese/,
+ /schritt|treppe|laufen|stiefel|schuh|stampf|marsch/,/feuerwerk|böller|explosion|knall|silvester/,
+ /karussell|achterbahn|jahrmarkt|zirkus/,/spielautomat|videospiel|bonus|spielkonsole|level|endgegner/
+]
+const tags=words.map((w,i)=>{
+ const text=w.toLowerCase()
+ const labels=new Set(text.split(/[^a-zäöüß]+/).filter(t=>t.length>=4).map(t=>t.slice(0,5)))
+ themes.forEach((pattern,k)=>{if(pattern.test(text))labels.add(k)})
+ return labels
+})
+function sync(){
+ if(unsaved)return
+ try{
+  const data=JSON.parse(localStorage.getItem(historyKey))
+  if(data&&Array.isArray(data.used)&&data.used.every(valid)&&new Set(data.used).size===data.used.length&&Array.isArray(data.recent)&&data.recent.every(valid)){
+   state={used:data.used,recent:data.recent.slice(-12),first:valid(data.first)?data.first:-1}
+  }
+ }catch{}
+}
+function persist(){
+ try{localStorage.setItem(historyKey,JSON.stringify(state));unsaved=false}
+ catch{unsaved=true}
+}
+function overlaps(i,j){
+ for(const tag of tags[i])if(tags[j].has(tag))return true
+ return false
+}
+function pick(){
+ sync()
+ if(state.used.length===words.length)state.used=[]
+ const used=new Set(state.used)
+ const available=ids.filter(i=>!used.has(i))
+ // Pick uniformly from the least similar available cards, relaxing only when needed.
+ let choices=available
+ for(const prev of state.recent.slice().reverse()){
+  const different=choices.filter(i=>i!==prev&&!overlaps(i,prev))
+  if(different.length)choices=different
+  if(choices.length===1)break
+ }
+ if(!state.used.length){
+  const fresh=choices.filter(i=>i!==state.first&&i!==state.recent[state.recent.length-1])
+  choices=fresh.length?fresh:available.filter(i=>i!==state.first&&i!==state.recent[state.recent.length-1])
+ }
+ current=choices[Math.floor(Math.random()*choices.length)]
+ if(!state.used.length)state.first=current
+ state.used.push(current)
+ state.recent=[...state.recent,current].slice(-12)
+ persist()
+ draw('open')
+}
+function draw(view){
+ mode=view
+ let label
+ if(mode==='home'){
+  body.innerHTML=art+'<h1>KRACH!</h1><p>Mach das Geräusch vor, lass die anderen raten und gib das Handy weiter.</p>'
+  label='Erste Karte aufdecken'
+ }else if(mode==='open'){
+  body.innerHTML='<strong>Geräusche</strong><article><strong>Nur für dich</strong><h2>'+words[current]+'</h2></article><p>Mach das Geräusch vor. Die anderen raten.</p>'
+  label='Handy weitergeben'
+ }else{
+  body.innerHTML=art+(mode==='hidden'?'<h2>Karte verdeckt</h2><p>Du bist noch dran.</p>':'<h2>Du bist dran!</h2><p>Halte das Handy so, dass nur du die Karte siehst.</p>')
+  label=mode==='hidden'?'Wieder anzeigen':'Karte aufdecken'
+ }
+ foot.innerHTML='<button class="go">'+label+'</button>'+(mode==='open'?'<button class="skip">Überspringen</button>':'')
+ try{
+  if(mode==='home')sessionStorage.removeItem(sessionKey)
+  else sessionStorage.setItem(sessionKey,JSON.stringify({id:current,view:mode==='open'?'hidden':mode}))
+ }catch{try{sessionStorage.removeItem(sessionKey)}catch{}}
+ window.scrollTo(0,0)
+}
+foot.addEventListener('click',event=>{
+ const button=event.target.closest('button')
+ if(!button||performance.now()-lastTap<360)return
+ lastTap=performance.now()
+ if(mode==='hidden')draw('open')
+ else if(mode==='open'&&!button.classList.contains('skip'))draw('pass')
+ else pick()
+})
+function goHome(){
+ if(help.open)help.close()
+ current=-1
+ draw('home')
+}
+function cover(){if(mode==='open')draw('hidden')}
+function showRules(){cover();help.showModal()}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)cover()})
+window.addEventListener('pagehide',cover)
+// Map unchanged cards from the former 450-card deck to the new deck.
+const legacyIds=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,-1,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,-1,96,97,98,99,100,101,102,-1,103,104,105,106,107,-1,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,-1,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,-1,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,-1,203,204,205,206,207,208,209,210,211,212,213,214,-1,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,-1,230,231,232,233,234,235,236,237,238,239,240,241,-1,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,-1,259,260,261,262,263,264,265,266,267,268,269,270,271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,302,303,304,305,-1,306,307,308,309,310,311,312,313,314,315,316,317,318,-1,320,-1,321,322,323,324,325,326,327,328,329,330,331,332,333,334,335,336,337,338,339,340,341,-1,343,-1,345,346,347,-1,349,-1,351,352,353,354,355,356,-1,357,358,359,360,361,362,363,364,365,366,367,368,369,370,371,372,373,-1,375,376,377,378,-1,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,-1,-1,400,401,402,403,404,405,406,407,408,409,410,-1,412,413,414,-1,416,-1,417,418,419,420,421,-1,422,423,424,425,426,427,-1,428,-1,430,431,-1,432,433,434]
+function init(){
+ sync()
+ try{
+  const data=JSON.parse(sessionStorage.getItem(sessionKey))
+  if(data&&valid(data.id)&&['pass','hidden'].includes(data.view)){
+   current=data.id
+   return draw(data.view)
+  }
+ }catch{}
+ try{
+  const old=JSON.parse(sessionStorage.getItem('krach.free.v1'))
+  if(state.used.length===0){
+   const played=new Set()
+   const remaining=old&&Array.isArray(old.deck)&&old.deck.length>0&&old.deck.length<=450&&old.deck.every(w=>typeof w==='string')&&['pass','hidden'].includes(old.view)
+   if(remaining&&old.size===450&&old.deck.some(w=>words.includes(w))){
+    const available=new Set(old.deck)
+    for(const id of legacyIds)if(valid(id)&&!available.has(words[id]))played.add(id)
+   }
+   try{
+    const previous=JSON.parse(localStorage.getItem('krach.firstCards.v1'))
+    if(Array.isArray(previous))for(const word of previous){
+     const id=words.indexOf(word)
+     if(valid(id))played.add(id)
+    }
+   }catch{}
+   if(remaining&&old.view==='hidden')current=words.indexOf(old.deck[0])
+   if(valid(current))played.add(current)
+   if(played.size){
+    state.used=[...played]
+    state.first=state.used[0]
+    state.recent=state.used.slice(-12)
+    persist()
+   }
+   if(valid(current))return draw('hidden')
+   if(remaining&&state.used.length){current=state.used[state.used.length-1];return draw('pass')}
+  }
+ }catch{}
+ finally{try{sessionStorage.removeItem('krach.free.v1')}catch{}}
+ goHome()
+}
+init()
+</script></html>
