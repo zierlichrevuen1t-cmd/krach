@@ -1,7 +1,7 @@
 import {readFileSync as read, writeFileSync as write, mkdirSync, cpSync, existsSync} from "node:fs"
 import {execFileSync} from "node:child_process"
 const text=p=>read(p,'utf8')
-const page=text('src/index.html').replace('/*DECK_JS*/',()=>text('src/deck.js')).replace('/*QR_JS*/',()=>text('src/qr.js')).replace('/*EXTRA_CSS*/',()=>text('src/add.css')).replace('/*EXTRA_JS*/',()=>text('src/online.js')+'\n'+text('src/extra.js'))
+const page=text('src/index.html').replace('/*DECK_JS*/',()=>text('src/deck.js')+'\n'+text('src/selection.js')).replace('/*QR_JS*/',()=>text('src/qr.js')).replace('/*EXTRA_CSS*/',()=>text('src/add.css')).replace('/*EXTRA_JS*/',()=>text('src/online.js')+'\n'+text('src/extra.js')+'\n'+text('src/catalog.js'))
 new Function(page.split('<script>')[1].split('</script>')[0])
 mkdirSync('dist/server',{recursive:true})
 // The public repository builds without production hosting metadata.

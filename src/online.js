@@ -1,3 +1,4 @@
+let dealtHere=new Set(),lastRoom=null
 let remote=null,pollTimer,remoteBusy=false,epoch=0,revealed=false,endSeen=0
 function renderCode(url){
  const q=new QRCode(0,0)
@@ -23,7 +24,7 @@ function roomIntro(id){
  }
  mode='room';remote=null;revealed=false
  const ready=eligible().filter(i=>i<1500).length>=10
- display('<strong>2 bis 8 Handys · Internet nötig</strong><h2>'+(id?'Mitspielen?':'Mehrere Handys')+'</h2><p>Ein Raum, zehn Karten. Wer dran ist, macht vor. Alle anderen raten.</p><p class="badge">'+(id?'Du bist eingeladen.':ready?'Nur Standardkarten':'Blende mindestens zehn Standardkarten ein.')+'</p><small>Wer den Link hat, kann vor Spielbeginn beitreten. Spielernummern und Spielstand sind zwei Stunden abrufbar. Die Spielleitung kann den Raum vorher schließen.</small><div id="net" role="status"></div>',(!id&&recentRoom()?action('netReturn','Zurück in den Raum','mint'):'')+(id?action('netJoin','Beitreten'):ready?action('netCreate','Raum erstellen'):action('own','Meine Karten'))+back())
+ display('<strong>2 bis 8 Handys · Internet nötig</strong><h2>'+(id?'Mitspielen?':'Mehrere Handys')+'</h2><p>Ein Raum, zehn Karten. Wer dran ist, macht vor. Alle anderen raten.</p><p class="badge">'+(id?'Du bist eingeladen.':ready?selectionTitle(pref.mix)+' · Nur Standardkarten':'Wähle mindestens zehn Standardkarten.')+'</p><small>Wer den Link hat, kann vor Spielbeginn beitreten. Spielernummern und Spielstand sind zwei Stunden abrufbar. Die Spielleitung kann den Raum vorher schließen.</small><div id="net" role="status"></div>',(!id&&recentRoom()?action('netReturn','Zurück in den Raum','mint'):'')+(id?action('netJoin','Beitreten'):ready?action('netCreate','Raum erstellen')+minor('choose','Auswahl ändern'):action('choose','Auswahl ändern')+minor('own','Meine Karten'))+back())
 }
 function clearRoom(){
  clearTimeout(pollTimer);epoch++;queued=null;remote=null;remoteBusy=false;revealed=false
@@ -78,7 +79,9 @@ async function contact(op){
    try{sessionStorage.setItem('krach.room.'+id,token)}catch{storageError=true}
   }
   const input={id,token,op,rev:remote?.rev}
-  if(op==='create'||op==='again')input.pool=roomDeck()
+  if(op==='create'||op==='again'){
+   input.pool=roomDeck(op==='again'&&lastRoom===id?dealtHere:new Set())
+  }
   const pendingText={create:'Raum wird erstellt …',join:'Verbinde …',again:'Karten werden gemischt …'}
   if(pendingText[op]&&by('net'))by('net').textContent=pendingText[op]
   const res=await fetch('/api/room',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(input),signal:AbortSignal.timeout(9000)})
@@ -91,6 +94,12 @@ async function contact(op){
    }catch{}
    clearRoom();mode='room';display('<h2>Raum beendet</h2>',back());return}
   if(!res.ok)throw Error(data.error||'Bitte nochmals versuchen.')
+  // Only remember successful deals on this host until the page is reloaded.
+  if(input.pool&&(op==='create'||data.rev===input.rev+1&&data.phase==='play')){
+   if(lastRoom!==data.id||input.pool.some(i=>dealtHere.has(i)))dealtHere.clear()
+   lastRoom=data.id
+   for(const i of input.pool)dealtHere.add(i)
+  }
   if(op==='create'||op==='join'){
    try{
     sessionStorage.setItem('krach.room.'+data.id,data.token||token)

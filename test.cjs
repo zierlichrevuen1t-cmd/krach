@@ -18,7 +18,7 @@ const section={...element}
 const dom={...element,getElementById:id=>els[id]??={value:0},querySelector:s=>s==='section'?section:element,scrollTo(){}}
 function menu(){
  const entries=Array.from(element.innerHTML.matchAll(/data-act="([^"]+)" class="([^"]+)">([^<]+)</g),m=>[m[1],m[3]])
- assert.deepEqual(entries,[['free','Freies Spiel'],['setup','Teamspiel'],['netIntro','Mehrere Handys'],['stats','Statistik · Karten · Sicherung']])
+ assert.deepEqual(entries,[['free','Freies Spiel'],['setup','Teamspiel'],['netIntro','Mehrere Handys'],['own','Meine Karten'],['stats','Statistik & Sicherung']])
  assert.doesNotMatch(section.innerHTML,/data-act="(?:resume|guide0)"/)
 }
 function startTwo(c,seats=2){
@@ -48,10 +48,10 @@ assert(!/Karten gespielt|resetDeck|Gespielte Karten zurücksetzen|resetPrompt/.t
 
 assert.equal(new Set(a.words).size,1500)
 const counts=(ids,app)=>[1,2,3].map(l=>ids.filter(i=>app.meta[i]===l).length)
-const deckSize=240,tiers=[80,80,80]
+const deckSize=480,tiers=[160,160,160]
 assert.deepEqual(counts(a.eligible(),a),tiers)
 assert.equal(new Set(a.words.map(x=>x.toLowerCase().replace(/[^a-zäöüß]/g,''))).size,1500)
-assert(!/Kartenauswahl|Bunter Mix|Alle Themen|data-act="options"|id="lvl"/.test(code))
+assert.match(section.innerHTML,/480 Karten · Auswahl ändern/)
 const standard=new Set(a.eligible())
 const titles=[...standard].map(i=>a.words[i])
 assert.equal(standard.size,deckSize)

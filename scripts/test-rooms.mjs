@@ -100,9 +100,11 @@ for(let count=2;count<=8;count++){
   await g.contact('join');participants.push(g)
  }
  await host.contact('poll');await host.contact('start')
+ const across=new Set()
  for(let round=0;round<3;round++){
   if(round)await host.onlineAction('netAgain')
   const dealt=JSON.parse(DB.db.prepare('SELECT data FROM rooms WHERE id=?').get(host.r.id).data).deck
+  assert(dealt.every(id=>!across.has(id)));for(const id of dealt)across.add(id)
   const spread=participants.map(()=>[0,0,0])
   const openingSeat=host.r.active
   assert.equal(openingSeat,round*(10%count||1)%count)
