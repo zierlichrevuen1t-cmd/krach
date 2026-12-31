@@ -1,0 +1,481 @@
+﻿Kartennummer;Bisheriger Begriff;Entscheidung;Aktueller Begriff;Stufe bisher;Stufe jetzt;Begründung
+0;Hund;Behalten;Hund;Leicht;Leicht;Bellen ist deutlich vom langen Heulen des Wolfs zu unterscheiden.
+1;Katze;Behalten;Katze;Leicht;Leicht;Miauen hat einen gut erkennbaren Tonverlauf. Schnurren ist keine zweite Karte.
+2;Kuh;Behalten;Kuh;Leicht;Leicht;Das tiefe, lang gezogene Muhen trägt die Lösung allein.
+3;Schaf;Behalten;Schaf;Leicht;Leicht;Das zittrige Blöken ist trotz ähnlicher Ziegenlaute eindeutig genug.
+5;Pferd wiehert;Behalten;Pferd wiehert;Leicht;Leicht;Das Wiehern grenzt den Ruf vom Schnauben und den Hufen ab.
+7;Löwe brüllt;Behalten;Löwe brüllt;Leicht;Leicht;Das tiefe Brüllen zählt. Der Drache braucht zusätzlich einen Feuerstoß.
+8;Affe;Behalten;Affe;Leicht;Leicht;Die kurzen, wechselnden Rufe reichen aus. Der Gorilla hat zusätzlich Brusttrommeln.
+9;Hahn kräht;Behalten;Hahn kräht;Leicht;Leicht;Der typische Weckruf unterscheidet den Hahn vom Gackern der Hühner.
+11;Biene;Behalten;Biene;Leicht;Leicht;Ein gleichmäßiges, an- und abschwellendes Summen genügt. Die kaum erratbare Glasscheibe entfällt.
+12;Eule;Behalten;Eule;Leicht;Leicht;Ein tiefer, hohler Doppelruf ist ohne Wörter erkennbar.
+13;Schlange;Präzisiert;Schlange zischt;Leicht;Leicht;Das Zischen unterscheidet diese Karte von der rasselnden Klapperschlange.
+14;Schwein;Behalten;Schwein;Leicht;Leicht;Grunzen oder Quieken sind geläufig und ohne Requisiten möglich.
+15;Möwe;Präzisiert;Möwe schreit;Mittel;Mittel;Der gedehnte, hohe Schrei ist treffender als der bloße Tiername.
+16;Wolf;Präzisiert;Wolf heult;Leicht;Leicht;Der lange Ruf grenzt die Karte vom bellenden Hund ab.
+17;Specht;Präzisiert;Specht klopft;Leicht;Leicht;Die rasche Folge harter Schläge unterscheidet sich vom Klopfen an einer Tür.
+18;Delfin;Behalten;Delfin;Mittel;Knifflig;Schnelle Klicklaute und helle Pfiffe sind charakteristischer als ein beliebiger Tierlaut.
+20;Martinshorn;Behalten;Martinshorn;Leicht;Leicht;Der Wechsel zweier klarer Tonhöhen erleichtert die Zuordnung zum Einsatzfahrzeug.
+21;Motorrad;Behalten;Motorrad;Leicht;Leicht;Das wiederholte Aufdrehen des Motors trennt das Motorrad vom gleichmäßig tuckernden Traktor.
+22;Hubschrauber;Behalten;Hubschrauber;Leicht;Leicht;Der markante Rotortakt ist schnell erkennbar.
+23;Dampflok;Behalten;Dampflok;Leicht;Leicht;Das rhythmische Zischen und ein hoher Pfiff gehören als eine Aufgabe zusammen.
+24;Rennwagen;Präzisiert;Rennwagen rast vorbei;Leicht;Mittel;Ein klarer Tonhöhenwechsel im Vorbeifahren unterscheidet den Wagen vom Rennstart.
+25;Flugzeug;Präzisiert;Flugzeug hebt ab;Leicht;Leicht;Das anschwellende Triebwerk präzisiert die Aufgabe gegenüber dem Helikopter.
+26;Traktor;Präzisiert;Traktor tuckert;Leicht;Mittel;Der tiefe, gemächliche Motortakt lässt sich gut nachmachen.
+27;Fahrradklingel;Behalten;Fahrradklingel;Leicht;Leicht;Ein kurzes, helles Doppelringeln ist auch in der Übungsrunde verständlich.
+28;Autohupe;Behalten;Autohupe;Leicht;Leicht;Ein kurzer, kräftiger Hupton genügt. Die Art oder das Baujahr des Wagens spielt keine Rolle.
+29;Rakete;Präzisiert;Raketenstart;Leicht;Mittel;Ein anschwellender Schub unterscheidet den Start vom Feuerwerk mit Knallen.
+30;Gewitter;Behalten;Gewitter;Leicht;Leicht;Donnergrollen ist ein eigenständiges Merkmal neben dem Regen.
+31;Regen;Behalten;Regen;Leicht;Leicht;Viele kleine, unregelmäßige Tropfen reichen aus. Ein gesonderter Hagelschauer entfällt.
+32;Wind heult;Behalten;Wind heult;Leicht;Leicht;Ein an- und abschwellendes Heulen unterscheidet sich vom prasselnden Regen.
+33;Meeresrauschen;Behalten;Meeresrauschen;Leicht;Mittel;Wiederkehrende Wellen grenzen das Meer von gleichmäßigem Wasserrauschen ab.
+34;Feuer knistert;Behalten;Feuer knistert;Leicht;Mittel;Kurze, unregelmäßige Knacklaute ergeben das typische Knistern.
+36;Wecker;Präzisiert;Wecker klingelt;Leicht;Leicht;Das wiederholte Klingeln am Morgen unterscheidet sich vom einzelnen Türklingeln.
+37;Türklingel;Behalten;Türklingel;Leicht;Leicht;Der typische Zweiklang ist mit der Stimme leicht nachzuahmen.
+39;Föhn;Behalten;Föhn;Leicht;Leicht;Ein gleichmäßiges Gebläse mit Stufenwechsel grenzt sich vom pulsierenden Ventilator ab.
+40;Bohrmaschine;Behalten;Bohrmaschine;Leicht;Leicht;Das hohe Anlaufen und der Widerstand beim Bohren lassen sich rein akustisch darstellen.
+41;Küchenmixer;Behalten;Küchenmixer;Leicht;Mittel;Der Motor läuft kurz an, erreicht eine hohe Drehzahl und stoppt abrupt. Der Inhalt ist unerheblich.
+42;Wasserkessel pfeift;Behalten;Wasserkessel pfeift;Leicht;Mittel;Das länger werdende, hohe Pfeifen über kochendem Wasser ist ein vertrautes Signal.
+43;Toilettenspülung;Behalten;Toilettenspülung;Leicht;Leicht;Rauschen, Strudel und auslaufendes Wasser ergeben eine bekannte Folge.
+44;Telefon klingelt;Behalten;Telefon klingelt;Leicht;Leicht;Eine wiederholte Klingelfolge unterscheidet den Anruf vom kurzen Nachrichtenton.
+45;Rasenmäher;Behalten;Rasenmäher;Leicht;Mittel;Wechselnde Motorlast und das gleichmäßige Schneiden lassen sich als Serie nachahmen.
+46;Tür quietscht;Behalten;Tür quietscht;Leicht;Leicht;Ein langer, sich verändernder Quietschlaut ist vom kurzen Türklopfen gut zu unterscheiden.
+47;Kuckucksuhr;Behalten;Kuckucksuhr;Leicht;Leicht;Der doppelte Ruf zur vollen Stunde ist charakteristisch und ohne abgelesene Uhrzeit möglich.
+48;Trompete;Behalten;Trompete;Leicht;Leicht;Ein heller, kräftig angesetzter Blechblaston ist ein bekanntes Klangbild.
+49;Geige;Behalten;Geige;Leicht;Mittel;Ein streichender, leicht schwankender hoher Ton ist charakteristisch.
+50;Schlagzeug;Behalten;Schlagzeug;Leicht;Leicht;Ein frei erfundener Wechsel von Trommeln und Becken ergibt den Grundbegriff.
+51;Operngesang;Behalten;Operngesang;Leicht;Leicht;Ein langer, schwingender Vokal reicht. Es muss kein bestimmtes Stück erkennbar sein.
+53;Niesen;Behalten;Niesen;Leicht;Leicht;Der abrupte Ausstoß nach einem Einatmen ist leicht zu imitieren.
+54;Schluckauf;Behalten;Schluckauf;Leicht;Leicht;Kurze, wiederkehrende Hickser ergeben einen bekannten Rhythmus.
+55;Gähnen;Behalten;Gähnen;Leicht;Leicht;Der lange, abfallende Atemlaut ist eindeutig.
+56;Zähneputzen;Behalten;Zähneputzen;Leicht;Leicht;Das schnelle Bürsten ist von den gleichmäßigen Tönen des Elektrorasierers unterscheidbar.
+57;Gurgeln;Behalten;Gurgeln;Leicht;Leicht;Die blubbernde Stimme ist auch ohne echtes Wasser imitierbar.
+58;Husten;Behalten;Husten;Leicht;Leicht;Ein kurzer Hustenstoß ist leicht vom Niesen zu trennen.
+59;Lachen;Behalten;Lachen;Leicht;Leicht;Eine natürliche, frei gewählte Lache reicht für die Grundkarte.
+60;Baby weint;Behalten;Baby weint;Leicht;Leicht;Der hohe wiederkehrende Schrei unterscheidet sich vom leisen Schluchzen.
+61;Herzschlag;Behalten;Herzschlag;Leicht;Leicht;Ein regelmäßiger Doppelimpuls ist gut erkennbar. Ein Herzmonitor piept dagegen elektronisch.
+62;Kuss;Präzisiert;Kussgeräusch;Leicht;Leicht;Der neue Titel betont den nachgemachten Laut und vermeidet die Aufforderung zu Körperkontakt.
+63;Schlürfen;Behalten;Schlürfen;Leicht;Leicht;Der lang gezogene Sog durch die Lippen unterscheidet sich vom hörbaren Schlucken.
+65;Applaus;Behalten;Applaus;Leicht;Leicht;Klatschen ergibt ein direkt erkennbares Geräusch.
+66;Ballon platzt;Behalten;Ballon platzt;Leicht;Leicht;Ein Knall nach dem Aufblasen ist vom langsamen Entweichen der Luft zu unterscheiden.
+67;Popcorn poppt;Behalten;Popcorn poppt;Leicht;Leicht;Unregelmäßiges, immer schnelleres Aufplatzen ist ein eindeutiges Muster.
+68;Tischtennis;Behalten;Tischtennis;Leicht;Mittel;Der schnelle Wechsel leichter Schläge mit hohlem Aufspringen ist ein eigener Spielrhythmus.
+69;Schreibmaschine;Behalten;Schreibmaschine;Mittel;Mittel;Das harte Tippen mit Klingelton und Wagenrücklauf unterscheidet sich von der Computertastatur.
+70;Kettensäge;Behalten;Kettensäge;Mittel;Mittel;Das Aufheulen des Motors mit schneidender Kette ist gut wiedererkennbar.
+71;Roboter;Behalten;Roboter;Leicht;Leicht;Abgehackte elektronische Sprachlaute sind auch ohne verständliche Wörter möglich.
+72;Gespenst;Behalten;Gespenst;Leicht;Leicht;Ein schwebendes, langgezogenes Heulen ist ein vertrauter Fantasielaut.
+73;Laserschuss;Behalten;Laserschuss;Leicht;Mittel;Ein kurzer, stark fallender elektronischer Ton ist als Science-Fiction-Effekt bekannt.
+74;Feuerwerk;Behalten;Feuerwerk;Leicht;Leicht;Pfeifende Aufstiege mit mehreren Knallfolgen unterscheiden sich vom einzelnen Raketenstart.
+75;Flipperautomat;Behalten;Flipperautomat;Knifflig;Knifflig;Rasche harte Anschläge und elektronische Punkteklänge ergeben den Automaten.
+76;Quietscheente;Behalten;Quietscheente;Leicht;Leicht;Die kurze Quetschbewegung ist als hoher Laut hörbar. Ein Entenruf allein gehört zur Tierkarte.
+77;Fotoapparat;Präzisiert;Kamera löst aus;Leicht;Mittel;Der markante Auslöser unterscheidet sich vom mehrteiligen Selbstauslöser.
+78;Schlüsselbund;Präzisiert;Schlüssel klimpern;Mittel;Leicht;Viele kleine Metalltöne sind die Lösung. Im Schloss ist ein Drehen und Einrasten gefragt.
+79;Türklopfen;Behalten;Türklopfen;Leicht;Leicht;Ein kurzes Klopfmuster ist leicht nachzuahmen.
+81;Truthahn;Behalten;Truthahn;Mittel;Mittel;Der rollende Ruf grenzt den Truthahn vom gewöhnlichen Huhn ab.
+82;Gans;Präzisiert;Gans schnattert;Leicht;Leicht;Die rauen, kurzen Rufe lassen sich vom Gackern absetzen.
+84;Taube;Präzisiert;Taube gurrt;Leicht;Leicht;Gurren präzisiert den gesuchten Vogelklang.
+85;Krähe;Präzisiert;Krähe krächzt;Leicht;Leicht;Der raue Ruf unterscheidet die Krähe von hellem Zwitschern.
+87;Vogelgezwitscher;Behalten;Vogelgezwitscher;Leicht;Leicht;Eine kurze Folge verschiedener heller Töne genügt. Die Vogelart ist egal.
+88;Storch klappert;Behalten;Storch klappert;Mittel;Knifflig;Das rhythmische Schnabelklappern ist ein eigener, markanter Klang.
+91;Walgesang;Behalten;Walgesang;Mittel;Mittel;Lange, gleitende Töne unterscheiden sich vom kurzen Klicken des Delfins.
+95;Hirsch röhrt;Behalten;Hirsch röhrt;Mittel;Knifflig;Das raue Röhren ist nachmachbar, verlangt aber etwas Tierkenntnis.
+97;Maus piepst;Behalten;Maus piepst;Leicht;Leicht;Kurze hohe Laute sind einfach. Eine Stimme im Stimmbruch wechselt dagegen die Tonhöhe.
+100;Grille zirpt;Behalten;Grille zirpt;Mittel;Mittel;Regelmäßige hohe Impulse unterscheiden die Grille vom durchgehenden Summen.
+103;Klapperschlange;Präzisiert;Klapperschlange rasselt;Mittel;Mittel;Das trockene Rasseln ist hier der entscheidende Unterschied zur zischenden Schlange.
+104;Hufgetrappel;Behalten;Hufgetrappel;Leicht;Mittel;Ein wiederholter Galopprhythmus ist ohne Tierstimme oder Bewegung erkennbar.
+107;Hühner gackern;Behalten;Hühner gackern;Leicht;Leicht;Das vielstimmige Gackern klingt anders als ein einzelner Hahn.
+108;Gorilla trommelt;Behalten;Gorilla trommelt;Mittel;Mittel;Ruf und Brusttrommeln ergeben eine hörbare Kombination.
+113;Fisch schnappt Luft;Entfernt;;Knifflig;;Der Fisch selbst bleibt stumm. Nach Luft schnappen könnte ebenso ein erschöpfter Mensch.
+115;Elefant spritzt Wasser;Behalten;Elefant spritzt Wasser;Knifflig;Knifflig;Trompeten und ein Wasserschwall unterscheiden die Szene vom niesenden Elefanten.
+119;Hagel;Entfernt;;Leicht;;Ein prasselnder Schauer und Hagel liefern beim Nachmachen fast dieselbe Lösung. Regen bleibt.
+121;Vulkanausbruch;Behalten;Vulkanausbruch;Mittel;Knifflig;Ein Aufbau von Grollen zum Ausbruch unterscheidet sich von blubbernder Lava.
+123;Bach plätschert;Behalten;Bach plätschert;Leicht;Mittel;Das fließende Plätschern ist vom einzelnen Wassertropfen unterscheidbar.
+124;Wasserhahn tropft;Behalten;Wasserhahn tropft;Leicht;Leicht;Einzelne Tropfen mit Pausen sind leicht darzustellen.
+125;Knackendes Eis;Entfernt;;Mittel;;Ein Reißen allein verrät das Material nicht. Das Einbrechen mit anschließendem Platschen ist besser erkennbar.
+126;Laub raschelt;Entfernt;;Leicht;;Das Rascheln imitiert sich wie das Knüllen von Papier. Ohne sichtbare Blätter gibt es keine klare Trennung.
+128;Steinschlag;Entfernt;;Mittel;;Eine Reihe von Aufschlägen könnte von vielen fallenden Dingen kommen. Die Herkunft der Steine bleibt offen.
+130;Schritte im Schnee;Behalten;Schritte im Schnee;Mittel;Mittel;Der Wechsel zwischen Links und Rechts mit trockenem Knirschen prägt die Lösung.
+131;Pfützensprung;Präzisiert;Sprung in Pfütze;Leicht;Mittel;Der einzelne Schritt und das Spritzen bilden eine klarere Handlungsfolge.
+134;Echo;Behalten;Echo;Leicht;Leicht;Die leiser werdende Wiederholung desselben Lauts funktioniert auch ohne Wörter.
+136;Ast knackt;Entfernt;;Leicht;;Der einzelne Knacklaut ist mit dem Knacken einer Nuss austauschbar. Der fallende Baum hat einen markanteren Verlauf.
+138;Scheibenwischer;Behalten;Scheibenwischer;Leicht;Mittel;Das wiederholte Hin und Her mit kurzem Quietschen ergibt einen wiedererkennbaren Takt.
+139;Blinker;Entfernt;;Mittel;;Ein Ticken allein klingt wie eine Uhr. Das Fahrzeug müsste zusätzlich erklärt werden.
+140;Platter Reifen;Präzisiert;Reifen verliert Luft;Mittel;Leicht;Das Entweichen der Luft ist hörbar, der platte Reifen als Zustand kaum.
+141;Bremsen quietschen;Behalten;Bremsen quietschen;Leicht;Leicht;Der lange, schrille Bremslaut endet abrupt. Dazu braucht es keine Bewegung.
+142;Motor stottert;Behalten;Motor stottert;Mittel;Leicht;Die Aussetzer machen den Klang auch ohne genaue Fahrzeugart eindeutig.
+144;Einparkhilfe;Präzisiert;Einparkhilfe piept;Leicht;Mittel;Immer kürzere Pausen bis zum Dauerton unterscheiden die Einparkhilfe vom Lkw beim Rückwärtsfahren.
+145;Lkw fährt rückwärts;Behalten;Lkw fährt rückwärts;Mittel;Mittel;Die regelmäßigen Warntöne mit Motorlauf unterscheiden sich vom schneller piependen Parksensor.
+146;Waschstraße;Behalten;Waschstraße;Knifflig;Knifflig;Wasser, große rotierende Bürsten und Gebläse ergeben einen markanten Ablauf.
+151;Fahrradpumpe;Entfernt;;Mittel;;Das rhythmische Pumpen verrät das Fahrrad nicht. Das Aufblasen eines Ballons kommt derselben Lösung sehr nahe.
+154;Bahnschranke schließt;Behalten;Bahnschranke schließt;Knifflig;Knifflig;Warnglocke, Senken der Schranke und eine vorbeifahrende Bahn sind kombinierbar.
+156;Schiffshorn;Behalten;Schiffshorn;Leicht;Mittel;Ein tiefer, langer Ton bildet einen klaren Gegensatz zur Autohupe.
+157;Motorboot;Präzisiert;Motorboot fährt los;Mittel;Knifflig;Das Zusammenspiel von Motor und Wasser grenzt das Boot vom Fahrzeug an Land ab.
+158;Ruderboot;Präzisiert;Rudern;Mittel;Mittel;Regelmäßiges Eintauchen und Ziehen der Ruder ist die erkennbare Handlung.
+159;Segel im Wind;Präzisiert;Segelboot im Sturm;Knifflig;Knifflig;Wellen, Wind und ein schlagendes Segel liefern mehr Anhaltspunkte als das Segel für sich allein.
+160;Anker werfen;Behalten;Anker werfen;Knifflig;Knifflig;Eine ablaufende Kette mit anschließendem Platschen unterscheidet den Anker vom Ruder.
+161;U-Boot-Sonar;Behalten;U-Boot-Sonar;Knifflig;Knifflig;Einzelne helle Impulse mit langem Nachhall sind als Sonar erkennbar.
+163;Heißluftballon;Entfernt;;Knifflig;;Ein fauchender Brenner könnte ebenso zu einem Gasherd gehören. Der schwebende Ballon bleibt unsichtbar.
+168;Bustüren öffnen;Entfernt;;Mittel;;Zischen und Türbewegung können ebenso von Zugtüren stammen. Die Karte mit Warnton bleibt.
+169;Müllabfuhr;Präzisiert;Mülltonne entleeren;Knifflig;Knifflig;Rollen, Hydraulik und polternder Inhalt beschreiben die gesuchte Müllabfuhr genauer.
+171;Bagger;Entfernt;;Mittel;;Das Schaben in Verbindung mit einem Motor passt auf viele Arbeitsmaschinen.
+174;Pferdekutsche;Behalten;Pferdekutsche;Mittel;Knifflig;Hufe verbunden mit rollenden Rädern machen die Kutsche zur Kombination.
+176;Autoalarm;Behalten;Autoalarm;Leicht;Mittel;Wiederholte Alarmschleifen sind vom Zweiton des Martinshorns unterscheidbar.
+177;Mikrowelle piept;Behalten;Mikrowelle piept;Leicht;Mittel;Brummen und mehrere kurze Signaltöne trennen die Mikrowelle vom Wecker.
+179;Espressomaschine;Behalten;Espressomaschine;Knifflig;Knifflig;Mahlen, Pumpen und das Einlaufen in eine Tasse ergeben eine komplexere Folge.
+180;Milch aufschäumen;Entfernt;;Mittel;;Das Zischen mit Blubbern lässt die Milch offen und ist Teil der deutlicheren Espressomaschine.
+181;Toast springt hoch;Behalten;Toast springt hoch;Leicht;Mittel;Ein kurzer Federlaut mit Anschlag reicht für den Toaster.
+185;Schnellkochtopf;Entfernt;;Mittel;;Das Zischen liefert eine sehr ähnliche Lösung wie der pfeifende Wasserkessel.
+187;Spiegelei brutzelt;Behalten;Spiegelei brutzelt;Leicht;Mittel;Das anhaltende Zischen in der Pfanne unterscheidet sich vom Aufschlagen eines Eis. Braten in der Pfanne genügt als Lösung.
+188;Wasser kocht über;Behalten;Wasser kocht über;Leicht;Mittel;Blubbern und anschließendes Zischen beim Überlaufen geben der Karte zwei Teile.
+191;Gemüse hacken;Behalten;Gemüse hacken;Knifflig;Mittel;Schnelle, gleichmäßige Messerschläge auf dem Brett sind der akustische Kern.
+192;Eier aufschlagen;Behalten;Eier aufschlagen;Knifflig;Mittel;Schalenbruch und ein weiches Plumpsen unterscheiden die Aufgabe vom Braten.
+193;Messer wetzen;Behalten;Messer wetzen;Mittel;Knifflig;Einander abwechselnde metallische Streichlaute sind von Sägen und Hacken unterscheidbar.
+195;Pfeffermühle;Entfernt;;Knifflig;;Das trockene Mahlen lässt Gewürz und Gerät offen.
+196;Dosenöffner;Entfernt;;Knifflig;;Die Kurbel und das Knacken sind ohne sichtbare Dose zu unspezifisch.
+198;Getränkedose öffnen;Behalten;Getränkedose öffnen;Leicht;Mittel;Ein metallisches Aufknacken mit entweichender Kohlensäure ist markant.
+199;Limonade einschenken;Behalten;Limonade einschenken;Mittel;Mittel;Das Gluckern und die aufsteigenden Bläschen sind gut hörbar. Jedes sprudelnde Getränk zählt.
+200;Eiswürfel klirren;Entfernt;;Leicht;;Das leise Klirren kann ebenso vom Teelöffel im Glas stammen. Das Anstoßen hat einen klareren Rhythmus.
+201;Cocktailshaker;Behalten;Cocktailshaker;Knifflig;Knifflig;Schnell und gleichmäßig geschütteltes Eis mit Flüssigkeit hat einen eigenen Rhythmus.
+202;Gläser anstoßen;Behalten;Gläser anstoßen;Leicht;Mittel;Ein kurzer Kontakt zweier Gläser mit hellem Nachklang ist gut zu erkennen.
+204;Durstiges Trinken;Präzisiert;Gierig trinken;Leicht;Leicht;Mehrere rasche Schlucke und erleichtertes Ausatmen betonen das Tempo.
+205;Apfelbiss;Behalten;Apfelbiss;Leicht;Leicht;Der knackige Biss mit anschließendem Kauen ist gut nachahmbar.
+208;Bonbon auspacken;Entfernt;;Mittel;;Das Rascheln verrät den Inhalt der Verpackung nicht. Beim Geschenk ist die Reaktion stärker.
+209;Kaugummiblase platzt;Behalten;Kaugummiblase platzt;Leicht;Mittel;Kauen, Aufblasen und der kleine Knall sind eine andere Folge als beim Luftballon.
+211;Sprühsahne;Entfernt;;Mittel;;Das Zischen allein lässt sich weder Sahne noch einer bestimmten Sprühdose zuordnen.
+212;Ketchupflasche spritzt;Behalten;Ketchupflasche spritzt;Knifflig;Knifflig;Luft und ein plötzlicher Spritzer lassen die fast leere Flasche erkennen.
+213;Spaghetti durchbrechen;Entfernt;;Mittel;;Ein trockener Bruch kann ebenso zu einem Ast oder einem Keks gehören. Die Nudelsorte ist nicht hörbar.
+218;Nähmaschine;Behalten;Nähmaschine;Mittel;Mittel;Das gleichmäßige Rattern mit Beschleunigung passt zur Nadelbewegung.
+219;Elektrorasierer;Entfernt;;Mittel;;Ein helles elektrisches Brummen könnte ebenso ein Haarschneider oder eine Zahnbürste sein.
+221;Dusche;Präzisiert;Dusche läuft;Leicht;Leicht;Gleichmäßiger Wasserstrahl ist die Aufgabe. Die singende Person gehört zu einer anderen Karte.
+222;Abfluss gluckert;Behalten;Abfluss gluckert;Knifflig;Mittel;Das Gluckern beim Ablaufen von Wasser ist verständlich und vertraut.
+225;Rollladen hochziehen;Entfernt;;Mittel;;Das Rattern könnte von jedem Rolltor oder einer Jalousie stammen. Die Richtung lässt sich kaum hören.
+226;Schlüssel im Schloss;Behalten;Schlüssel im Schloss;Mittel;Mittel;Einstecken, Drehen und Einrasten bilden eine andere Folge als loses Schlüsselklimpern.
+228;Reißverschluss;Behalten;Reißverschluss;Leicht;Leicht;Der durchgehende schnelle Zahnlaut ist vom reißenden Klettverschluss abgrenzbar.
+229;Klettverschluss;Behalten;Klettverschluss;Leicht;Mittel;Viele kleine, raue Abrisse sind das typische Geräusch.
+232;Treppe knarrt;Behalten;Treppe knarrt;Mittel;Mittel;Mehrere knarrende Schritte unterscheiden die Treppe vom langen Quietschen der Tür.
+234;Glas zerbricht;Behalten;Glas zerbricht;Leicht;Leicht;Ein hoher Aufprall mit nachklingenden Splittern ist eindeutig.
+235;Topfdeckel klappert;Behalten;Topfdeckel klappert;Mittel;Knifflig;Der Deckel hebt und senkt sich über blubberndem Wasser. Das Klappern ist entscheidend.
+236;Besteck fällt herunter;Entfernt;;Mittel;;Die fallenden Metallstücke sind auch als Schlüsselbund oder klapperndes Geschirr lösbar.
+238;Boden fegen;Behalten;Boden fegen;Mittel;Mittel;Regelmäßiges Hin- und Herstreichen ist ohne Besen nachmachbar.
+241;Luftmatratze aufpumpen;Entfernt;;Mittel;;Das rhythmische Pumpen benennt keinen Gegenstand. Als deutlichere Aufgabe bleibt das Aufblasen eines Ballons.
+242;Ballon verliert Luft;Präzisiert;Ballon flattert davon;Leicht;Leicht;Das flatternde Entweichen der Luft unterscheidet den Ballon vom zischenden Reifen.
+243;Rauchmelder;Behalten;Rauchmelder;Mittel;Leicht;Schrille, regelmäßige Töne sind von einem wechselnden Martinshorn unterscheidbar.
+245;Handsäge;Behalten;Handsäge;Mittel;Mittel;Das wiederholte Ziehen und Schieben ohne Motor unterscheidet sich von der Kettensäge.
+246;Presslufthammer;Behalten;Presslufthammer;Mittel;Mittel;Schnelle harte Impulse ergeben ein typisches Baustellengeräusch.
+249;Schweißgerät;Entfernt;;Knifflig;;Das Brutzeln ist auch in der Pfanne zu hören. Das Werkzeug wäre nur geraten.
+251;Rasensprenger;Behalten;Rasensprenger;Knifflig;Knifflig;Das langsame Schwenken und regelmäßig unterbrochene Spritzen sind charakteristisch.
+254;Klebeband abrollen;Behalten;Klebeband abrollen;Mittel;Mittel;Das klebrige Abrollen und kurze Abreißen unterscheiden sich vom reinen Papierriss.
+255;Schere schneidet Papier;Behalten;Schere schneidet Papier;Leicht;Leicht;Ein rhythmisches Schnippeln mit raschelndem Papier reicht.
+256;Papier zerreißen;Behalten;Papier zerreißen;Leicht;Leicht;Ein langer Riss ist vom kurzen Knüllen und Schneiden unterscheidbar.
+257;Papier zerknüllen;Behalten;Papier zerknüllen;Mittel;Leicht;Viele kleine Knisterlaute sind als Zusammenknüllen erkennbar.
+259;Kugelschreiber klickt;Entfernt;;Leicht;;Ein kurzer Doppelklick verrät das Schreibgerät nicht zuverlässig. Die Tastatur hat einen deutlicheren Rhythmus.
+261;Kreide quietscht;Behalten;Kreide quietscht;Mittel;Mittel;Ein langes, raues Quietschen ist dem Schultafelgeräusch zuzuordnen.
+262;Tacker;Entfernt;;Mittel;;Der kurze Schlag ist ohne das sichtbare Gerät kein klares Erkennungsmerkmal.
+264;Computertastatur;Präzisiert;Tippen auf Tastatur;Leicht;Leicht;Ein schnelles, unregelmäßiges Tippen ist als Schreibvorgang erkennbar.
+265;Mausklick;Entfernt;;Leicht;;Ein isolierter Klick kann ebenso von Schalter, Stift oder Taste stammen.
+266;Drucker;Behalten;Drucker;Mittel;Mittel;Papiereinzug, Druckgeräusch und Auswurf lassen sich als Ablauf erkennen.
+267;Papierschredder;Behalten;Papierschredder;Mittel;Mittel;Ratterndes Zerkleinern und raschelndes Papier unterscheiden sich vom Drucker.
+270;Einwahlmodem;Behalten;Einwahlmodem;Knifflig;Knifflig;Die Folge aus Wählen, hohen Pfeiftönen und Rauschen ist für Kenner markant.
+271;Handy vibriert;Behalten;Handy vibriert;Leicht;Leicht;Kurze Brummimpulse mit Pausen sind ohne Klingelton erkennbar.
+272;Besetztzeichen;Behalten;Besetztzeichen;Leicht;Mittel;Der gleichmäßige, abgehackte Telefonton steht für einen besetzten Anschluss.
+273;Kassette zurückspulen;Behalten;Kassette zurückspulen;Mittel;Knifflig;Das schnelle Hochdrehen der Spulen mit plötzlichem Stopp erfordert Gerätekenntnis.
+274;Supermarktkasse;Behalten;Supermarktkasse;Leicht;Mittel;Eine unregelmäßige Reihe von Scannertönen mit Kassengeräusch ist ein vertrauter Ablauf.
+276;Geldautomat zählt Scheine;Behalten;Geldautomat zählt Scheine;Knifflig;Knifflig;Tasten, Surren und das Zählen der Scheine ergeben eine erkennbar komplexe Folge.
+278;Fahrstuhl kommt an;Behalten;Fahrstuhl kommt an;Leicht;Mittel;Ein Ankunftston mit gleitenden Türen gibt dem Fahrstuhl einen eigenen Klang.
+279;Rollkoffer auf Treppen;Behalten;Rollkoffer auf Treppen;Knifflig;Knifflig;Die Rollen mit regelmäßigen harten Stößen heben sich vom Einkaufswagen ab.
+280;Bahnhofsdurchsage;Behalten;Bahnhofsdurchsage;Mittel;Knifflig;Verzerrtes Murmeln nach einem Signalton ist ohne verständliche Ansage möglich.
+281;Schulgong;Behalten;Schulgong;Leicht;Mittel;Ein weithin hörbares Schulsignal mit anschließendem Stimmengewirr ist charakteristisch.
+282;Kirchenglocken;Behalten;Kirchenglocken;Leicht;Leicht;Mehrere überlagerte, nachklingende Töne unterscheiden sich vom einzelnen Gong.
+284;Windspiel;Behalten;Windspiel;Mittel;Mittel;Viele unregelmäßig aufeinanderfolgende helle Töne unterscheiden sich vom Takt eines Glockenspiels.
+285;Metronom;Entfernt;;Mittel;;Der regelmäßige Takt klingt ohne Instrument fast wie die tickende Wanduhr.
+286;Triangel;Behalten;Triangel;Leicht;Mittel;Ein einzelner heller Metallton mit Nachklang ist charakteristisch.
+287;Xylophon;Behalten;Xylophon;Mittel;Mittel;Mehrere kurze, verschieden hohe Anschläge unterscheiden sich vom einzelnen Metallklang.
+288;Kastagnetten;Behalten;Kastagnetten;Knifflig;Knifflig;Trockenes, schnelles Holzklappern unterscheidet sich vom hellen Schellenton des Tamburins.
+289;Tamburin;Behalten;Tamburin;Mittel;Knifflig;Ein klarer Schlag mit kurzem Schellennachklang grenzt sich vom durchgehenden Rasseln ab.
+290;Rassel;Entfernt;;Mittel;;Wiederholtes Schütteln klingt fast wie das Tamburin. Die Schellen mit Schlag sind eindeutiger.
+291;Gong;Behalten;Gong;Leicht;Leicht;Der tiefe, lang ausklingende Schlag bildet einen Gegenpol zur Triangel.
+293;Schlagzeugbecken;Behalten;Schlagzeugbecken;Knifflig;Knifflig;Ein breiter, metallischer Schlag mit langem Rauschen unterscheidet sich vom Gong.
+295;E-Gitarre;Behalten;E-Gitarre;Leicht;Mittel;Verzerrte, gezogene Töne sind ohne Instrument oder bekannte Melodie möglich.
+298;Harfe;Behalten;Harfe;Mittel;Knifflig;Das schnelle Gleiten über mehrere gezupfte Töne hat einen eigenen Charakter.
+301;Kirchenorgel;Behalten;Kirchenorgel;Knifflig;Knifflig;Mehrere lange, tiefe Töne mit Nachhall stellen den großen Kirchenraum dar.
+302;Akkordeon;Behalten;Akkordeon;Mittel;Knifflig;Das An- und Abschwellen der gebundenen Töne ahmt die Bewegung des Balgs nach.
+303;Dudelsack;Behalten;Dudelsack;Mittel;Mittel;Ein durchgehender tiefer Ton mit heller, nasaler Oberstimme ist unverwechselbar.
+304;Mundharmonika;Behalten;Mundharmonika;Mittel;Knifflig;Der Wechsel von Ein- und Ausatemklängen unterscheidet sich vom langen Dudelsackton.
+307;Saxofon;Entfernt;;Mittel;;Ein einzelner rauer Blaston ist beim Nachmachen von anderen Blasinstrumenten kaum zu unterscheiden.
+309;Posaune;Behalten;Posaune;Mittel;Knifflig;Das stufenlose Gleiten zwischen Tonhöhen macht die Posaune erkennbar.
+310;Tuba;Entfernt;;Mittel;;Der tiefe Blaston liegt zu nah an Posaune und Schiffshorn.
+313;Jodeln;Behalten;Jodeln;Leicht;Leicht;Schnelle Wechsel der Stimmlage sind das entscheidende Merkmal.
+314;Beatboxen;Behalten;Beatboxen;Leicht;Leicht;Ein frei gewählter Rhythmus aus Mundlauten passt direkt zu den Spielregeln.
+316;Pfeifen;Behalten;Pfeifen;Leicht;Leicht;Ein selbst erfundener Pfeifton reicht. Er kann auch stimmlich imitiert werden.
+318;Platte hängt;Präzisiert;Schallplatte springt;Mittel;Knifflig;Ein kurzer Abschnitt wiederholt sich hörbar mit einem Knacken statt einfach zu verstummen.
+319;DJ scratcht;Behalten;DJ scratcht;Knifflig;Mittel;Ein schneller Wechsel von Vorwärts- und Rückwärtsklang ist stimmlich nachmachbar.
+320;Mikrofon pfeift;Behalten;Mikrofon pfeift;Knifflig;Mittel;Das plötzlich hohe Rückkopplungspfeifen unterscheidet sich vom normalen Pfeifen.
+321;Trommelwirbel;Behalten;Trommelwirbel;Leicht;Leicht;Viele schnelle Trommelschläge mit Spannungsaufbau grenzen sich vom normalen Rhythmus ab.
+322;Flüstern;Behalten;Flüstern;Leicht;Leicht;Ein luftiges Murmeln funktioniert ohne verständliche Wörter.
+323;Schluchzen;Behalten;Schluchzen;Leicht;Leicht;Unterbrochene, stockende Atemzüge lösen die Karte auch ohne Tränen.
+325;Seufzen;Behalten;Seufzen;Leicht;Leicht;Ein einzelnes, langes Ausatmen ist gut vom hastigen Keuchen zu trennen.
+327;Keuchen;Behalten;Keuchen;Leicht;Leicht;Der Wechsel kurzer Atemzüge hebt sich vom Seufzen ab. Das Geräusch lässt sich mit der Stimme nachahmen.
+328;Zähneklappern;Behalten;Zähneklappern;Leicht;Leicht;Das schnelle, rhythmische Klappern steht im Gegensatz zum Reiben beim Knirschen.
+329;Zähneknirschen;Behalten;Zähneknirschen;Mittel;Leicht;Ein mahlender Laut reicht als Imitation. Tatsächliches Knirschen ist unnötig.
+330;Räuspern;Behalten;Räuspern;Leicht;Leicht;Das kurze belegte Halsgeräusch ist ein klarer eigener Laut.
+331;Nase putzen;Behalten;Nase putzen;Leicht;Leicht;Der nasale Stoß mit einem Papiergeräusch ist erkennbar.
+333;Rülpsen;Behalten;Rülpsen;Leicht;Leicht;Der kurze tiefe Laut lässt sich stimmlich imitieren. Ein echter Rülpser ist unnötig.
+334;Pupsen;Behalten;Pupsen;Leicht;Leicht;Der komische Luftlaut ist mit Lippen oder Hand nachmachbar.
+335;Bauchknurren;Behalten;Bauchknurren;Leicht;Leicht;Ein tiefes, längeres Gluckern grenzt das Magenknurren von einem einzelnen Luftstoß ab.
+336;Schmatzen;Behalten;Schmatzen;Leicht;Leicht;Wiederholte, feuchte Mundgeräusche benötigen keine Hilfsmittel.
+337;Zunge schnalzen;Präzisiert;Zungenschnalzen;Leicht;Leicht;Die knappe Bezeichnung meint den einzelnen, hellen Mundlaut.
+343;Schlucken;Entfernt;;Mittel;;Ein einzelner Schluck gehört bereits zur deutlicheren Karte „Gierig trinken“.
+346;Baby brabbelt;Behalten;Baby brabbelt;Leicht;Leicht;Unverständliche Babysilben unterscheiden sich vom Weinen und erfordern keine Wörter.
+351;Lippen flattern;Entfernt;;Mittel;;Das Lippenflattern ist eine Technik zum Nachmachen vieler anderer Karten, etwa des Motors und des Pferdes.
+352;Stöckelschuhe;Präzisiert;Stöckelschuhe klackern;Mittel;Mittel;Der helle Doppelschritt hebt sich vom dumpfen Marschieren ab.
+353;Schritte in Flipflops;Entfernt;;Mittel;;Die Art der Sohle ist an den Schritten zu schwer zu erkennen. Die klackernden Absätze bleiben.
+354;Matschige Schritte;Präzisiert;Schritte im Matsch;Mittel;Mittel;Ein wiederholtes Schmatzen unter den Schritten beschreibt das Geräusch präziser.
+356;Marschieren;Behalten;Marschieren;Mittel;Leicht;Der gleichmäßige, betonte Schritt ist auch als Klopfrhythmus erkennbar.
+359;Stepptanz;Behalten;Stepptanz;Knifflig;Mittel;Wechselnde, schnelle Schuhschläge bilden einen Rhythmus statt normaler Schritte.
+360;Fingerknacken;Entfernt;;Leicht;;Ein nachgeahmtes Knacken lässt keinen Rückschluss auf die Finger zu. Niemand soll seine Gelenke belasten.
+363;Tennisaufschlag;Behalten;Tennisaufschlag;Mittel;Knifflig;Ein Aufspringen des Balls vor Schlag und Kraftlaut grenzt ihn von Tischtennis ab.
+365;Strike beim Bowling;Behalten;Strike beim Bowling;Mittel;Knifflig;Die rollende Kugel und das laute Durcheinander fallender Pins ergeben Bowling. Die genaue Anzahl der Pins ist unwichtig.
+366;Billardkugeln;Behalten;Billardkugeln;Mittel;Knifflig;Mehrere helle, harte Zusammenstöße und leiseres Rollen ergeben einen Billardtisch.
+368;Trillerpfeife;Behalten;Trillerpfeife;Leicht;Leicht;Der helle, vibrierende Pfiff unterscheidet sich vom einfachen Mundpfeifen.
+369;Torjubel;Behalten;Torjubel;Leicht;Leicht;Ein plötzlicher, lang gezogener Jubel der Menge ergibt einen bekannten Stadionklang.
+370;Vuvuzela;Behalten;Vuvuzela;Mittel;Mittel;Das lang gezogene, nasale Dröhnen hat sich als typischer Stadionton etabliert.
+371;Seilspringen;Behalten;Seilspringen;Leicht;Mittel;Ein rhythmisches Surren mit regelmäßigen Bodenkontakten ist akustisch darstellbar.
+373;Schwimmen;Präzisiert;Schwimmzüge;Leicht;Mittel;Gleichmäßiges Eintauchen und Atmen unterscheidet die Aktivität vom einzelnen Sprung ins Wasser.
+375;Taucher atmet;Behalten;Taucher atmet;Mittel;Mittel;Tiefes Einatmen und wiederkehrende Blasenschübe sind typisch für den Atemregler.
+380;Achterbahn;Behalten;Achterbahn;Leicht;Mittel;Das Rattern beim Aufstieg und ein abrupter Wechsel zu Kreischen sind charakteristisch.
+382;Autoscooter;Behalten;Autoscooter;Mittel;Knifflig;Elektrisches Surren und wiederholte kleine Zusammenstöße machen die Fahrt erkennbar.
+385;Schaukel knarzt;Behalten;Schaukel knarzt;Mittel;Mittel;Ein rhythmisches Knarren mit Pausen am Wendepunkt unterscheidet sich von einer Tür.
+387;Partytröte;Behalten;Partytröte;Leicht;Leicht;Ein heller, ausrollender Trötenton lässt sich mit den Lippen darstellen.
+390;Würfeln;Behalten;Würfeln;Leicht;Mittel;Schütteln und mehrere kurze, abklingende Kontakte auf der Tischfläche ergeben die Würfel.
+391;Karten mischen;Behalten;Karten mischen;Knifflig;Mittel;Schnelles, gleichmäßiges Ineinanderrutschen vieler Papierkanten klingt unverwechselbar.
+392;Dominosteine fallen;Behalten;Dominosteine fallen;Mittel;Knifflig;Eine längere Folge dichter werdender kleiner Schläge ergibt eine Kettenreaktion.
+394;Spielzeugauto aufziehen;Behalten;Spielzeugauto aufziehen;Knifflig;Knifflig;Aufziehen, Losrollen und langsames Auslaufen lassen das Spielzeug erkennen.
+396;Seifenblasen platzen;Entfernt;;Mittel;;Die Blasen platzen fast lautlos. Der angenommene Klang gleicht der Luftpolsterfolie.
+399;Luftpolsterfolie;Präzisiert;Luftpolsterfolie knallt;Leicht;Mittel;Kleine einzeln ausgelöste Knacklaute imitieren das Zerdrücken der Luftpolster.
+401;Feuerspeiender Drache;Behalten;Feuerspeiender Drache;Mittel;Mittel;Tiefes Brüllen und ein fauchender Feuerstoß bilden den entscheidenden Unterschied zum Löwen.
+402;Dinosaurier;Präzisiert;Brüllender Dino stampft;Leicht;Mittel;Tiefe Schritte mit Brüllen unterscheiden den Dinosaurier vom bloßen Löwenruf.
+403;Zombie;Behalten;Zombie;Leicht;Leicht;Schleppende Schritte mit kehligem Stöhnen sind ein bekanntes Geräuschbild.
+404;Vampir beißt zu;Behalten;Vampir beißt zu;Mittel;Knifflig;Ein Zischen mit Beißen und Schlürfen stellt den Fantasiebiss dar.
+405;Ufo landet;Behalten;Ufo landet;Mittel;Mittel;Ein schwebender, absinkender Ton mit Landegeräusch ist ein bekanntes Filmmotiv.
+406;Außerirdischer funkt;Entfernt;;Mittel;;Die Fantasiestimme ist akustisch kaum von Roboter und Funkgerät zu trennen.
+409;Schwertkampf;Behalten;Schwertkampf;Leicht;Mittel;Mehrere metallische Aufeinanderschläge mit kurzen Luftzügen ergeben das Duell.
+415;Rasselnde Zugbrücke;Behalten;Rasselnde Zugbrücke;Knifflig;Knifflig;Ketten, Knarren und ein schwerer Anschlag ergeben den Ablauf einer Zugbrücke.
+416;Riese stampft;Entfernt;;Leicht;;Tiefe Schritte allein verraten die Größe einer Figur nicht. Das Marschieren bleibt.
+421;Game Over;Präzisiert;Videospiel endet;Mittel;Knifflig;Eine absteigende elektronische Tonfolge vermittelt das Ende eines Videospiels ohne gesprochene Wörter.
+425;Radio sucht Sender;Behalten;Radio sucht Sender;Knifflig;Knifflig;Der Wechsel zwischen Rauschen und kurzen Stimmen oder Tönen lässt sich ohne Wörter darstellen.
+426;Filmprojektor;Entfernt;;Knifflig;;Das gleichmäßige Rattern verrät keinen Kinoprojektor. Es könnte eine Nähmaschine sein.
+427;Zahnarztbohrer;Behalten;Zahnarztbohrer;Leicht;Mittel;Der schrille, hohe Bohrton lässt sich vom tieferen Werkzeuggeräusch absetzen.
+428;Herzmonitor;Behalten;Herzmonitor;Knifflig;Mittel;Regelmäßige elektronische Impulse grenzen sich vom natürlichen Doppelklopfen des Herzens ab.
+430;Pflaster abziehen;Behalten;Pflaster abziehen;Mittel;Mittel;Der kurze Riss mit anschließender Reaktion unterscheidet sich vom langen Klebeband.
+432;Haarschnitt beim Friseur;Behalten;Haarschnitt beim Friseur;Knifflig;Knifflig;Schere und Haarschneider zusammen machen den Friseurbesuch erkennbar.
+448;Pferd schnaubt;Entfernt;;Mittel;;Schnauben ist bereits eine normale Antwort für Pferd. Das Wiehern ist eindeutiger.
+464;Vögel flattern auf;Behalten;Vögel flattern auf;Mittel;Mittel;Rasche Flügelschläge ergeben eine andere Lösung als der Vogelruf.
+468;Wolf mit Martinshorn;Präzisiert;Wolf und Sirene;Knifflig;Knifflig;Heulen mit wechselndem Alarmton konkretisiert die unklare Verbindung zum Martinshorn.
+471;Biber fällt Baum;Behalten;Biber fällt Baum;Knifflig;Knifflig;Nagen, Holzknacken und ein Aufprall ergeben eine Folge. Das Nagen ist wichtig.
+474;Wal bläst Wasser;Entfernt;;Knifflig;;Der Wasserstoß könnte ebenso vom Elefanten stammen. Beim Wal ist der Gesang viel charakteristischer.
+478;Frosch schnappt Fliege;Behalten;Frosch schnappt Fliege;Knifflig;Knifflig;Ein Surren, ein Schnappen und Quaken liefern drei erkennbare Teile.
+483;Küken schlüpft;Behalten;Küken schlüpft;Knifflig;Knifflig;Das Aufknacken der Schale vor dem Piepsen macht die Szene hörbar.
+487;Lava blubbert;Entfernt;;Mittel;;Das Blubbern lässt sich nicht zuverlässig von kochendem Wasser unterscheiden. Der Vulkanausbruch bleibt.
+498;Staudamm bricht;Entfernt;;Knifflig;;Knacken und Wasserrauschen führen auch zum Wasserrohrbruch. Die Größe des Bauwerks ist nicht hörbar.
+500;Baum fällt um;Behalten;Baum fällt um;Mittel;Mittel;Langes Knarzen vor einem tiefen Aufprall grenzt die Karte vom einzelnen Ast ab.
+504;Schneeball am Fenster;Entfernt;;Knifflig;;Weder der Schneeball noch das Fenster sind an einem dumpfen Treffer sicher erkennbar.
+505;Zelt im Wind;Entfernt;;Mittel;;Eine flatternde Plane lässt keinen Rückschluss auf ein Zelt zu. Das Segelboot hat zusätzlich hörbare Wellen.
+507;Stiefel im Sumpf;Entfernt;;Knifflig;;Das Losreißen mit einem Schmatzen klingt wie die bereits vorhandenen Schritte im Matsch.
+510;Auf Eis einbrechen;Präzisiert;Eis bricht ein;Mittel;Knifflig;Knacken und ein anschließendes Platschen ergeben zusammen mehr Anhaltspunkte als ein Riss im Eis.
+519;Auspuff knallt;Behalten;Auspuff knallt;Knifflig;Mittel;Auf Motorgeräusch folgt ein Knall. Das ist mehr als ein stotternder Motor.
+536;Fahrradkette springt ab;Behalten;Fahrradkette springt ab;Knifflig;Knifflig;Das rhythmische Surren wird durch metallisches Klackern unterbrochen.
+544;Sprung mit Skateboard;Präzisiert;Skateboard landet;Knifflig;Knifflig;Das Rattern kleiner Rollen vor und nach einem harten Aufprall deutet die Landung an.
+547;Zugpfeife;Entfernt;;Mittel;;Der Pfiff ist bereits eines der wichtigsten Erkennungsmerkmale der Dampflok.
+551;Zugtüren piepsen;Präzisiert;Zugtüren schließen;Mittel;Knifflig;Der Warnton und das anschließende Zuklappen machen die Aufgabe eindeutiger als ein einzelnes Piepen.
+553;Schnarchen im Zug;Behalten;Schnarchen im Zug;Knifflig;Mittel;Schnarchen setzt auf einem gleichmäßigen Fahrgeräusch ein. Beide Teile sind erkennbar.
+563;Flugzeugturbulenzen;Behalten;Flugzeugturbulenzen;Knifflig;Knifflig;Plötzliche Schwankungen des Triebwerks und erschrockene Reaktionen legen Turbulenzen nahe.
+581;Schiff rammt Eisberg;Behalten;Schiff rammt Eisberg;Knifflig;Knifflig;Schiffshorn, Schaben und Eisbruch stellen die Szene akustisch dar.
+593;Oldtimerhupe;Entfernt;;Mittel;;Die alte Hupe ist eine weitere Variante der Autohupe. Das Fahrzeugalter wird nicht hörbar.
+594;Eiswagen klingelt;Behalten;Eiswagen klingelt;Mittel;Knifflig;Eine wiederholte Klingelfolge und ein heranrollender Motor ergeben den Eiswagen.
+599;Türsummer;Entfernt;;Mittel;;Dauerhaftes Summen vor einer Tür ist von einer elektrischen Klingel kaum abzugrenzen.
+604;Türstopper federt;Entfernt;;Knifflig;;Das Nachschwingen einer Feder verrät nicht, dass sie an einer Tür sitzt.
+611;Klingeln und wegrennen;Präzisiert;Klingelstreich;Mittel;Mittel;Der bekannte Ausdruck fasst Klingeln und weglaufende Schritte zusammen.
+612;Ventilator eiert;Entfernt;;Knifflig;;Klappern und Brummen können von vielen Geräten kommen. Die verbogene Drehachse ist nicht hörbar.
+620;Saugglocke ploppt;Präzisiert;Pömpel ploppt;Knifflig;Knifflig;Ein kräftiger Sog und das Lösen mit einem Plopp reichen zum Erkennen. Saugglocke zählt ebenfalls.
+622;Wasserrohr platzt;Behalten;Wasserrohr platzt;Knifflig;Knifflig;Ein plötzlicher Riss mit anhaltendem Wasserstrahl unterscheidet sich vom tropfenden Hahn.
+628;Hose reißt;Behalten;Hose reißt;Mittel;Mittel;Ein längerer Stoffriss samt erschrockener Reaktion ist darstellbar.
+629;Gummiband schnalzt;Entfernt;;Mittel;;Ein einzelnes Schnalzen könnte auch mit Zunge, Fingern oder einer Peitsche entstanden sein.
+635;Schuhsohle quietscht;Entfernt;;Mittel;;Quietschendes Gummi verrät weder die Sohle noch das Schuhmodell. Es gibt bereits deutlichere Schrittgeräusche.
+641;Schlaflied summen;Behalten;Schlaflied summen;Leicht;Mittel;Ein sanftes Summen in ruhigem Wiegetakt genügt ohne Liedtext.
+650;Schwamm ausdrücken;Entfernt;;Mittel;;Wasser und ein Quetschlaut verraten den Schwamm nicht.
+651;Staubsauger frisst Socke;Präzisiert;Staubsauger verstopft;Knifflig;Knifflig;Das abrupte Stocken des Motors ist hörbar. Die Ursache der Verstopfung muss niemand mehr erraten.
+652;Saugroboter stößt an;Entfernt;;Knifflig;;Der Unterschied zwischen einem Saugroboter und einem gewöhnlichen Staubsauger ist zu stark vom sichtbaren Gerät abhängig.
+654;Waschmaschine hüpft;Behalten;Waschmaschine hüpft;Knifflig;Knifflig;Das rhythmische Poltern beim Schleudern macht die Aufgabe gut spielbar.
+660;Spraydose schütteln;Behalten;Spraydose schütteln;Knifflig;Knifflig;Die bewegliche Kugel in der Dose unterscheidet das Schütteln vom eigentlichen Sprühen.
+662;Flaschen im Altglas;Entfernt;;Mittel;;Der Ort des Klirrens bleibt unklar. Glasbruch und Anstoßen sind bereits gut vertreten.
+663;Wanduhr tickt;Behalten;Wanduhr tickt;Mittel;Leicht;Das regelmäßige leise Ticken grenzt die Wanduhr vom Weckerklingeln ab.
+669;Lichtschalter;Entfernt;;Mittel;;Ein einzelner Klick benennt den Schalter nicht. Der Kugelschreiber liefert ein markanteres Paar von Klicks.
+672;Neonröhre flackert;Entfernt;;Knifflig;;Das Flackern ist optisch. Ein leises Summen allein verrät weder das Licht noch die Röhrenform.
+674;Feuerzeug;Präzisiert;Feuerzeug zündet;Knifflig;Mittel;Das Schaben des Rädchens und die kurze Flamme bilden zwei unterschiedliche Laute.
+675;Kerze auspusten;Behalten;Kerze auspusten;Leicht;Leicht;Kurzes Einatmen und gezieltes Pusten bilden eine einfache Aufgabe.
+681;Tee umrühren;Behalten;Tee umrühren;Mittel;Knifflig;Das wiederholte Klirren eines Löffels am Tassenrand ist erkennbar. Umrühren zählt auch ohne genaue Getränkesorte.
+685;Schneebesen in Schüssel;Entfernt;;Knifflig;;Ein kreisendes Klappern ähnelt zu stark dem Umrühren in der Tasse.
+688;Cornflakes einschütten;Entfernt;;Mittel;;Das Rieseln in eine Schüssel kann von beliebigem Schüttgut stammen.
+695;Schublade mit Besteck;Entfernt;;Knifflig;;Die klirrende Schublade macht den genauen Inhalt nicht hörbar. Es gibt schon die markantere Kassenschublade.
+705;Schnitzel klopfen;Entfernt;;Mittel;;Das Klopfen ist vom Hämmern und vom Gemüsezerkleinern allein am Klang schwer abzugrenzen.
+711;Nudeln abgießen;Entfernt;;Mittel;;Das hörbare Abgießen könnte ebenso Kartoffeln oder anderem Kochgut gelten.
+713;Suppe pusten;Präzisiert;Heiße Suppe pusten;Leicht;Knifflig;Pusten und vorsichtiges Schlürfen heben die Aufgabe vom Kerzenauspusten ab.
+717;Korken ziehen;Behalten;Korken ziehen;Mittel;Leicht;Ein kurzer Widerstand und der hohle Plopp ergeben die Lösung.
+721;Blechdose zerdrücken;Behalten;Blechdose zerdrücken;Mittel;Mittel;Mehrere metallische Knicke unterscheiden das Zerdrücken vom Öffnen der Dose.
+726;Nüsse knacken;Entfernt;;Mittel;;Am Brechen einer Schale ist die Nuss kaum von einem knackenden Ast oder zerbrechenden Keks zu unterscheiden.
+730;Zunge verbrannt;Behalten;Zunge verbrannt;Mittel;Mittel;Eine kurze erschrockene Reaktion mit Kühlpusten passt zur Aufgabe.
+735;Chipstüte öffnen;Behalten;Chipstüte öffnen;Mittel;Mittel;Lautes Folienrascheln mit anschließendem Knuspern reicht zur Abgrenzung vom Bonbon.
+738;Kirschkern spucken;Entfernt;;Knifflig;;Der Spucklaut verrät weder die Frucht noch ihren Kern.
+759;Axt trifft Holz;Behalten;Axt trifft Holz;Mittel;Mittel;Ausholen, Schlag und Holzspalten geben der Axt einen eigenen Klang.
+771;Abrissbirne;Entfernt;;Knifflig;;Der Aufprall lässt keinen Rückschluss auf das konkrete Abrisswerkzeug zu.
+780;Hammer trifft Daumen;Behalten;Hammer trifft Daumen;Knifflig;Mittel;Ein Schlag und die Schmerzreaktion bilden eine klare Szene.
+790;Stempel auf Papier;Entfernt;;Mittel;;Ein einzelner dumpfer Aufschlag verrät weder den Stempel noch das Papier.
+793;Radieren und wegpusten;Entfernt;;Knifflig;;Das Reiben mit anschließendem Pusten wirkt erst im sichtbaren Schulkontext wie Radieren.
+795;Lineal am Tischrand;Entfernt;;Knifflig;;Das Vibrieren einer Kante lässt den Gegenstand und den Tisch offen.
+800;Bleistift kritzelt;Entfernt;;Mittel;;Ein Kratzen auf Papier verrät die Art des Stifts nicht. Die quietschende Kreide ist deutlicher.
+810;Um Ruhe bitten;Behalten;Um Ruhe bitten;Knifflig;Leicht;Ein anhaltender Zischlaut vermittelt die Bitte, ohne das Wort Ruhe auszusprechen.
+815;Wartemusik;Präzisiert;Warteschleife;Mittel;Knifflig;Der Wechsel von Telefonzeichen zu dünnem, unterbrochenem Summen ist charakteristisch.
+817;Papierstau;Präzisiert;Drucker hat Papierstau;Knifflig;Knifflig;Der Einzug mit Rattern, Blockieren und Warnsignal unterscheidet sich vom normalen Ausdruck.
+823;Nachrichtenton;Entfernt;;Mittel;;Ein kurzer Ton kann Nachricht, Alarm oder Bestätigung bedeuten. Der Anruf ist eindeutiger.
+827;Telefon mit Wählscheibe;Behalten;Telefon mit Wählscheibe;Mittel;Knifflig;Drehen und ratternder Rücklauf sind bei diesem älteren Telefon unverkennbar.
+829;Schlechter Empfang;Entfernt;;Knifflig;;Die gestörte Stimme mit Rauschen überschneidet sich zu stark mit Polizeifunk und Sendersuche.
+834;Computer fährt hoch;Entfernt;;Knifflig;;Das Startgeräusch hängt vom jeweiligen Gerät ab. Ein Lüfter und Piepen allein reichen nicht.
+846;Morsezeichen;Behalten;Morsezeichen;Knifflig;Knifflig;Eine frei gewählte Folge kurzer und langer Signale reicht zur Wiedererkennung.
+847;Feuerlöscher sprüht;Entfernt;;Mittel;;Das Rauschen unterscheidet den Feuerlöscher nicht klar genug von einem Luft- oder Wasserstrahl.
+849;Tresor knacken;Behalten;Tresor knacken;Knifflig;Knifflig;Wiederholte kleine Klicks und eine schwere Tür ergeben die akustische Szene.
+852;Kasse öffnet sich;Präzisiert;Kasse springt auf;Mittel;Knifflig;Klingeln und eine herausfahrende Schublade unterscheiden sich von den Pieptönen beim Scannen.
+861;Snackautomat;Präzisiert;Snackautomat rattert;Knifflig;Knifflig;Die mechanische Ausgabe mit anschließendem Aufprall ist wichtiger als die Art des Snacks.
+866;Hotelklingel;Entfernt;;Mittel;;Ein einzelnes Klingeln lässt den Empfang eines Hotels nicht erkennen.
+867;Hotelschloss piept;Entfernt;;Knifflig;;Ein kurzes Piepen lässt weder das Hotel noch den Türverschluss erkennen.
+878;Schirm im Sturm;Entfernt;;Knifflig;;Wind ist erkennbar. Dass ein Regenschirm umklappt, bleibt bei der Imitation eine Vermutung.
+886;Dosenwerfen;Behalten;Dosenwerfen;Mittel;Knifflig;Ein einzelner Treffer mit einer Kaskade scheppernder Blechdosen ist gut darstellbar.
+888;Clownshupe;Entfernt;;Leicht;;Die Hupe ist hörbar, der Clown nicht. Die Autohupe und die Partytröte decken den Klang ab.
+890;Peitschenknall;Behalten;Peitschenknall;Mittel;Mittel;Schnelles Luftschwirren vor dem harten Knall ergibt das charakteristische Geräusch.
+894;Publikum buht;Behalten;Publikum buht;Leicht;Leicht;Ein langes gemeinsames Ausbuhen ist ein deutlicher Gegensatz zum Applaus.
+896;Orchester beim Stimmen;Entfernt;;Knifflig;;Einzelne Instrumente sind gut nachzumachen. Ein ganzes Orchester gleichzeitig beim Stimmen ist für eine Person zu vieldeutig.
+898;Pianist verspielt sich;Behalten;Pianist verspielt sich;Knifflig;Knifflig;Regelmäßige Tastenanschläge mit hörbarem falschem Ton und Neustart machen den Fehler deutlich.
+905;Bongos;Entfernt;;Mittel;;Das Trommeln mit zwei Tonhöhen lässt die Art der Trommel offen. Das Schlagzeug bleibt.
+914;Blaskapelle;Entfernt;;Knifflig;;Mehrere Bläser sind für eine einzelne Person nur schwer vom Klang der Fanfare abzugrenzen.
+920;Piepsstimme;Entfernt;;Mittel;;Eine hohe Stimme ist ohne Kontext schwer als eigene Lösung zu erkennen. Der Stimmbruch hat einen klaren Wechsel.
+921;Stimmbruch;Behalten;Stimmbruch;Mittel;Mittel;Plötzliche Sprünge zwischen hohen und tiefen Tönen sind auch ohne Text möglich.
+922;Schiefer Gesang;Behalten;Schiefer Gesang;Leicht;Mittel;Absichtliche Tonhöhensprünge vermitteln das Danebensingen ohne eine konkrete Melodie.
+924;Singend duschen;Behalten;Singend duschen;Mittel;Mittel;Das Wasserrauschen und die gleichzeitig singende Stimme bilden eine leicht verständliche Szene.
+927;Spieluhr wird langsamer;Behalten;Spieluhr wird langsamer;Knifflig;Knifflig;Immer langsamere, hohe Töne bilden ein deutliches Ende der aufgezogenen Spieluhr.
+929;Gitarrensaite reißt;Behalten;Gitarrensaite reißt;Knifflig;Knifflig;Ein gezupfter Ton endet in einem plötzlichen Schnarren und Schnappen.
+939;Angstschrei;Behalten;Angstschrei;Leicht;Leicht;Ein kurzes erschrockenes Aufkreischen ist gut erkennbar. Lautstärke ist kein Kriterium.
+941;Verblüfftes Staunen;Präzisiert;Staunen;Mittel;Leicht;Das kurze hörbare Einatmen und ein Vokal genügen. Eine Steigerung ist nicht nötig.
+945;Wutanfall;Behalten;Wutanfall;Leicht;Leicht;Ein Wechsel aus empörten Lauten und Stampfen funktioniert ohne Beschimpfungen.
+946;Kind quengelt;Behalten;Kind quengelt;Mittel;Leicht;Ein weinerlicher Singsang ist von einem durchgehenden Babyschrei zu unterscheiden.
+948;Baby trinkt Fläschchen;Entfernt;;Knifflig;;Das Saugen eines Babys klingt wie Schlürfen mit Babylauten. Mehrere klarere Babyszenen sind schon vorhanden.
+958;Treppensteigen außer Atem;Behalten;Treppensteigen außer Atem;Knifflig;Mittel;Stufenrhythmus und kurze Atemzüge benennen die beiden wesentlichen Töne.
+960;Zeh angestoßen;Entfernt;;Mittel;;Die genaue Körperstelle lässt sich an Stoß und Schmerzreaktion nicht erkennen.
+964;Schluckauf beim Lachen;Behalten;Schluckauf beim Lachen;Knifflig;Mittel;Ein Lachen wird laufend durch Hickser unterbrochen. Beide Teile sind erkennbar.
+969;Sprechen mit Schnupfen;Präzisiert;Näseln mit Schnupfen;Knifflig;Knifflig;Die belegte Stimme und Schniefen klappen als Lautfolge ohne gesprochene Wörter.
+975;Aufwachen mit Schreck;Präzisiert;Erschrocken aufwachen;Mittel;Mittel;Ein schlafender Atem wird von einem plötzlichen Schreck unterbrochen.
+976;Badewasser zu heiß;Entfernt;;Knifflig;;Eine Reaktion auf plötzliches Wasser könnte ebenso Kälte wie Hitze bedeuten.
+979;Zahnarztsauger;Entfernt;;Knifflig;;Das Schlürfen könnte auch aus der Küche kommen. Der Zahnarztbohrer ist charakteristischer.
+980;Defibrillator lädt;Behalten;Defibrillator lädt;Knifflig;Knifflig;Ein steigender Ladeton und ein elektrischer Impuls sind als Kombination aus Filmen bekannt.
+985;MRT rattert;Entfernt;;Knifflig;;Das Klopfen ist nur mit spezieller Erfahrung eindeutig und klingt vielen Maschinen ähnlich.
+990;Brausetablette;Präzisiert;Brausetablette sprudelt;Mittel;Knifflig;Das Eintauchen und längere Sprudeln konkretisieren den Begriff.
+997;Gewichtheben;Behalten;Gewichtheben;Mittel;Mittel;Angestrengtes, sich steigerndes Ausatmen und der schwere Aufprall der Hantel ergeben die Aufgabe.
+998;Boxkampf;Behalten;Boxkampf;Mittel;Mittel;Gong, mehrere kurze Schläge und Atemgeräusche bilden eine bekannte Folge.
+999;Karateschrei;Behalten;Karateschrei;Leicht;Leicht;Der kurze, scharf ausgestoßene Kampfschrei ist ein bekanntes Klangbild.
+1005;Ball durch Fensterscheibe;Behalten;Ball durch Fensterscheibe;Mittel;Knifflig;Ein Schlag, der Flug und der Glasbruch unterscheiden die Karte vom einfachen zerbrechenden Glas.
+1009;Fangesang;Behalten;Fangesang;Mittel;Mittel;Ein einfaches, erfundenes Stadionmuster mit vielen Stimmen funktioniert ohne Text.
+1012;Basketball am Ring;Entfernt;;Knifflig;;Ein hohler Ball mit Metallkontakt lässt den genauen Treffpunkt am Ring offen.
+1015;Gummiball hüpft;Behalten;Gummiball hüpft;Leicht;Leicht;Wiederholte, immer schneller und leiser werdende Bodenkontakte sind markant.
+1019;Golfball im Loch;Entfernt;;Knifflig;;Ein kurzes Rollen und Fallen verrät weder die Sportart noch das Ziel.
+1025;Baseballschlag;Entfernt;;Mittel;;Ein einzelner Schlägertreffer lässt die Sportart kaum erkennen.
+1031;Weitsprung in Sand;Entfernt;;Knifflig;;Anlauf und gedämpfte Landung verraten Sand und Sprungweite nicht.
+1034;Pferderennen;Entfernt;;Mittel;;Das Pferderennen klingt im Wesentlichen wie Hufgetrappel. Diese einfachere Lösung bleibt.
+1036;Boxenstopp;Behalten;Boxenstopp;Knifflig;Knifflig;Abbremsen, mehrere kurze Schraubergeräusche und erneutes Anfahren ergeben den Ablauf.
+1037;Rennstart;Entfernt;;Knifflig;;Ein aufheulender Motor löst auch den Rennwagen. Der genaue Startzeitpunkt erfordert ein Zusatzsignal.
+1043;Eishockey;Behalten;Eishockey;Knifflig;Knifflig;Gleiten auf dem Eis und harte Schlägerkontakte ergeben einen eigenen Klang.
+1046;Schnee schippen;Entfernt;;Mittel;;Schaben und Schaufeln verraten das Material nicht. Schritte im Schnee haben einen klareren Rhythmus.
+1050;Sprungbrett federt;Behalten;Sprungbrett federt;Mittel;Knifflig;Das charakteristische Nachfedern mit anschließendem Platschen ergibt eine klare Szene.
+1051;Bauchklatscher;Behalten;Bauchklatscher;Leicht;Mittel;Ein harter, flacher Aufprall mit großem Wasserschwall lässt sich stimmlich imitieren.
+1052;Wasserrutsche;Behalten;Wasserrutsche;Mittel;Mittel;Ein beschleunigendes Gleiten mit Ruf und Wasser am Ende macht die Rutsche erkennbar.
+1055;Schnorcheln;Entfernt;;Mittel;;Atem und Blubbern liegen sehr dicht beim Taucher. Die Art des Atemgeräts ist kaum hörbar.
+1056;Luftblasen unter Wasser;Behalten;Luftblasen unter Wasser;Mittel;Leicht;Die aufsteigenden, kleiner werdenden Blasen brauchen keinen Taucher.
+1061;Steine springen lassen;Entfernt;;Knifflig;;Die kleinen Wassergeräusche verraten nicht, was über das Wasser springt.
+1063;Angelrolle surrt;Entfernt;;Knifflig;;Die ratschenartige Rolle ist ohne die Angel zu unspezifisch.
+1078;Mücken im Zelt;Präzisiert;Mücke stört Schlaf;Knifflig;Knifflig;Ein hoher Flugton unterbricht das Schnarchen. Die ursprüngliche Ortsangabe entfällt.
+1081;Kugelbahn mit Glocke;Entfernt;;Knifflig;;Der Weg der Kugel ist ohne Aufbau nicht zu erkennen. Rollen mit Glocken ist schon beim Flipper vertreten.
+1084;Luftballon aufblasen;Behalten;Luftballon aufblasen;Leicht;Leicht;Mehrere kräftige Luftstöße mit Pausen lösen die Handlung ohne den abschließenden Knall.
+1093;Springteufel im Kasten;Behalten;Springteufel im Kasten;Knifflig;Knifflig;Eine aufgezogene Melodie mit abruptem mechanischem Sprung macht die Überraschung hörbar.
+1103;Tischkicker;Behalten;Tischkicker;Knifflig;Knifflig;Das schnelle Drehklappern der Stangen mit Ballkontakten ergibt ein typisches Tischspiel.
+1104;Airhockey;Entfernt;;Knifflig;;Die schnellen harten Kontakte ähneln Billard und Tischkicker zu stark.
+1114;Stuhltanz;Behalten;Stuhltanz;Knifflig;Knifflig;Ein abrupter Musikstopp mit Stühlerücken ist die gesuchte Kombination. Auch „Reise nach Jerusalem“ gilt.
+1125;Filmklappe;Entfernt;;Knifflig;;Ein einzelner Klappenschlag ist ohne die übliche gesprochene Ansage zu allgemein.
+1133;Einbruch mit Alarm;Behalten;Einbruch mit Alarm;Knifflig;Knifflig;Leise Schritte, ein Aufbrechen und der anschließende Alarm ergeben eine gute Geräuschfolge.
+1136;Verfolgungsjagd;Präzisiert;Polizei verfolgt Auto;Knifflig;Knifflig;Motoren und Sirene liefern zwei eindeutige Teile statt eines unbestimmten Geschehens.
+1137;Polizeifunk;Behalten;Polizeifunk;Knifflig;Knifflig;Ein- und ausschaltendes Rauschen mit unverständlichem Sprechklang lässt Funkverkehr erkennen.
+1138;Handschellen klicken;Entfernt;;Mittel;;Das Einrasten kann von beliebigen Schlössern stammen. Der Zweck der Fesseln bleibt unsichtbar.
+1140;Ausbruch mit Feile;Entfernt;;Knifflig;;Schaben an Metall verrät weder das Gefängnis noch den Ausbruchsplan.
+1144;Kettenrasseln;Behalten;Kettenrasseln;Leicht;Mittel;Das längere, schwere Metallrasseln unterscheidet sich vom hellen Schlüsselklirren.
+1149;Skelett klappert;Entfernt;;Mittel;;Das Klappern lässt Knochen nicht sicher von Metall oder Holz unterscheiden.
+1154;Kreischende Fledermäuse;Behalten;Kreischende Fledermäuse;Mittel;Knifflig;Flattern mit vielen hohen, kurzen Lauten ist als Kombination wiedererkennbar.
+1168;Ritter stürzt;Entfernt;;Knifflig;;Das Rüstungspoltern ist beim Ritter auf der Treppe mit klarerem Rhythmus vertreten.
+1172;Fanfare;Behalten;Fanfare;Mittel;Mittel;Mehrere kurze, festliche Bläsereinsätze heben sich vom einzelnen Trompetenton ab.
+1181;Schatz wird ausgegraben;Entfernt;;Knifflig;;Schaben und Münzklimpern lassen das Vergraben des Schatzes offen. Ein kaputtes Sparschwein ist deutlicher.
+1183;Pirat lacht;Entfernt;;Mittel;;Raues Lachen allein verrät keine Piratenrolle.
+1184;Pirat über Bord;Entfernt;;Knifflig;;Ein Ruf mit Platschen verrät die Rolle als Pirat nicht.
+1197;Dschungelschrei;Behalten;Dschungelschrei;Mittel;Mittel;Der lange, in der Höhe wechselnde Dschungelruf funktioniert ohne Figurennamen.
+1204;Raumschiff dockt an;Entfernt;;Knifflig;;Druckluft und Verriegelung verraten nicht, dass die Szene im Weltall spielt.
+1206;Meteor schlägt ein;Entfernt;;Knifflig;;Pfeifen mit anschließendem Knall klingt dem Feuerwerk zu ähnlich. Der Ursprung im All ist nicht erkennbar.
+1214;Roboter macht Beatbox;Behalten;Roboter macht Beatbox;Knifflig;Knifflig;Ein rhythmischer Wechsel von Mundschlagzeug und Roboterstimme verbindet zwei klare Aufgaben.
+1224;Comicfigur springt;Entfernt;;Knifflig;;Ein Federlaut lässt keine bestimmte Figur oder Handlung erkennen.
+1226;Spielmusik hängt;Entfernt;;Knifflig;;Die stockende Tonfolge hat die gleiche Grundidee wie die springende Schallplatte.
+1228;Quizbuzzer;Behalten;Quizbuzzer;Leicht;Mittel;Ein kurzer, markanter Fehlerton transportiert das Quizsignal.
+1229;Jackpot am Spielautomaten;Behalten;Jackpot am Spielautomaten;Knifflig;Knifflig;Elektronische Gewinnsignale und eine Kaskade herausfallender Münzen ergeben den Gewinn.
+1235;Sektdusche;Präzisiert;Sektkorken und Jubel;Knifflig;Knifflig;Der Plopp mit anschließender Feier ist besser hörbar als die Richtung der Spritzer.
+1243;Weihnachtsmann;Behalten;Weihnachtsmann;Leicht;Leicht;Ein typisches tiefes Lachen mit Glöckchen reicht ohne gesprochenen Text aus.
+1244;Rentierschlitten;Behalten;Rentierschlitten;Mittel;Knifflig;Viele kleine Glöckchen zusammen mit einem Gleitgeräusch vermitteln die Schlittenfahrt.
+1245;Geschenk auspacken;Behalten;Geschenk auspacken;Mittel;Mittel;Rascheln, ein größerer Riss und eine freudige Reaktion unterscheiden die Szene vom Bonbonpapier.
+1249;Geburtstagslied summen;Entfernt;;Mittel;;Ohne die konkrete Melodie ist der Anlass schwer hörbar. Ein gesummtes Schlaflied ist schon vorhanden.
+1251;Überraschungsparty;Entfernt;;Knifflig;;Der Wechsel von Flüstern zu Jubel benennt den Überraschungsanlass kaum. Jubel und Flüstern bleiben eigenständige Karten.
+1253;Party im Nachbarhaus;Entfernt;;Knifflig;;Ein dumpfer Rhythmus verrät nicht, ob die Feier im Nachbarhaus stattfindet. Der Tanzrhythmus bleibt.
+1254;Discobeat;Präzisiert;Disco-Beat;Mittel;Mittel;Ein regelmäßiger, betonter Tanzpuls ist als frei erfundener Rhythmus möglich.
+1261;Dosen am Hochzeitsauto;Entfernt;;Knifflig;;Das Scheppern am Fahrzeug verrät keinen Hochzeitsanlass.
+1265;Ans Glas klopfen;Entfernt;;Knifflig;;Das Klopfen ist hörbar, die Absicht dahinter nicht. Der Klang des Glases ist beim Anstoßen schon vertreten.
+1269;Selfie-Timer;Präzisiert;Kamera mit Selbstauslöser;Knifflig;Knifflig;Immer schnellere Signale bis zum Auslösen grenzen sich vom einzelnen Kameraklick ab.
+1281;Einkauf fällt heraus;Entfernt;;Knifflig;;Klappernde Gegenstände verraten weder den Einkauf noch den Grund des Herausfallens.
+1284;Kekse heimlich essen;Entfernt;;Knifflig;;Heimlichkeit hat keinen eigenen Klang. Für das hörbare Knuspern gibt es bereits andere Karten.
+1287;Papagei imitiert Telefon;Behalten;Papagei imitiert Telefon;Knifflig;Knifflig;Der Wechsel zwischen Vogelruf und Klingelton rechtfertigt die höhere Stufe.
+1299;Baby spuckt Brei;Behalten;Baby spuckt Brei;Knifflig;Knifflig;Babylaute mit einem hörbaren Ausspucken ergeben die Szene. Die Sorte des Breis ist unwichtig.
+1309;Handy im Wasser;Behalten;Handy im Wasser;Knifflig;Knifflig;Ein Klingeln, Platschen und anschließendes Blubbern lassen den Unfall erkennen.
+1314;Limonade schäumt über;Entfernt;;Knifflig;;Eingießen und Sprudeln ergeben auch die einfache Limonadenkarte. Das Überlaufen gibt zu wenig Unterschied.
+1315;Zahnbürste im Klo;Entfernt;;Knifflig;;Auf das Bürsten könnte ein Fall in jedes Gefäß folgen. Die Toilette ist ohne zusätzliche Erklärung zu speziell.
+1316;Toaster mit Rauchalarm;Behalten;Toaster mit Rauchalarm;Knifflig;Knifflig;Das Hochspringen des Toasts mit anschließendem Alarm ergibt eine klare Kombination.
+1324;Schlagzeug fällt um;Entfernt;;Knifflig;;Der Aufprall ist kaum vom absichtlich lauten Schlagzeugspiel zu unterscheiden.
+1327;Schallplatte bremst ab;Behalten;Schallplatte bremst ab;Knifflig;Knifflig;Langsamer und tiefer werdende Töne sind ein anderer Effekt als das Springen der Nadel.
+1329;Frosch singt Oper;Behalten;Frosch singt Oper;Knifflig;Mittel;Quaken und Opernstimme bilden einen klaren Kontrast.
+1332;Schlagzeug mit Kochtöpfen;Entfernt;;Knifflig;;Das Geräusch ähnelt normalem Trommeln. Der genaue Ersatz für das Instrument wäre zu erraten.
+1338;Fahrrad im Wasser;Präzisiert;Rad durch Pfütze;Knifflig;Knifflig;Radklingel, Rollen und Spritzen ersetzen die unklare Position des Fahrrads im Wasser.
+1341;Finger in Autotür;Entfernt;;Knifflig;;Der Schmerz nach einem Schlag ist bei Hammer und Daumen bereits eindeutiger dargestellt.
+1345;Radfahrer bergauf;Behalten;Radfahrer bergauf;Knifflig;Knifflig;Fahrradklingel, Tretgeräusch und Keuchen machen die Anstrengung verständlich.
+1348;Ente mit Schluckauf;Behalten;Ente mit Schluckauf;Knifflig;Mittel;Das Quaken wird von kurzen Hicksern unterbrochen. Beide Teile sind erkennbar.
+1356;Elefant niest;Behalten;Elefant niest;Knifflig;Mittel;Trompeten und Niesen sind auch ohne Gesten gut kombinierbar.
+1359;Biene im Glas;Entfernt;;Knifflig;;Das Summen steckt bereits in der Bienenkarte. Ein Zusammenstoß verrät das Glas nicht.
+1361;Hustende Hexe;Behalten;Hustende Hexe;Knifflig;Mittel;Spitzes Hexenkichern und ein Hustenanfall geben der Figur einen charakteristischen Wechsel.
+1366;Zombie im Fahrstuhl;Behalten;Zombie im Fahrstuhl;Knifflig;Knifflig;Zombiegestöhn mit Fahrstuhlton und Schiebetür bildet eine absurde, hörbare Kombination.
+1371;Ritter auf Treppe;Behalten;Ritter auf Treppe;Knifflig;Knifflig;Der Rhythmus von Treppenstufen und das Rasseln einer Rüstung ergeben die Szene.
+1372;Monster frisst Chips;Behalten;Monster frisst Chips;Mittel;Knifflig;Grollen und lautes Knuspern ergeben zwei deutlich unterscheidbare Teile.
+1381;Schlittschuhsturz;Behalten;Schlittschuhsturz;Knifflig;Knifflig;Ein schleifendes Gleiten mit anschließendem Sturz ist als Schlittschuhlaufen erkennbar.
+1384;Schlitten gegen Baum;Entfernt;;Knifflig;;Ein Kratzen mit Aufprall ist vom Schlittschuhsturz kaum zu unterscheiden.
+1386;Echo löst Lawine;Präzisiert;Ruf löst Lawine;Knifflig;Knifflig;Auf den Ruf folgt fernes Grollen. Das Echo ist hier keine zweite Pflichtlösung.
+1390;Seehund klatscht;Behalten;Seehund klatscht;Mittel;Knifflig;Die kurzen, bellenden Rufe und das Klatschen bilden zwei hörbare Merkmale.
+1391;Möwe klaut Pommes;Entfernt;;Knifflig;;Ob die Möwe Pommes oder etwas anderes frisst, ist weder beim Kauen noch am Ruf hörbar.
+1394;Schlauchboot sinkt;Behalten;Schlauchboot sinkt;Knifflig;Knifflig;Wasser, ausströmende Luft und abschließendes Blubbern sind die entscheidenden Teile.
+1405;Esel beim Zahnarzt;Behalten;Esel beim Zahnarzt;Knifflig;Knifflig;Das Iah und der Bohrer ergeben eine absurde, aber deutliche Kombination.
+1412;Trampolin reißt;Behalten;Trampolin reißt;Knifflig;Knifflig;Federnde Sprünge, ein Riss und eine Landung machen die Panne deutlich.
+1416;Schnupfen beim Trompeten;Behalten;Schnupfen beim Trompeten;Knifflig;Knifflig;Eine Fanfare wird durch Schniefen unterbrochen. Die Kombination ist hörbar.
+1421;Münze dreht sich;Behalten;Münze dreht sich;Mittel;Knifflig;Das immer schnellere Klappern bis zur Ruhe ergibt ein sehr eigenes Geräusch.
+1424;Sparschwein zerschlagen;Behalten;Sparschwein zerschlagen;Knifflig;Knifflig;Nach dem Bruch sind herausfallende Münzen wichtig. So bleibt der Unterschied zum Glasbruch erhalten.
+1428;Pfeil mit Saugnapf;Behalten;Pfeil mit Saugnapf;Knifflig;Knifflig;Ein kurzer Flug und das anschließende Ansaugen unterscheiden sich von einem normalen Pfeil.
+1429;Ventilator fängt Seil;Entfernt;;Knifflig;;Ein blockierter Motor lässt das verursachende Seil nicht erkennen.
+1431;Strohhalm blubbert;Behalten;Strohhalm blubbert;Knifflig;Knifflig;Das hörbare Blubbern im Getränk unterscheidet sich vom reinen Schlürfen.
+1432;Eiswürfel im Mixer;Entfernt;;Knifflig;;Der Küchenmixer überdeckt den Inhalt. Woraus das Mahlgut besteht, könnten die Mitspielenden nur raten.
+1436;Zahnlücke pfeift;Entfernt;;Knifflig;;Die hörbare Pfeifstimme lässt sich nicht sicher auf eine Zahnlücke zurückführen. Pfeifen bleibt im Spiel.
+1437;Glas zersingen;Behalten;Glas zersingen;Knifflig;Knifflig;Ein langer hoher Ton bis zum Glasbruch ist eine klare, zweistufige Szene.
+1440;Einkaufswagen eiert;Präzisiert;Einkaufswagen quietscht;Knifflig;Knifflig;Ein wiederkehrendes Quietschen beim Rollen macht das schiefe Rad deutlicher.

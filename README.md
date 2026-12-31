@@ -4,14 +4,13 @@
 
 Spielt mit einem gemeinsamen Handy oder über eine QR-Einladung mit zwei bis acht Handys im selben Raum. Die Website benötigt zum Laden eine Internetverbindung. Sie installiert keinen Offline-Cache.
 
-## 480 Geräusche zum Raten
+## 351 Geräusche zum Raten
 
-Tippe unter dem Titel auf **Auswahl ändern**. Ohne Filter spielt ihr sofort mit dem ganzen Stapel. Für eine erste Runde mit Kindern eignet sich „Leicht“ mit „Tiere“ und „Natur & Wetter“. Wer das Spiel schon kennt, kann „Nur neue Karten“ wählen. Zum Beispiel könnt ihr eine Klapperschlange, eine Fahrradkette, die abspringt, oder eine hustende Hexe vormachen. Bei einer Szene wie „Ente mit Schluckauf“ sollen beide Geräusche zu erkennen sein.
+Tippe unter dem Titel auf **Auswahl ändern**. Du kannst einen Stapel und eine Schwierigkeit wählen oder mit allen Karten losspielen. Unabhängig vom Stapel zählt der Kern des Begriffs. Bei „Ente mit Schluckauf“ sollen zum Beispiel das Quaken und die Hickser zu erkennen sein.
 
-- **Stapel** – 240 Klassiker, 240 neu ausgewählte Begriffe, alle Karten, Favoriten oder eigene Karten.
-- **Schwierigkeit** – Je 160 Standardkarten in Leicht, Mittel und Knifflig. Pro Thema und Stufe sind mindestens zehn Standardkarten enthalten.
-- **Themen** – Tiere, Natur & Wetter, Unterwegs, Zu Hause, Essen & Trinken, Körper & Gefühle, Musik & Bühne, Technik & Alltag, Sport & Spiele sowie Film & Fantasie. Kombiniert sie frei. Die Zahl auf dem Bestätigungsknopf zeigt, wie viele passende Karten verfügbar sind.
-- **Meine Karten** – Durchsucht alle Standardkarten, markiert Favoriten oder blendet Begriffe aus. Eigene Karten zählen als Mittel, haben kein Thema und werden ohne Themenfilter auf einem Gerät mitgemischt. Ist ein Begriff schon als Standardkarte vorhanden, kommt er nur einmal in die Auswahl. Die eigene Karte bleibt erhalten.
+- **Stapel** – 236 Klassiker und 115 neuere Karten. Ihr könnt auch nur Favoriten oder eigene Karten spielen.
+- **Schwierigkeit** – Leicht, Mittel und Knifflig mit je 117 Standardkarten. Die Anzeige beim Übernehmen berücksichtigt ausgeblendete und eigene Karten.
+- **Meine Karten** – Durchsucht alle Standardkarten, markiert Favoriten oder blendet Begriffe aus. Eigene Karten spielen auf einem Gerät in der Stufe Mittel mit. Ist ein Begriff schon als Standardkarte vorhanden, bleibt die eigene Karte erhalten, aber die Lösung kommt nur einmal in die Auswahl.
 
 ## Spielvarianten
 
@@ -27,7 +26,9 @@ Jede Partie startet frisch gemischt. Der Kartenverlauf existiert nur während de
 
 ## Stapel pflegen
 
-Die Wortliste enthält auch frühere und ungenutzte Begriffe. Nur die 480 ausgewählten Karten kommen ins Spiel. Die Zahlen in `src/deck.js` verweisen auf feste Positionen in der Wortliste in `src/index.html`. Behalte diese Positionen bei, damit Favoriten, ausgeblendete Karten und offene Räume ihre Bedeutung behalten. `topics` bestimmt die aktiven Karten und ihre Stufe. Die Reihenfolge der Themen bleibt für gespeicherte Filter stabil. `featured` und die Stufen für den Server werden daraus abgeleitet. `classics` enthält die ursprünglichen 240 Karten. `soundGroups` hält akustisch verwandte Karten nach Möglichkeit auseinander. Titel haben höchstens drei Wörter und 25 Zeichen. Bei einer Präzisierung des Titels die bisherige Bezeichnung unter `previousTitles` für die Dublettenprüfung erhalten. Bei kombinierten Szenen müssen beide Geräusche erkennbar sein. Varianten mit identischer Lösung vermeiden.
+Die [Prüfliste](docs/Kartenpruefung.csv) dokumentiert alle 480 zuvor spielbaren Karten. Für 129 Karten gibt es keine eindeutige hörbare Lösung oder die Aufgabe klingt einer anderen zu ähnlich. Diese Karten werden nicht mehr ausgeteilt. 60 der 351 verbliebenen Aufgaben haben einen präziseren Titel. Es handelt sich um eine redaktionelle Einschätzung und automatisierte Spieltests. Die tatsächliche Lösungsquote wurde nicht mit Spielgruppen gemessen.
+
+Die Nummern in `src/deck.js` verweisen auf feste Positionen in der Wortliste in `src/index.html`. Behalte diese Positionen bei, damit gespeicherte Favoriten, ausgeblendete Karten und offene Räume ihre Bedeutung behalten. Der Kartensatz besteht aus drei Stufen pro interner Gruppe. Die Gruppen dienen nur dazu, ähnliche Aufgaben beim Mischen auseinanderzuhalten. Alte Filter für diese Gruppen werden beim Laden verworfen. `featured` und die Stufen für den Server werden aus dem Kartensatz abgeleitet. `classics` kennzeichnet die verbliebenen Klassiker. `soundGroups` hält klanglich verwandte Karten nach Möglichkeit auseinander. Titel haben höchstens drei Wörter und 25 Zeichen. Bei einer Präzisierung die bisherigen Bezeichnungen in der Liste unter `previousTitles` für die Suche und die Dublettenprüfung erhalten.
 
 ## Entwicklung
 

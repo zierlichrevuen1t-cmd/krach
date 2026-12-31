@@ -130,7 +130,9 @@ console.log('QR balance, rotating first player and rematches on 2–8 devices pa
 {
  const standard=client().eligible(),seen=new Set()
  for(let i=0;i<standard.length;i+=10){
-  const pool=standard.slice(i,i+10)
+  // Cover a short final batch with cards already verified in a prior room.
+  const pool=standard.slice(Math.min(i,standard.length-10),Math.min(i+10,standard.length))
+  const thisRoom=new Set()
   const host=client()
   host.pref.muted=standard.filter(id=>!pool.includes(id))
   host.play('netIntro');await host.contact('create')
@@ -139,7 +141,8 @@ console.log('QR balance, rotating first player and rematches on 2–8 devices pa
   for(let turn=0;turn<pool.length;turn++){
    const [player,waiting]=turn%2?[guest,host]:[host,guest]
    await player.contact('poll');await waiting.contact('poll')
-   assert(pool.includes(player.r.card)&&!seen.has(player.r.card))
+   assert(pool.includes(player.r.card)&&!thisRoom.has(player.r.card))
+   thisRoom.add(player.r.card)
    seen.add(player.r.card)
    assert.equal(waiting.r.card,null)
    const title='<h2>'+player.title+'</h2>'
@@ -156,7 +159,11 @@ console.log('QR balance, rotating first player and rematches on 2–8 devices pa
  assert.deepEqual(seen,new Set(standard))
  console.log('Verified all',seen.size,'cards in rooms, with hidden guest and host views')
 }
-const next=await (await api({op:'create',pool:Array.from({length:10},(_,i)=>i)})).json()
+const first=client().eligible().slice(0,10)
+for(const retired of [4,113,151,259,793,867,1081,1183,1281,1429,1500]){
+ assert.equal((await api({op:'create',pool:[...first.slice(1),retired]})).status,400)
+}
+const next=await (await api({op:'create',pool:first})).json()
 for(let i=1;i<=8;i++)assert.equal((await api({id:next.id,op:'join',token:crypto.randomUUID().replaceAll('-','')})).status,i<8?200:403)
 DB.db.exec('UPDATE rooms SET expires=0')
 assert.equal((await api({...next,op:'poll'})).status,404)

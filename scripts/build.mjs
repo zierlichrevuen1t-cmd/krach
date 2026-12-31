@@ -13,7 +13,7 @@ if(hosted){
 }
 if(process.argv.includes('--html'))write('index.html',page)
 cpSync('drizzle','dist/drizzle',{recursive:true})
-const zip=execFileSync('zip',['-q','-r','-','src','scripts','drizzle','worker','README.md','package.json','test.cjs','.github/workflows/test.yml',...(hosted?[manifest]:[])])
+const zip=execFileSync('zip',['-q','-r','-','src','scripts','docs/Kartenpruefung.csv','drizzle','worker','README.md','package.json','test.cjs','.github/workflows/test.yml',...(hosted?[manifest]:[])])
 // The client and the room server must agree on each active card's tier.
 const tiers=Array(1500).fill(0)
 const rows=new Function(text('src/deck.js')+';return featured')()

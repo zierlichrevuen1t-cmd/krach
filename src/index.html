@@ -73,7 +73,7 @@ button:active{transition:transform .05s}
 <p><strong>Teamspiel</strong>Nur dein Team rät. Pro Runde hat jedes Team einen Zug. Ein Treffer gibt einen Punkt, Passen keinen. Wer die meisten Punkte hat, gewinnt. Bei Gleichstand teilt ihr den Sieg.</p>
 <p>Mit dem Joker darf jedes Team einmal die Karte tauschen, wenn Ersatz da ist. Die Uhr startet dann neu. Bei verdeckter Karte pausiert sie. Ihr könnt Punkte auch im Endstand korrigieren.</p>
 <p><strong>Mehrere Handys</strong>Spielt mit 2 bis 8 Handys am selben Ort. Eine Person erstellt den Raum und lädt die anderen per QR-Code oder Link ein. Macht abwechselnd zehn Geräusche vor. Alle anderen raten. Im selben Tab führt „Mehrere Handys“ zurück in den Raum. Mit „Revanche“ spielt ihr dort direkt weiter.</p>
-<p>Über die Kartenanzahl im Menü wählst du Stapel, Schwierigkeit und Themen. Ohne Filter spielen alle mit. Eigene Begriffe zählen als „Mittel“ und haben kein Thema. Für mehrere Handys zählt die Auswahl der Spielleitung ohne eigene Karten.</p>
+<p>Über die Kartenanzahl im Menü wählst du Stapel und Schwierigkeit. Eigene Begriffe zählen als „Mittel“. Für mehrere Handys zählt die Auswahl der Spielleitung ohne eigene Karten.</p>
 <p>Für eine Revanche bevorzugen wir ungespielte Karten. Wir speichern keinen Kartenverlauf auf deinem Gerät. Beim Neuladen im Teamspiel bleiben Punkte erhalten. Die Karten werden neu gemischt.</p>
 <p>Mit dem Stern speicherst du Favoriten. Unter „Meine Karten“ kannst du alle Begriffe durchsuchen, ausblenden und eigene hinzufügen. Die Sicherung findest du unter „Statistik“.</p>
 <button class="go" onclick="rules.close()">Verstanden</button><button onclick="goHome()">Zum Hauptmenü</button></dialog>
@@ -90,77 +90,77 @@ const art=`<svg viewBox="0 0 340 245" aria-hidden="true"><g stroke="#241831" str
 <g fill="#241831"><ellipse cx="142" cy="46" rx="7" ry="13"/><ellipse cx="181" cy="46" rx="7" ry="13"/></g><path stroke="#fff" d="M141 41v3m39-3v3"/><path stroke="#ff583c" stroke-width="8" d="M112 58h11m77 0h11"/></g>
 <path fill="#ffcf39" d="M17 53l24 7-4-21 32 41-24-5 5 19zM264 63l12-38 7 15 26-18-18 33-5-11z"/><path fill="none" stroke="#fb5939" stroke-width="7" d="M53 16l8 13M300 80l19-7M19 113l13-1M305 102l12 4"/></g></svg>`
 const words=`Hund|Katze|Kuh|Schaf|Ente|Pferd wiehert|Elefant|Löwe brüllt|Affe|Hahn kräht
-Frosch|Biene|Eule|Schlange|Schwein|Möwe|Wolf|Specht|Delfin|Ziege
-Martinshorn|Motorrad|Hubschrauber|Dampflok|Rennwagen|Flugzeug|Traktor|Fahrradklingel|Autohupe|Rakete
-Gewitter|Regen|Wind heult|Meeresrauschen|Feuer knistert|Wasserfall|Wecker|Türklingel|Staubsauger|Föhn
+Frosch|Biene|Eule|Schlange zischt|Schwein|Möwe schreit|Wolf heult|Specht klopft|Delfin|Ziege
+Martinshorn|Motorrad|Hubschrauber|Dampflok|Rennwagen rast vorbei|Flugzeug hebt ab|Traktor tuckert|Fahrradklingel|Autohupe|Raketenstart
+Gewitter|Regen|Wind heult|Meeresrauschen|Feuer knistert|Wasserfall|Wecker klingelt|Türklingel|Staubsauger|Föhn
 Bohrmaschine|Küchenmixer|Wasserkessel pfeift|Toilettenspülung|Telefon klingelt|Rasenmäher|Tür quietscht|Kuckucksuhr|Trompete|Geige
 Schlagzeug|Operngesang|Schnarchen|Niesen|Schluckauf|Gähnen|Zähneputzen|Gurgeln|Husten|Lachen
-Baby weint|Herzschlag|Kuss|Schlürfen|Kauen|Applaus|Ballon platzt|Popcorn poppt|Tischtennis|Schreibmaschine
-Kettensäge|Roboter|Gespenst|Laserschuss|Feuerwerk|Flipperautomat|Quietscheente|Fotoapparat|Schlüsselbund|Türklopfen
-Esel|Truthahn|Gans|Küken|Taube|Krähe|Papagei|Vogelgezwitscher|Storch klappert|Zwei Vögel antworten sich
+Baby weint|Herzschlag|Kussgeräusch|Schlürfen|Kauen|Applaus|Ballon platzt|Popcorn poppt|Tischtennis|Schreibmaschine
+Kettensäge|Roboter|Gespenst|Laserschuss|Feuerwerk|Flipperautomat|Quietscheente|Kamera löst aus|Schlüssel klimpern|Türklopfen
+Esel|Truthahn|Gans schnattert|Küken|Taube gurrt|Krähe krächzt|Papagei|Vogelgezwitscher|Storch klappert|Zwei Vögel antworten sich
 Seehund|Walgesang|Hyäne lacht|Bär|Wildschwein|Hirsch röhrt|Fauchender Tiger|Maus piepst|Maus knabbert und piepst|Flügel flattern, dann ein schriller Schrei
-Grille zirpt|Mücke|Fliege am Fenster|Klapperschlange|Hufgetrappel|Hund schüttelt sich|Katze schnurrt|Hühner gackern|Gorilla trommelt|Krokodil schnappt zu
+Grille zirpt|Mücke|Fliege am Fenster|Klapperschlange rasselt|Hufgetrappel|Hund schüttelt sich|Katze schnurrt|Hühner gackern|Gorilla trommelt|Krokodil schnappt zu
 Laufrad quietscht immer schneller|Heulender Welpe|Katze würgt|Fisch schnappt Luft|Kaninchen knabbert eine Möhre|Elefant spritzt Wasser|Kuckuck|Schnäbel klappern im Takt|Gockel kräht ganz heiser|Hagel
 Schneelawine|Vulkanausbruch|Erdbeben|Bach plätschert|Wasserhahn tropft|Knackendes Eis|Laub raschelt|Baum knarzt im Sturm|Steinschlag|Wind heult im Schornstein
-Schritte im Schnee|Pfützensprung|Blubbernder Schlamm|Wasserfontäne schießt hoch|Echo|Böe wirbelt Sand gegen Glas|Ast knackt|Kiesel rollen mit der Brandung zurück|Scheibenwischer|Blinker
-Platter Reifen|Bremsen quietschen|Motor stottert|Autotür knallt|Einparkhilfe|Lkw fährt rückwärts|Waschstraße|Reifen auf Schotter|Moped|Skateboard
-Rollschuhe|Fahrradpumpe|Straßenbahnglocke|U-Bahn fährt ein|Bahnschranke schließt|Zug rattert|Schiffshorn|Motorboot|Ruderboot|Segel im Wind
-Anker werfen|U-Boot-Sonar|Sonar piept, Wasser blubbert|Heißluftballon|Düsenjet|Propellerflugzeug|Drohne surrt über deinen Kopf|Fallschirm öffnet sich|Bustüren öffnen|Müllabfuhr
+Schritte im Schnee|Sprung in Pfütze|Blubbernder Schlamm|Wasserfontäne schießt hoch|Echo|Böe wirbelt Sand gegen Glas|Ast knackt|Kiesel rollen mit der Brandung zurück|Scheibenwischer|Blinker
+Reifen verliert Luft|Bremsen quietschen|Motor stottert|Autotür knallt|Einparkhilfe piept|Lkw fährt rückwärts|Waschstraße|Reifen auf Schotter|Moped|Skateboard
+Rollschuhe|Fahrradpumpe|Straßenbahnglocke|U-Bahn fährt ein|Bahnschranke schließt|Zug rattert|Schiffshorn|Motorboot fährt los|Rudern|Segelboot im Sturm
+Anker werfen|U-Boot-Sonar|Sonar piept, Wasser blubbert|Heißluftballon|Düsenjet|Propellerflugzeug|Drohne surrt über deinen Kopf|Fallschirm öffnet sich|Bustüren öffnen|Mülltonne entleeren
 Trommel dreht sich mit klappernden Steinen|Bagger|Dieselmotor tuckert|Gabelstapler|Pferdekutsche|Rad rollt und eiert aus|Autoalarm|Mikrowelle piept|Kaffeemühle|Espressomaschine
 Milch aufschäumen|Toast springt hoch|Lüfter schaltet drei Stufen hoch|Geschirrspüler|Kühlschrank brummt|Schnellkochtopf|Säge bleibt im Holz stecken|Spiegelei brutzelt|Wasser kocht über|Löffel schabt im Suppentopf
 Klebriger Teig löst sich von den Händen|Gemüse hacken|Eier aufschlagen|Messer wetzen|Käsereibe|Pfeffermühle|Dosenöffner|Korkenzieher quietscht|Getränkedose öffnen|Limonade einschenken
-Eiswürfel klirren|Cocktailshaker|Gläser anstoßen|Strohhalm schlürft|Durstiges Trinken|Apfelbiss|Knäckebrot knackt|Knuspriges Brot schneiden|Bonbon auspacken|Kaugummiblase platzt
+Eiswürfel klirren|Cocktailshaker|Gläser anstoßen|Strohhalm schlürft|Gierig trinken|Apfelbiss|Knäckebrot knackt|Knuspriges Brot schneiden|Bonbon auspacken|Kaugummiblase platzt
 Maiskolben abknabbern|Sprühsahne|Ketchupflasche spritzt|Spaghetti durchbrechen|Keks zerbricht|Waschmaschine|Wäschetrockner|Dampfbügeleisen|Nähmaschine|Elektrorasierer
-Mund voll Wasser ausspucken|Dusche|Abfluss gluckert|Seifenspender|Sprühflasche|Rollladen hochziehen|Schlüssel im Schloss|Tür fällt ins Schloss|Reißverschluss|Klettverschluss
+Mund voll Wasser ausspucken|Dusche läuft|Abfluss gluckert|Seifenspender|Sprühflasche|Rollladen hochziehen|Schlüssel im Schloss|Tür fällt ins Schloss|Reißverschluss|Klettverschluss
 Quietschende Matratze|Schaukelstuhl|Treppe knarrt|Streichholz|Glas zerbricht|Topfdeckel klappert|Besteck fällt herunter|Stuhl über Boden ziehen|Boden fegen|Teppich ausklopfen
-Fenster quietscht|Luftmatratze aufpumpen|Ballon verliert Luft|Rauchmelder|Hämmern|Handsäge|Presslufthammer|Schleifmaschine|Akkuschrauber|Schweißgerät
+Fenster quietscht|Luftmatratze aufpumpen|Ballon flattert davon|Rauchmelder|Hämmern|Handsäge|Presslufthammer|Schleifmaschine|Akkuschrauber|Schweißgerät
 Laubbläser|Rasensprenger|Gartenschere|Schaufel in Kies|Klebeband abrollen|Schere schneidet Papier|Papier zerreißen|Papier zerknüllen|Zeitung aufschlagen|Kugelschreiber klickt
-Bleistift anspitzen|Kreide quietscht|Tacker|Locher|Computertastatur|Mausklick|Drucker|Papierschredder|Kopierer|Faxgerät
+Bleistift anspitzen|Kreide quietscht|Tacker|Locher|Tippen auf Tastatur|Mausklick|Drucker|Papierschredder|Kopierer|Faxgerät
 Einwahlmodem|Handy vibriert|Besetztzeichen|Kassette zurückspulen|Supermarktkasse|Münzen zählen|Geldautomat zählt Scheine|Automatische Schiebetür|Fahrstuhl kommt an|Rollkoffer auf Treppen
 Bahnhofsdurchsage|Schulgong|Kirchenglocken|Standuhr schlägt zwölf|Windspiel|Metronom|Triangel|Xylophon|Kastagnetten|Tamburin
 Rassel|Gong|Pauke|Schlagzeugbecken|Bassgitarre|E-Gitarre|Ukulele|Banjo|Harfe|Kontrabass
 Klavier|Kirchenorgel|Akkordeon|Dudelsack|Mundharmonika|Blockflöte|Panflöte|Saxofon|Klarinette|Posaune
-Tuba|Alphorn|Didgeridoo|Jodeln|Beatboxen|Summen|Pfeifen|Chorprobe|Platte hängt|DJ scratcht
+Tuba|Alphorn|Didgeridoo|Jodeln|Beatboxen|Summen|Pfeifen|Chorprobe|Schallplatte springt|DJ scratcht
 Mikrofon pfeift|Trommelwirbel|Flüstern|Schluchzen|Kichern|Seufzen|Stöhnen|Keuchen|Zähneklappern|Zähneknirschen
-Räuspern|Nase putzen|Schniefen|Rülpsen|Pupsen|Bauchknurren|Schmatzen|Zunge schnalzen|Prusten|Nach Luft schnappen
+Räuspern|Nase putzen|Schniefen|Rülpsen|Pupsen|Bauchknurren|Schmatzen|Zungenschnalzen|Prusten|Nach Luft schnappen
 Auf heißen Tee pusten|Unter Wasser lachen|Lang einatmen und summend ausatmen|Schlucken|Hecheln und durstig trinken|Kitzelattacke|Baby brabbelt|Mit vollem Mund lachen|Über Flaschenhals pusten|Vor Kälte zittern
-Geburtstagsgäste singen schief|Lippen flattern|Stöckelschuhe|Schritte in Flipflops|Matschige Schritte|Schleichende Schritte|Marschieren|Treppen hochrennen|Schritte rascheln im hohen Gras|Stepptanz
+Geburtstagsgäste singen schief|Lippen flattern|Stöckelschuhe klackern|Schritte in Flipflops|Schritte im Matsch|Schleichende Schritte|Marschieren|Treppen hochrennen|Schritte rascheln im hohen Gras|Stepptanz
 Fingerknacken|Basketball|Fußballschuss|Tennisaufschlag|Schläger saust vorbei und trifft einen Ball|Strike beim Bowling|Billardkugeln|Fäuste trommeln auf den Boxsack|Trillerpfeife|Torjubel
-Vuvuzela|Seilspringen|Trampolin|Schwimmen|Kopfsprung|Taucher atmet|Skifahren|Schlittschuhlaufen|Bogenschießen|Hantel fällt zu Boden
+Vuvuzela|Seilspringen|Trampolin|Schwimmzüge|Kopfsprung|Taucher atmet|Skifahren|Schlittschuhlaufen|Bogenschießen|Hantel fällt zu Boden
 Achterbahn|Geisterbahn|Autoscooter|Karussell|Hammerschlag und heller Glockenton|Schaukel knarzt|Losbude mit Glücksrad|Partytröte|Konfettikanone|Wunderkerze
-Würfeln|Karten mischen|Dominosteine fallen|Spieluhr|Spielzeugauto aufziehen|Bausteinturm stürzt ein|Seifenblasen platzen|Kreisel|Murmelbahn|Luftpolsterfolie
-Hexenlachen|Feuerspeiender Drache|Dinosaurier|Zombie|Vampir beißt zu|Ufo landet|Außerirdischer funkt|Rakete startet und verschwindet im Echo|Uhr tickt rückwärts und klingelt|Schwertkampf
+Würfeln|Karten mischen|Dominosteine fallen|Spieluhr|Spielzeugauto aufziehen|Bausteinturm stürzt ein|Seifenblasen platzen|Kreisel|Murmelbahn|Luftpolsterfolie knallt
+Hexenlachen|Feuerspeiender Drache|Brüllender Dino stampft|Zombie|Vampir beißt zu|Ufo landet|Außerirdischer funkt|Rakete startet und verschwindet im Echo|Uhr tickt rückwärts und klingelt|Schwertkampf
 Ritterrüstung|Holzbein an Deck|Truhe knarzt, Münzen klimpern|Kanonenschuss|Pfeil fliegt vorbei|Rasselnde Zugbrücke|Riese stampft|Spukschloss um Mitternacht|Videospiel startet|Extra-Leben
-Monster brüllt und fällt um|Game Over|Computer stürzt ab|Roboter verstummt|Fernsehrauschen|Radio sucht Sender|Filmprojektor|Zahnarztbohrer|Herzmonitor|Quietschende Räder und ein Herzmonitor
+Monster brüllt und fällt um|Videospiel endet|Computer stürzt ab|Roboter verstummt|Fernsehrauschen|Radio sucht Sender|Filmprojektor|Zahnarztbohrer|Herzmonitor|Quietschende Räder und ein Herzmonitor
 Pflaster abziehen|Krücken auf Fliesen|Haarschnitt beim Friseur|Tattoomaschine|Elektrische Zahnbürste|Hund trinkt Wasser|Katze kratzt an der Tür|Hund knurrt|Katze faucht|Hund kaut auf Quietschtier
 Papagei pfeift|Hund buddelt|Katzen streiten|Hund hechelt|Katze schleckt Milch|Heulende Hundemeute|Hund bellt, Halsband klimpert|Hund jagt Katze|Pferd schnaubt|Hufe auf Asphalt
 Kuhglocke|Kühe melken|Henne legt ein Ei|Ferkel am Trog|Schafe mit Glöckchen|Kuh kaut Gras|Pferd scharrt|Gänse greifen an|Froschkonzert|Enten landen im See
-Hühner picken Körner|Küken piepst nach seiner Mutter|Hund winselt und bellt dann laut|Krähe krächzt und flattert weg|Vögel flattern auf|Flügelschlag|Brüllaffe|Seelöwen am Hafen|Wolf mit Martinshorn|Nuss knackt, dann schnelles Knabbern
+Hühner picken Körner|Küken piepst nach seiner Mutter|Hund winselt und bellt dann laut|Krähe krächzt und flattert weg|Vögel flattern auf|Flügelschlag|Brüllaffe|Seelöwen am Hafen|Wolf und Sirene|Nuss knackt, dann schnelles Knabbern
 Wespennest|Biber fällt Baum|Rentier mit Glöckchen|Wildgänse am Himmel|Wal bläst Wasser|Hai schnappt zu|Krabbe klappert|Hummel brummt|Frosch schnappt Fliege|Wölfe im Chor
 Bär brummt und schleckt|Pferd springt ins Wasser|Esel zieht Wagen|Küken schlüpft|Affen kreischen|Spatz im Vogelbad|Vogel rutscht und platscht ins Wasser|Lava blubbert|Sturm am Fenster|Fels stürzt ins Tal
 Donner in der Ferne|Welle trifft Felsen|Regentropfen im Eimer|Regen auf Zelt|Schirm klappt auf|Grölen im Tunnel|Waldbrand|Wasserstrudel|Staudamm bricht|Lawinenwarnsirene
 Baum fällt um|Lagerfeuer auspusten|Ast peitscht zurück|Schritte im Herbstlaub|Schneeball am Fenster|Zelt im Wind|Felsbrocken rollt|Stiefel im Sumpf|Tropfsteinhöhle|Wasser schwappt Stufen hinunter
-Auf Eis einbrechen|Luft aus Reifen lassen|Reifen aufpumpen|Auto abschließen|Motor aufheulen lassen|Motor abwürgen|Handbremse anziehen|Elektrische Scheibe surrt bis zum Anschlag|Gänge schalten|Auspuff knallt
+Eis bricht ein|Luft aus Reifen lassen|Reifen aufpumpen|Auto abschließen|Motor aufheulen lassen|Motor abwürgen|Handbremse anziehen|Elektrische Scheibe surrt bis zum Anschlag|Gänge schalten|Auspuff knallt
 Benzin gluckert, Zapfpistole klickt|Auto schleudert|Motorhaube zuknallen|Blechschaden|Radmuttern mit dem Schlagschrauber lösen|Motor stottert und springt endlich an|Auto im Tunnel|Drängler hupt|Truckhupe|Schranke piept und hebt sich
 Dach klappt mit Motorsurren auf|Auto im Schlamm|Auto auf Kopfsteinpflaster|Auspuff mit Loch|Motorradkorso|Roller springt an|Fahrradkette springt ab|Fahrradkette rattert beim Schalten|Speichen mit Spielkarte|Bremsendes Fahrrad
-Dreirad mit Hupe|E-Roller piept und summt los|Kleine Rollen klackern über Pflaster|Inlineskater bremst|Sprung mit Skateboard|Fahrrad springt, Klingel scheppert|Fahrradschloss öffnen|Zugpfeife|Zug bremst|Schaffner pfeift
-Güterwagen kuppeln|Zugtüren piepsen|Zug fährt vorbei|Schnarchen im Zug|Straßenbahn in der Kurve|Zug über Brücke|Ticket entwerten|Lok lässt Dampf ab|Zug holpert beim Anfahren|Zwei Züge kreuzen sich
+Dreirad mit Hupe|E-Roller piept und summt los|Kleine Rollen klackern über Pflaster|Inlineskater bremst|Skateboard landet|Fahrrad springt, Klingel scheppert|Fahrradschloss öffnen|Zugpfeife|Zug bremst|Schaffner pfeift
+Güterwagen kuppeln|Zugtüren schließen|Zug fährt vorbei|Schnarchen im Zug|Straßenbahn in der Kurve|Zug über Brücke|Ticket entwerten|Lok lässt Dampf ab|Zug holpert beim Anfahren|Zwei Züge kreuzen sich
 Flugzeug landet|Flieger hebt ab|Anschnallzeichen|Flugzeugturbulenzen|Flugzeug setzt mit quietschenden Reifen auf|Propeller springt an|Zwei Jets sausen nacheinander vorbei|Wind saust am offenen Autofenster|Koffer auf Förderband|Passkontrolle stempelt
 Koffer poltert die Treppe hinunter|Notrutsche bläst sich auf|Sicherheitskontrolle piept|Schiff legt ab|Quietschendes Steuerrad|Schiff im Sturm|Schiffsglocke|Paddeln im Kanu|Jetski|Bootsmotor startet
 Seil durch Flaschenzug|Schiff rammt Eisberg|Boot knarrt und Wasser gluckert hinein|Dampfpfeife und rhythmisches Planschen|Metallschiene kracht auf Beton|Rettungsweste bläst sich zischend auf|Mähdrescher|Stahlseil wird knarrend aufgerollt|Motor brummt, Schaufel schabt über Asphalt|Abschleppseil spannt sich und reißt
 Dampfmaschine|Motor läuft, Bürsten schrubben|Schneemobil|Oldtimerhupe|Eiswagen klingelt|Polizeisirene|Panzerketten|Quad im Gelände|Räder rattern bergab immer schneller|Türsummer
 Gegensprechanlage|Schlüssel fällt runter|Briefschlitz klappert|Türkette einhängen|Türstopper federt|Zahlenschloss drehen|Schloss schnappt zu|Drehtür quietscht|Perlenvorhang|Vorhang aufziehen
-Fenster knallt zu|Klingeln und wegrennen|Ventilator eiert|Zahnpastatube ausdrücken|Gurgeln endet mit einem Hustenanfall|Badewasser einlassen|Duschvorhang zuziehen|Nasse Füße auf Fliesen|Sprudelbad|Abfluss verstopft
-Saugglocke ploppt|Gluckerndes Waschbecken|Wasserrohr platzt|Toilettendeckel fällt|Klopapierrolle kullert die Treppe hinunter|Kleiderbügel fällt|Gürtelschnalle klirrt und schnappt ein|Druckknöpfe öffnen|Hose reißt|Gummiband schnalzt
+Fenster knallt zu|Klingelstreich|Ventilator eiert|Zahnpastatube ausdrücken|Gurgeln endet mit einem Hustenanfall|Badewasser einlassen|Duschvorhang zuziehen|Nasse Füße auf Fliesen|Sprudelbad|Abfluss verstopft
+Pömpel ploppt|Gluckerndes Waschbecken|Wasserrohr platzt|Toilettendeckel fällt|Klopapierrolle kullert die Treppe hinunter|Kleiderbügel fällt|Gürtelschnalle klirrt und schnappt ein|Druckknöpfe öffnen|Hose reißt|Gummiband schnalzt
 Jacke ausschütteln|Reißverschluss klemmt|Schmuck klimpert|Armbanduhr aufziehen|Papierspender surrt, Papier reißt|Schuhsohle quietscht|Wecker wegdrücken|Federbett aufschütteln|Dumpfe Kissenschläge und Kichern|Bett bricht ein
 Bett kracht zusammen|Schlaflied summen|Schlurfende Schritte und Schnarchen|Schnarchen wird vom Wecker unterbrochen|Wasserbett quietscht|Babyfon rauscht|Leises Summen und rhythmisches Knarren|Zahnbürste surrt im Koffer|Schnarchen endet mit einem Schreck|Wischmopp auswringen
-Schwamm ausdrücken|Staubsauger frisst Socke|Saugroboter stößt an|Schnur reißt, Klammern prasseln herunter|Waschmaschine hüpft|Segeltuch schlägt im Sturm|Bügelbrett aufklappen|Abfalleimer mit Pedal|Mülltüte schütteln|Mülleimer umwerfen
+Schwamm ausdrücken|Staubsauger verstopft|Saugroboter stößt an|Schnur reißt, Klammern prasseln herunter|Waschmaschine hüpft|Segeltuch schlägt im Sturm|Bügelbrett aufklappen|Abfalleimer mit Pedal|Mülltüte schütteln|Mülleimer umwerfen
 Spraydose schütteln|Schrubber auf Fliesen|Flaschen im Altglas|Wanduhr tickt|Ventilator|Klimaanlage springt ratternd an|Heizung gluckert|Heizkörper klopft|Wärmflasche füllen|Lichtschalter
-Sicherung knallt, Musik bricht ab|Glühbirne platzt|Neonröhre flackert|Fernseher geht plötzlich aus|Feuerzeug|Kerze auspusten|Holz nachlegen|Eimer läuft über|Kaffeefilter gluckert|Einzelne Tropfen werden zum Regen
+Sicherung knallt, Musik bricht ab|Glühbirne platzt|Neonröhre flackert|Fernseher geht plötzlich aus|Feuerzeug zündet|Kerze auspusten|Holz nachlegen|Eimer läuft über|Kaffeefilter gluckert|Einzelne Tropfen werden zum Regen
 Würfel plumpst in eine Teetasse|Tee umrühren|Milchschaum zischt und spritzt|Kaffee schwappt auf die heiße Herdplatte|Sahne schlagen|Schneebesen in Schüssel|Milch wird laut aufgeschäumt|Zähe Flüssigkeit schmatzt aus der Flasche|Cornflakes einschütten|Milch gluckert aus Tüte
 Geschirr stapeln|Spülmaschine einräumen|Teller zerbricht|Blech fällt zu Boden|Topf auskratzen|Schublade mit Besteck|Kurbel dreht sich immer schneller|Küchenmaschine blockiert|Messerschärfer|Mörser
 Ofentür knarzt, Blech scheppert|Salzstreuer|Küchenwecker rasselt|Teig zischt, fliegt hoch und klatscht zurück|Frittieren|Schnitzel klopfen|Grill anzünden|Bratwurst brutzelt|Handkurbel knirscht und klemmt|Deckel hüpft auf Kochtopf
-Knusprige Kruste mit dem Messer sägen|Nudeln abgießen|Waffeleisen zischt und piept|Suppe pusten|Teigrolle klopft und rollt hin und her|Kronkorken abhebeln|Sprudelwasser öffnen|Korken ziehen|Trinkflasche quetschen|Strohhalm sticht durch Folie, Saft spritzt
+Knusprige Kruste mit dem Messer sägen|Nudeln abgießen|Waffeleisen zischt und piept|Heiße Suppe pusten|Teigrolle klopft und rollt hin und her|Kronkorken abhebeln|Sprudelwasser öffnen|Korken ziehen|Trinkflasche quetschen|Strohhalm sticht durch Folie, Saft spritzt
 Korken zieht Luft|Blechdose zerdrücken|Gluckern im Flaschenhals|Eiswürfel aus der Form|Milchshake schlürfen|Singendes Weinglas|Nüsse knacken|Karotte durchbeißen|In einen Keks beißen und husten|Chili brennt
 Zunge verbrannt|An einer Gräte husten|Eiswaffel knacken|Münze fällt klirrend ins Glas|Dünnes Holz splittert|Chipstüte öffnen|Schokolade zerbrechen|Wassermelone essen|Kirschkern spucken|Brötchentüte
 Alufolie knittern|Frischhaltefolie abreißen|Milchtüte aufreißen|Joghurtdeckel abziehen|Vakuumbeutel öffnen|Brötchen fällt in den Toaster und springt hoch|Ei knackt und zischt in der Pfanne|Kühlschrankalarm|Deckel klappt auf, Müll rumpelt hinunter|Schraube fällt in Dose
@@ -170,12 +170,12 @@ Motor vibriert, Boden bebt|Abrissbirne|Gerüst bricht ein|Gießkanne|Gartenschla
 Hammer trifft Daumen|Brunnenpumpe|Regentonne füllt sich und läuft über|Gartenzaun quietscht|Seil knarzt, reißt und jemand landet im Gras|Blumentopf fällt um|Luftpumpe quietscht|Ordnerbügel schnappt laut zu|Briefumschlag aufreißen|Stempel schlägt dreimal aufs Papier
 Stempel auf Papier|Kleines Zahnrad rattert auf Papier|Kugelschreiber fällt|Radieren und wegpusten|Buch fällt zu|Lineal am Tischrand|Tasten klackern, Papierstreifen rattert heraus|Tafel wischen|Schulranzen zuklicken|Schulgong und viele Stühle auf einmal
 Bleistift kritzelt|Kreide quietscht, die Klasse stöhnt|Pausenhof|Kreide bricht|Papier segelt und knickt beim Aufprall|Schulstuhl kippt um|Schüler schläft ein|Ball hüpft in einer hallenden Turnhalle|Schulbus fährt ab|Lautsprecher knackt
-Um Ruhe bitten|Bürostuhl rollt|Klebebandspender|Aufnahme piept, Stimme läuft zu schnell|Telefon klingelt, dann ein langer Piepton|Wartemusik|Verstärker brummt|Papierstau|Scanner|Drucker rattert und piept dreimal
+Um Ruhe bitten|Bürostuhl rollt|Klebebandspender|Aufnahme piept, Stimme läuft zu schnell|Telefon klingelt, dann ein langer Piepton|Warteschleife|Verstärker brummt|Drucker hat Papierstau|Scanner|Drucker rattert und piept dreimal
 Mausrad|Festplatte rattert|Kassette rastet ein und Musik beginnt|Nachrichtenton|Handy vibriert, fällt herunter, jemand jault|Akkuwarnung|Telefon wählt|Telefon mit Wählscheibe|Freizeichen|Schlechter Empfang
 Telefon klingelt nur einmal|Stahlkugel hüpft zwischen zwei Glocken|Fehlermeldung|Roboter bleibt auf einem Ton hängen|Computer fährt hoch|Lachen stockt wie bei schlechtem Empfang|Schallplatte auflegen|Kassette wird knatternd ausgeworfen|Ton rückwärts|Zeitlupe beim Lachen
 Tickende Uhr wird schneller|Lautstärke aufdrehen|Kratzen im Kopfhörer|Boxen dröhnen|Radiowecker|Funkgerät|Morsezeichen|Feuerlöscher sprüht|Alarmanlage abschalten|Tresor knacken
-Code eingeben|Kartenleser piept|Kasse öffnet sich|Supermarktkasse piept, Band fährt an|Einkaufswagen rumpelt|Tüte reißt|Flaschen im Einkaufswagen|Kassenzettel drucken|Automat nimmt Münze und druckt Ticket|Drehkreuz
-Münze fällt in Automaten|Snackautomat|Kurbel klickt, Kugel kullert heraus|Ticket wird eingezogen, Schranke öffnet sich|Schranke schlägt zu|Rolltor klemmt|Hotelklingel|Hotelschloss piept|Eiswürfelmaschine|Staubsauger zieht Vorhang
+Code eingeben|Kartenleser piept|Kasse springt auf|Supermarktkasse piept, Band fährt an|Einkaufswagen rumpelt|Tüte reißt|Flaschen im Einkaufswagen|Kassenzettel drucken|Automat nimmt Münze und druckt Ticket|Drehkreuz
+Münze fällt in Automaten|Snackautomat rattert|Kurbel klickt, Kugel kullert heraus|Ticket wird eingezogen, Schranke öffnet sich|Schranke schlägt zu|Rolltor klemmt|Hotelklingel|Hotelschloss piept|Eiswürfelmaschine|Staubsauger zieht Vorhang
 Großstadtverkehr|Hupkonzert|Menschenmenge|Marktschreier|Tauben fliegen auf|Baustelle am Morgen|Briefkasten klappert|Schwerer Karton landet mit einem dumpfen Schlag|Schirm im Sturm|Autoscooter stoßen zusammen
 Maschine surrt, Zucker knistert|Jahrmarktsirene|Achterbahn bergauf|Freier Fall|Riesenrad knarzt|Achterbahn rattert hoch, alle kreischen|Dosenwerfen|Kind lacht und taucht in Plastikbälle|Clownshupe|Feuerspucker
 Peitschenknall|Bälle fallen nacheinander, Publikum stöhnt|Zauberstab knallt, Publikum lacht|Publikum klatscht im Takt|Publikum buht|Vorhang rauscht auf, Orchester beginnt|Orchester beim Stimmen|Theaterdonner|Pianist verspielt sich|Mikrofontest
@@ -183,12 +183,12 @@ Orgelpfeife|Kazoo|Flöte quietscht und spielt dann klar|Glockenspiel|Holzstäbe 
 Regenmacher|Klangschale|Ratsche|Bassdrum|Blaskapelle|Marschmusik|Steppschuhe klackern immer schneller|Walzer|Jazzgesang|Rap ohne Worte
 Piepsstimme|Stimmbruch|Schiefer Gesang|Brummender Basschor|Singend duschen|Cello|Mandoline|Spieluhr wird langsamer|Verstimmte Gitarre|Gitarrensaite reißt
 Klavierdeckel knallt|Spielzeugklavier|Schiefe Blockflöte|Tusch für den Sieger|Großer Jubel|Anerkennendes Raunen|Enttäuschtes Publikum|Grillen nach dem Witz|Vor Schreck nach Luft schnappen|Angstschrei
-Böses Knurren|Verblüfftes Staunen|Verliebter Seufzer|Ungeduldig auf Tisch tippen|Lachen verkneifen|Wutanfall|Kind quengelt|Baby quietscht|Baby trinkt Fläschchen|Kind imitiert Auto
+Böses Knurren|Staunen|Verliebter Seufzer|Ungeduldig auf Tisch tippen|Lachen verkneifen|Wutanfall|Kind quengelt|Baby quietscht|Baby trinkt Fläschchen|Kind imitiert Auto
 Kind will nicht schlafen|Baby mit Schluckauf|Baby lacht|Baby schläft ein|Baby rasselt|Baby saugt, dann weint es plötzlich|Kinder jubeln und pusten Kerzen aus|Schnaufen beim Heben|Treppensteigen außer Atem|Stöhnen beim Aufstehen
-Zeh angestoßen|Rücken knackt|Seufzen beim Rückenknacken|Quietschende Turnschuhe|Schluckauf beim Lachen|Gluckern und Schluckauf|Husten nach einem Schluck|Hustenanfall beim Lachen|Auf die Zunge beißen|Sprechen mit Schnupfen
-Niesen unterdrücken|Schnuppern und dreimal niesen|Gähnen beim Sprechen|Albtraum|Im Schlaf lachen|Aufwachen mit Schreck|Badewasser zu heiß|Gummiball pumpt Luft, Ventil zischt|Tief ein- und ausatmen|Zahnarztsauger
+Zeh angestoßen|Rücken knackt|Seufzen beim Rückenknacken|Quietschende Turnschuhe|Schluckauf beim Lachen|Gluckern und Schluckauf|Husten nach einem Schluck|Hustenanfall beim Lachen|Auf die Zunge beißen|Näseln mit Schnupfen
+Niesen unterdrücken|Schnuppern und dreimal niesen|Gähnen beim Sprechen|Albtraum|Im Schlaf lachen|Erschrocken aufwachen|Badewasser zu heiß|Gummiball pumpt Luft, Ventil zischt|Tief ein- und ausatmen|Zahnarztsauger
 Defibrillator lädt|Rollende Räder auf Kopfsteinpflaster|Lautsprecher knackt und eine Stimme hallt|EKG-Alarm|Krankenwagen fährt vorbei|MRT rattert|Inhaliergerät|Säge stoppt und eine Schale bricht entzwei|Stoff reißt in langen Streifen|Kurzer Pieks und erschrockenes Quieken
-Brausetablette|Hanteln klirren, jemand keucht|Schnaufen im Takt|Keuchen und auf die Matte fallen|Rudern mit rhythmischem Ausatmen|Laufband|Pedale quietschen bei jeder Umdrehung|Gewichtheben|Boxkampf|Karateschrei
+Brausetablette sprudelt|Hanteln klirren, jemand keucht|Schnaufen im Takt|Keuchen und auf die Matte fallen|Rudern mit rhythmischem Ausatmen|Laufband|Pedale quietschen bei jeder Umdrehung|Gewichtheben|Boxkampf|Karateschrei
 Kung-Fu-Film|Boxer geht zu Boden|Fechtduell|Aufprall auf einer Turnmatte|Schiedsrichter pfeift dreimal|Ball durch Fensterscheibe|Pfiff, Schuss und Torjubel|Fußball knallt in Handschuhe|Fußball prallt ab|Fangesang
 Schlusspfiff und Jubel|Basketball im Netz|Basketball am Ring|Volleyballaufschlag|Ball knallt gegen den Pfosten|Gummiball hüpft|Badminton|Tennisschrei|Ball prallt immer schneller von einer Wand ab|Golfball im Loch
 Golfball rollt durch ein Rohr|Bowlingkugel in der Rinne|Kugel fällt ins Loch|Drei Pfeile schlagen in Holz ein|Schläger kratzt über Eis und trifft den Puck|Baseballschlag|Holzschläger trifft harten Ball|Scheibe surrt durch die Luft und wird gefangen|Startschuss und schnelle Schritte|Startschuss
@@ -196,13 +196,13 @@ Metallstab fällt und rollt davon|Weitsprung in Sand|Stab bricht beim Sprung|Jub
 Skisturz|Ski anschnallen|Snowboard|Eishockey|Puck gegen Bande|Bobbahn|Schnee schippen|Eiskratzer|Schneematsch|Planschen und Trillerpfeife
 Sprungbrett federt|Bauchklatscher|Wasserrutsche|Bademeister pfeift|Arschbombe|Schnorcheln|Luftblasen unter Wasser|Wasser ausspucken|Handtuch ausschlagen|Wildwasserfahrt
 Boot kentert|Steine springen lassen|Krabbenscheren klicken|Angelrolle surrt|Fisch zappelt|Wasser aus dem Stiefel|Wind treibt einen hüpfenden Ball davon|Stock klopft auf Stein|Kletterer keucht, Karabiner klickt|Kletterhaken einschlagen
-Seil surrt durch Karabiner|Kies knirscht unter Stiefeln|Rucksack landet mit klirrenden Flaschen|Wanderer außer Atem|Zelthering einschlagen|Zeltreißverschluss|Campingkocher|Eule weckt Camper|Mücken im Zelt|Fahnenmast im Wind
+Seil surrt durch Karabiner|Kies knirscht unter Stiefeln|Rucksack landet mit klirrenden Flaschen|Wanderer außer Atem|Zelthering einschlagen|Zeltreißverschluss|Campingkocher|Eule weckt Camper|Mücke stört Schlaf|Fahnenmast im Wind
 Kreisel stößt gegen Glas|Kugelbahn mit Glocke|Baukasten auskippen|Kuscheltier quietscht|Luftballon aufblasen|Ballon saust davon|Ballon reibt am Pulli|Badewanne läuft über|Blechroboter|Aufziehmaus
 Spielzeugzug|Stadionwelle mit Jubel|Pinsel im Wasserglas ausklopfen|Springteufel im Kasten|Schachtel öffnet sich, Spielsteine purzeln|Magnet schnappt an die Kühlschranktür|Würfelbecher|Geld auf den Tisch werfen|Pokerchips|Kartenspiel auffächern
 Spielautomat spuckt Münzen aus|Zwei Uhren ticken gegeneinander|Sand rieselt auf Blech|Tischkicker|Airhockey|Murmel rollt im Kreis und fällt ins Loch|Hüpfseil schlägt auf|Rutschen und unten ins Wasser platschen|Kinderkarussell dreht|Wippe quietscht auf und ab
 Sanduhr kippt um und zerbricht|Schnelle Schritte und Lachen|Kichern hinter einer Tür|Tür schlägt mit einem Knall zu|Stuhltanz|Abzählreim summen|Papier flattert im Wind|Bogensehne schwirrt, Pfeil trifft|Dicker Strick knarrt und reißt|Schritte auf Blechdosen
 Kinogong und Gemurmel|Popcorntüte raschelt|Kinosessel klappt hoch|Horrorfilm-Schreck|Lachspur im Fernsehen|Filmklappe|Actionfilm-Explosion|Stummfilmklavier|Sporen klingeln, dann ein Schuss|Cowboystiefel mit Sporen
-Lasso kreist|Pferd jagt Dampflok|Flucht auf dem Pferd|Einbruch mit Alarm|Alarm im Museum|Tresortür öffnet sich|Verfolgungsjagd|Polizeifunk|Handschellen klicken|Gefängnistür
+Lasso kreist|Pferd jagt Dampflok|Flucht auf dem Pferd|Einbruch mit Alarm|Alarm im Museum|Tresortür öffnet sich|Polizei verfolgt Auto|Polizeifunk|Handschellen klicken|Gefängnistür
 Ausbruch mit Feile|Wachhund schlägt an|Glas wird geschnitten|Gitter verbiegt sich|Kettenrasseln|Knarrender Sarg|Mensch verwandelt sich heulend in einen Wolf|Hexenkessel|Hexenbesen fliegt|Skelett klappert
 Tür im Gruselkeller|Schritte auf dem Dachboden|Poltergeist|Flüsternde Geister|Kreischende Fledermäuse|Horrorclown|Zauberstab explodiert|Hexe hustet, Besenmotor stottert|Riese gähnt|Meerjungfrau singt
 Spitzhacke hallt in einer Höhle|Verwandlung in eine Maus|Drachenflügel|Brücke bricht ein|Zaubertrank blubbert und platzt|Glaskugel rollt und zerspringt|Magisches Klingeln und ein lauter Plopp|Ritterturnier|Ritter stürzt|Bogensehne reißt
@@ -212,28 +212,28 @@ Dinosaurier stampft|Dino schlüpft|Raubsaurier jagt|Elefant trompetet mit tiefer
 Rollender Fels im Tunnel|Astronaut atmet|Raketenmotor verstummt, Metall kracht ab|Raumstation funkt|Raumschiff dockt an|Luftschleuse|Meteor schlägt ein|Alien lacht|Laserduell|Laser prallt am Schild ab
 Raumschiffalarm|Raumschiff wird eingesaugt|Schwere Roboterschritte|Roboter stottert|Roboter macht Beatbox|Roboter fährt hoch|Quietschendes Roboterknie|Computer piept|Funken sprühen|Maschine fährt herunter
 Hydraulik zischt und hebt eine schwere Last|Zahnräder rattern|Förderband stoppt|Spielkonsole startet|Comicfigur springt|Bonusmünzen im Spiel|Spielmusik hängt|Tiefer Fehlerton|Quizbuzzer|Jackpot am Spielautomaten
-Timer läuft ab|Level geschafft|Schatztruhe voller Münzen|Rennspiel-Crash|Laserkanone lädt|Sektdusche|Tischfeuerwerk|Böller|Rakete pfeift|Knallerbsen
+Timer läuft ab|Level geschafft|Schatztruhe voller Münzen|Rennspiel-Crash|Laserkanone lädt|Sektkorken und Jubel|Tischfeuerwerk|Böller|Rakete pfeift|Knallerbsen
 Silvesterrakete zündet nicht|Neujahrsjubel|Weihnachtsglocken|Weihnachtsmann|Rentierschlitten|Geschenk auspacken|Geschenkband schnellt zurück|Holz knarrt und eine Nuss knackt|Spielzeugauto rast aus der Verpackung|Geburtstagslied summen
-Geburtstagsgäste klingeln|Überraschungsparty|Luft aus einer quietschenden Luftmatratze lassen|Party im Nachbarhaus|Discobeat|Schiefer Gesang mit Echo|Stampfen und Klatschen im Takt|Steppschuhe geraten aus dem Takt|Partytröte geht kaputt|Gähnen steckt die ganze Runde an
-Hochzeitsglocken|Dosen am Hochzeitsauto|Hochzeitsmarsch|Schluchzen bei der Trauung|Geschirr klappert in der Kantine|Ans Glas klopfen|Kamera klickt dreimal|Fotoblitz lädt|Serienaufnahme|Selfie-Timer
+Geburtstagsgäste klingeln|Überraschungsparty|Luft aus einer quietschenden Luftmatratze lassen|Party im Nachbarhaus|Disco-Beat|Schiefer Gesang mit Echo|Stampfen und Klatschen im Takt|Steppschuhe geraten aus dem Takt|Partytröte geht kaputt|Gähnen steckt die ganze Runde an
+Hochzeitsglocken|Dosen am Hochzeitsauto|Hochzeitsmarsch|Schluchzen bei der Trauung|Geschirr klappert in der Kantine|Ans Glas klopfen|Kamera klickt dreimal|Fotoblitz lädt|Serienaufnahme|Kamera mit Selbstauslöser
 Sofortbildkamera|Fotoalbum durchblättern|Luftballon quietscht bei jeder Drehung|Schüssel dreht sich|Löffel fällt ins Spülbecken|Schranktür klemmt|Schublade fällt raus|Messer klopft schnell auf ein Schneidebrett|Letzte Tropfen verdampfen im heißen Topf|Deckel fliegt vom Topf
 Öl spritzt, Koch schreit auf|Einkauf fällt heraus|Gläser stoßen an und eines zerspringt|Kuchen klatscht auf den Boden, alle seufzen|Kekse heimlich essen|Katze sieht Staubsauger|Maus trifft Katze|Papagei imitiert Telefon|Hahn weckt Hund|Hund rennt im Schlaf
 Pferd scheut|Hund knurrt und kaut|Wachhund schläft ein|Hund beim Tierarzt|Katze jagt Vogel|Maus in der Küche|Hund fährt Auto|Baby trifft Hund|Baby hört Staubsauger|Baby spuckt Brei
 Papa tritt auf Baustein|Opa schläft vorm Fernseher|Mama singt Baby in Schlaf|Kissen platzt|Wecker fällt runter|Singende Säge|Lachen unterdrücken und losprusten|Schluckauf unterbricht einen langen Ton|Bibliothekarin zischt, ein Buch fällt um|Handy im Wasser
 Tür knarzt und knallt dann zu|Föhn gegen Fliege|Mücke beim Einschlafen|Kinopublikum zischt um Ruhe|Limonade schäumt über|Zahnbürste im Klo|Toaster mit Rauchalarm|Vorhangringe klappern|Füße rutschen und landen mit einem Knall|Tellerstapel kippt
 Quietscheente im gurgelnden Abfluss|Radio unter der Dusche|Mit Papprolle trompeten|Opernsänger verliert die Stimme|Schlagzeug fällt um|Orchester stoppt, eine Trompete spielt weiter|Trompeter schnappt Luft|Schallplatte bremst ab|Gitarre fällt um|Frosch singt Oper
-Geiger reißt Saite|Gesang im Tunnel|Schlagzeug mit Kochtöpfen|Rhythmus mit Flaschen|Pfeifen beim Wandern|Konzert im Regen|Traktor beim Rennen|Lkw verliert Ladung|Fahrrad im Wasser|Roller mit Fehlzündung
+Geiger reißt Saite|Gesang im Tunnel|Schlagzeug mit Kochtöpfen|Rhythmus mit Flaschen|Pfeifen beim Wandern|Konzert im Regen|Traktor beim Rennen|Lkw verliert Ladung|Rad durch Pfütze|Roller mit Fehlzündung
 Rückwärts in die Mülltonne|Finger in Autotür|Hund im Beiwagen|Auto mit leerem Tank|Moped tuckert und rast dann los|Radfahrer bergauf|Zug fährt vor der Nase ab|Tauchender Elefant|Ente mit Schluckauf|Ziege im Chor
 Affe spielt Trommel|Pferd schnaubt und wiehert|Schwein im Schlamm|Hahn verschläft|Kuh muht und rutscht quietschend weg|Maus mit Megafon|Elefant niest|Schlange mit Schluckauf|Frosch mit Echo|Biene im Glas
 Huhn läuft vor Fuchs weg|Hustende Hexe|Skelett tanzt|Gespenst bekommt Angst|Vampir beim Zahnarzt|Drache hat Schluckauf|Zombie im Fahrstuhl|Erst leise Schritte, dann ein Riesenstampfer|Werwolfwelpe|Piraten mit Seekrankheit
 Roboter piepst im Herzschlagrhythmus|Ritter auf Treppe|Monster frisst Chips|Dinosaurier niest|Zeitreise zu den Dinos|Bergsteiger ruft ins Tal|Skifahrer im Tiefschnee|Schneeball im Kragen|Rentier mit Schnupfen|Stiefel löst sich mit einem Plopp
-Eis fällt vom Dach|Schlittschuhsturz|Eiskalte Dusche mit einem spitzen Schrei|Skistock bricht|Schlitten gegen Baum|Eishockeytor|Echo löst Lawine|Basketball dreht sich auf dem Ring|Taucher niest|Bademeister springt rein
+Eis fällt vom Dach|Schlittschuhsturz|Eiskalte Dusche mit einem spitzen Schrei|Skistock bricht|Schlitten gegen Baum|Eishockeytor|Ruf löst Lawine|Basketball dreht sich auf dem Ring|Taucher niest|Bademeister springt rein
 Seehund klatscht|Möwe klaut Pommes|Wal taucht ab|Leere Flasche spuckt Luft|Schlauchboot sinkt|Flaschen klimpern im Takt der Schritte|Welle rauscht heran, Sand rieselt weg|Kokosnuss fällt und bricht auf|Surfer stürzt ins Meer|Sommergewitter am Strand
 Fahrstuhlmusik|Kind pustet ins Mikrofon|Nudelsuppe schlürfen|Katze miaut zur Sirene|Gurgelnder Opernsänger|Esel beim Zahnarzt|Hündchen baden|Zelt bricht zusammen|Zähne klappern und fallen ins Wasser|Fahrradreifen schleift bei jeder Umdrehung
 Karaoke im Auto|Elefant im Porzellanladen|Trampolin reißt|Kuckucksuhr bleibt beim Rufen hängen|Polizeihund auf Spur|Trommelstock bricht mitten im Solo|Schnupfen beim Trompeten|Ritter niest im Helm|Affe schmatzt und kreischt|Pferd wiehert, Metall schabt über Erde
 Quietschendes Gummihuhn|Münze dreht sich|Luftballon an den Lippen|Blechfeder springt mit einem Klick zurück|Sparschwein zerschlagen|Jo-Jo saust auf und ab|Feuerwerksbatterie mit fünf Paukenschlägen|Wundertüte aufreißen|Pfeil mit Saugnapf|Ventilator fängt Seil
 Schlürfen und losprusten|Strohhalm blubbert|Eiswürfel im Mixer|Kaffeemaschine verkalkt|Senftube spritzt|Einschlafendes Murmeln|Zahnlücke pfeift|Glas zersingen|Brezel zerbricht|Glückskeks aufbrechen
-Einkaufswagen eiert|Koffer platzt auf|Turbinen fahren hoch|Aufzug ruckelt, Alarm ertönt|Türklingel klemmt|Sprung aufs Sofa|Staubwolke löst Niesen aus|Trommeln auf dem Bauch|Schlüssel bricht ab|Lampe fällt um
+Einkaufswagen quietscht|Koffer platzt auf|Turbinen fahren hoch|Aufzug ruckelt, Alarm ertönt|Türklingel klemmt|Sprung aufs Sofa|Staubwolke löst Niesen aus|Trommeln auf dem Bauch|Schlüssel bricht ab|Lampe fällt um
 Fahrrad mit rostiger Kette|Pferd im Tunnel|Bellen durch die Wand|Klapperndes Fenster|Wind pfeift durchs Schloss|Regentropfen trommeln auf eine Blechdose|Flatterndes Sonnensegel|Klopfen an der Scheibe|Wespe in der Limo|Wasser gluckert aus der Gießkanne
 Taucher klopft unter Wasser an Glas|Kanu fährt über Steine|Anker wird eingeholt|Seil reißt|Flasche zerbricht, Schiffshorn ertönt|Flaschenpost entkorken|Wasser gluckert aus einer großen Flasche|Pirat spielt Akkordeon|Platschen und Blubbern|Möwenschwarm am Hafen
 Drache röchelt Rauch|Vampir zischt und flattert davon|Kobold kichert|Geist in der Flasche|Riese hustet|Bellen geht in Quaken über|Pferd wiehert im Echo|Zauberspiegel wiederholt dein Lachen|Frosch küsst|Dino brüllt, Hühner gackern
@@ -418,7 +418,7 @@ function roomDeck(avoid=new Set()){
 }
 const normalizeTitle=text=>text.normalize('NFC').toLocaleLowerCase('de').replace(/[^\p{L}\p{N}]+/gu,'')
 // Older personal packs may use the previous spelling of a standard card.
-const aliases=new Map(Object.entries(previousTitles).map(([id,title])=>[normalizeTitle(title),normalizeTitle(words[id])]))
+const aliases=new Map(Object.entries(previousTitles).flatMap(([id,names])=>names.map(name=>[normalizeTitle(name),normalizeTitle(words[id])])))
 function cardKey(text){
  const key=normalizeTitle(text)
  return aliases.get(key)??key
@@ -441,7 +441,6 @@ function eligible(filter=pref.mix){
  return ids.filter(i=>{
   if(muted.has(i))return false
   if(filter.grade&&filter.grade!==meta[i])return false
-  if(filter.topics.length&&!filter.topics.includes(topicOf.get(i)))return false
   if(filter.source==='new'&&(!active.has(i)||classics.has(i)))return false
   if(filter.source==='classic'&&!classics.has(i))return false
   if(filter.source==='stars'&&!stars.has(i))return false
@@ -578,7 +577,7 @@ function recap(){
 }
 const shelfOptions=()=>[["Eigene",pref.own],["Favoriten",pref.stars],["Ausgeblendet",pref.muted]].map(([label,list],i)=>[i,label+' · '+list.length])
 function collection(){
- display('<h2>Meine Karten</h2>'+action('catalog','Alle '+standardIds.length+' Begriffe durchsuchen','mint')+'<label><input id="idea" maxlength="58" placeholder="z. B. Piepender Kühlschrank" aria-label="Neuer Begriff"></label><div id="warning" role="alert"></div>'+action('add','Karte hinzufügen')+'<p>Eigene Karten spielen ohne Themenfilter auf einem Handy mit. Wähle im Menü „Eigene Karten“, um nur sie zu spielen.</p>'+select('shelf','Zeigen',shelfOptions(),shelf)+'<div id="library"></div>','<input type="file" id="pack" hidden accept=".json"><small>Teile alle eingeblendeten eigenen Karten ohne Spielstände oder Namen.</small><div class="duo">'+action('sendPack','Paket teilen','mint')+action('loadPack','Paket laden','skip')+'</div>'+back())
+ display('<h2>Meine Karten</h2>'+action('catalog','Alle '+standardIds.length+' Begriffe durchsuchen','mint')+'<label><input id="idea" maxlength="58" placeholder="z. B. Piepender Kühlschrank" aria-label="Neuer Begriff"></label><div id="warning" role="alert"></div>'+action('add','Karte hinzufügen')+'<p>Eigene Karten spielen auf einem Handy mit. Wähle im Menü „Eigene Karten“, um nur sie zu spielen.</p>'+select('shelf','Zeigen',shelfOptions(),shelf)+'<div id="library"></div>','<input type="file" id="pack" hidden accept=".json"><small>Teile alle eingeblendeten eigenen Karten ohne Spielstände oder Namen.</small><div class="duo">'+action('sendPack','Paket teilen','mint')+action('loadPack','Paket laden','skip')+'</div>'+back())
  by('shelf').onchange=()=>{shelf=Number(by('shelf').value);renderShelf()}
  by('idea').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)play('add')}
  renderShelf()
@@ -690,7 +689,7 @@ function play(id){
   return body.querySelector('[data-act="favorite'+rows[first]+'"]')?.focus()
  }
  if(id==='choose')return choose(mode)
- if(mode==='choose'&&/^(grade|topic|applyMix|resetMix|cancelMix)/.test(id))return changeMix(id)
+ if(mode==='choose'&&/^(grade|applyMix|resetMix|cancelMix)/.test(id))return changeMix(id)
  if(id==='netIntro')return roomIntro()
  if(id.startsWith('net'))return onlineAction(id)
  if(id==='sendPack')return sendPack()

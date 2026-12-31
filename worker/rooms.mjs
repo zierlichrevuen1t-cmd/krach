@@ -3,8 +3,8 @@ const bad=(message,status=400)=>reply({error:message},status)
 const key=()=>crypto.randomUUID().replaceAll('-','')
 const valid=s=>typeof s==='string'&&/^[a-f0-9]{32}$/.test(s)
 const activeSeat=g=>((g.start||0)+g.log.length)%g.players.length
-function deal(pool){
- if(!Array.isArray(pool)||pool.length<10||pool.length>1500||new Set(pool).size!==pool.length||!pool.every(i=>Number.isInteger(i)&&i>=0&&i<1500))return null
+function deal(pool,tiers){
+ if(!Array.isArray(pool)||pool.length<10||pool.length>1500||new Set(pool).size!==pool.length||!pool.every(i=>Number.isInteger(i)&&i>=0&&i<1500&&/^[123]$/.test(tiers[i])))return null
  const deck=[]
  while(deck.length<10)deck.push(pool.splice(Math.floor(Math.random()*pool.length),1)[0])
  return deck
@@ -31,8 +31,8 @@ export async function room(req,db,tiers=''){
  try{b=await req.json()}catch{return bad('Ungültige Daten.')}
  const now=Date.now(),op=b?.op
  if(op==='create'){
-  const deck=deal(b.pool)
-  if(!deck)return bad('Wählt mindestens zehn Standardkarten.')
+  const deck=deal(b.pool,tiers)
+  if(!deck)return bad('Bitte neu laden und zehn aktuelle Standardkarten wählen.')
   const id=key(),token=key()
   const g={players:[token],deck,phase:'lobby',log:[]}
   await db.batch([db.prepare('DELETE FROM rooms WHERE expires <= ?').bind(now),
@@ -57,8 +57,8 @@ export async function room(req,db,tiers=''){
    g.deck=balance(g.deck,g.players.length,tiers)
    g.phase='play'
   }else if(op==='again'&&i===0&&g.phase==='done'){
-   const deck=deal(b.pool)
-   if(!deck)return bad('Für eine Revanche braucht ihr zehn Standardkarten.')
+   const deck=deal(b.pool,tiers)
+   if(!deck)return bad('Für die Revanche neu laden und zehn aktuelle Standardkarten wählen.')
    const n=g.players.length
    // Continue the rotation. If turns divided evenly, rotate the opener.
    g.start=((g.start||0)+(10%n||1))%n

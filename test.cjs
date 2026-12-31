@@ -48,15 +48,17 @@ assert(!/Karten gespielt|resetDeck|Gespielte Karten zurücksetzen|resetPrompt/.t
 
 assert.equal(new Set(a.words).size,1500)
 const counts=(ids,app)=>[1,2,3].map(l=>ids.filter(i=>app.meta[i]===l).length)
-const deckSize=480,tiers=[160,160,160]
+const deckSize=351,tiers=[117,117,117]
 assert.deepEqual(counts(a.eligible(),a),tiers)
 assert.equal(new Set(a.words.map(x=>x.toLowerCase().replace(/[^a-zäöüß]/g,''))).size,1500)
-assert.match(section.innerHTML,/480 Karten · Auswahl ändern/)
+assert.match(section.innerHTML,/351 Karten · Auswahl ändern/)
 const standard=new Set(a.eligible())
 const titles=[...standard].map(i=>a.words[i])
 assert.equal(standard.size,deckSize)
 assert.equal(new Set(titles.map(a.cardKey)).size,deckSize)
 assert.deepEqual(a.featured.map(row=>new Set(row).size),tiers)
+for(const retired of [113,119,151,259,793,867,1081,1183,1281,1429])assert(!standard.has(retired))
+for(const phrase of ['Reifen verliert Luft','Mücke stört Schlaf','Staubsauger verstopft'])assert(titles.includes(phrase))
 assert.deepEqual(new Set(a.featured.flat()),standard)
 for(const name of ['Käsereibe','Schneelawine','Chili brennt','Streichholz','Hexenkessel','Basketball','Mücke','Summen','Fenster quietscht','Kanonenschuss','Startschuss','Strohhalm schlürft'])assert(!titles.includes(name),name)
 for(const name of ['Biene','Tür quietscht','Schlürfen','Elefant niest','Schnarchen im Zug','Gummiball hüpft','Esel beim Zahnarzt','Biber fällt Baum','Ente mit Schluckauf','Frosch singt Oper'])assert(titles.includes(name),name)
@@ -64,7 +66,7 @@ for(const name of ['Biene','Tür quietscht','Schlürfen','Elefant niest','Schnar
 for(const family of [
  ['Ente','Ente mit Schluckauf'],['Elefant','Elefant niest'],['Frosch','Frosch singt Oper'],
  ['Esel','Esel beim Zahnarzt'],['Seehund','Seehund klatscht'],['Klavier','Pianist verspielt sich'],
- ['Staubsauger','Staubsauger frisst Socke'],['Hämmern','Hammer trifft Daumen'],
+ ['Staubsauger','Staubsauger verstopft'],['Hämmern','Hammer trifft Daumen'],
  ['Schnarchen','Schnarchen im Zug','Schwein schnarcht'],['Niesen','Niesen unterdrücken','Taucher niest'],
  ['Hund','Hund schüttelt sich','Hund hechelt','Hund jagt Katze','Hund jagt Staubsauger'],
  ['Lachen','Hexenlachen','Baby lacht','Lachen verkneifen'],
@@ -79,13 +81,13 @@ for(const group of a.soundGroups){
 }
 assert.doesNotMatch(html,/\bTipps?\b|\bSpielideen?\b|actingTip|\bcues\b/i)
 assert(titles.every(t=>t===t.trim()&&a.cardKey(t)))
-for(const [id,oldTitle] of Object.entries(a.previousTitles)){
+for(const [id,oldNames] of Object.entries(a.previousTitles)){
  assert(standard.has(Number(id)))
- assert.equal(a.cardKey(oldTitle),a.cardKey(a.words[id]))
+ for(const oldTitle of oldNames)assert.equal(a.cardKey(oldTitle),a.cardKey(a.words[id]))
 }
 {
  const c=make(location,dom,dom,store(),store(),()=>true)
- c.pref.own=Object.values(c.previousTitles);c.extend()
+ c.pref.own=Object.values(c.previousTitles).flat();c.extend()
  assert.deepEqual(new Set(c.eligible()),standard)
  c.pref.muted=[41]
  assert.equal(c.eligible().length,deckSize)
@@ -189,14 +191,14 @@ for(const n of [2,3,4])for(const rounds of [3,5,7])for(const tie of [true,false]
  a.play('again');assert(a.game.scores.every(x=>x===0));a.play('card');a.play('hit');a.goHome(true);ss=store();a=load();menu();a.play('setup');assert.match(section.innerHTML,/Partie fortsetzen/);a.play('resume');assert.equal(a.game.scores[0],1);a.goHome(true);runs++
 }
 assert.equal(a.pref.matches,18)
-// Play the complete standard set with four teams, one turn per tier and team.
+// Three teams cover each of the 117 cards per tier exactly once.
 {
  const visited=new Set()
- for(let start=0;start<tiers[0];start+=4){
+ for(let start=0;start<tiers[0];start+=3){
   const c=make(location,dom,dom,store(),store(),()=>true)
-  const batch=c.featured.flatMap(row=>row.slice(start,start+4))
+  const batch=c.featured.flatMap(row=>row.slice(start,start+3))
   c.pref.muted=c.eligible().filter(id=>!batch.includes(id))
-  c.play('setup');els.count.value=4;els.rounds.value=3;els.seats.value=2;els.seconds.value=0;c.play('start')
+  c.play('setup');els.count.value=3;els.rounds.value=3;els.seats.value=2;els.seconds.value=0;c.play('start')
   for(let turn=0;turn<batch.length;turn++){
    assert.equal(c.view,'pass')
    c.play('card')
