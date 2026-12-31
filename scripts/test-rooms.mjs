@@ -15,7 +15,7 @@ function client(hash=''){
  const el={addEventListener(){},querySelector(){return null}}
  const section={...el}
  const history={replaceState(_,__,url){location.hash=new URL(url,root).hash}}
- return new Function('document','window','localStorage','sessionStorage','location','history','fetch','setTimeout','clearTimeout',code+';return {play,roomDeck,meta,contact,onlineAction,recentRoom,localStorage,renderCode,cover,get html(){return body.innerHTML},get tip(){return cues[remote?.card]},get r(){return remote}}')(dom,dom,storage,storage,location,history,request,()=>1,()=>{})
+ return new Function('document','window','localStorage','sessionStorage','location','history','fetch','setTimeout','clearTimeout',code+';return {play,roomDeck,meta,eligible,pref,contact,onlineAction,recentRoom,localStorage,renderCode,cover,get html(){return body.innerHTML},get title(){return words[remote?.card]},get r(){return remote}}')(dom,dom,storage,storage,location,history,request,()=>1,()=>{})
 }
 const invited=client('#mehrere-handys')
 assert.match(invited.html,/Mehrere Handys/)
@@ -49,15 +49,15 @@ for(let i=0;i<10;i++){
  assert.equal(active.r.active,active.r.me);assert.equal(active.r.log.length,i)
  assert(Number.isInteger(active.r.card));seen.add(active.r.card)
  assert(!active.html.includes('<article>')&&!other.html.includes('<article>'))
- const tip=active.tip
- assert(tip)
- assert(!active.html.includes(tip)&&!other.html.includes(tip))
+ const title=active.title
+ assert(title)
+ const card='<h2>'+title+'</h2>'
+ assert(!active.html.includes(card)&&!other.html.includes(card))
  await active.onlineAction('netReveal')
- assert(active.html.includes('<article>'))
- assert(active.html.includes(tip)&&!other.html.includes(tip))
+ assert(active.html.includes(card+'</article><div role="status"'))
+ assert(!other.html.includes(card))
  active.cover()
- assert(!active.html.includes('<article>'))
- assert(!active.html.includes(tip))
+ assert(!active.html.includes('<article>')&&!active.html.includes(card))
  await active.onlineAction('netReveal')
  const rev=active.r.rev
  assert.equal((await api({id,op:'hit',rev,token:other.r.token})).status,403)
@@ -123,6 +123,37 @@ for(let count=2;count<=8;count++){
  await host.contact('close')
 }
 console.log('QR balance, rotating first player and rematches on 2–8 devices passed')
+// Limit the host's available cards in batches of ten. Exercise every title
+// with real room requests, including the waiting player's view.
+{
+ const standard=client().eligible(),seen=new Set()
+ for(let i=0;i<standard.length;i+=10){
+  const pool=standard.slice(i,i+10)
+  const host=client()
+  host.pref.muted=standard.filter(id=>!pool.includes(id))
+  host.play('netIntro');await host.contact('create')
+  const guest=client('#raum='+host.r.id)
+  await guest.contact('join');await host.contact('poll');await host.contact('start')
+  for(let turn=0;turn<pool.length;turn++){
+   const [player,waiting]=turn%2?[guest,host]:[host,guest]
+   await player.contact('poll');await waiting.contact('poll')
+   assert(pool.includes(player.r.card)&&!seen.has(player.r.card))
+   seen.add(player.r.card)
+   assert.equal(waiting.r.card,null)
+   const title='<h2>'+player.title+'</h2>'
+   assert(!player.html.includes(title))
+   await player.onlineAction('netReveal')
+   assert(player.html.includes(title+'</article><div role="status"'))
+   assert(!waiting.html.includes(title))
+   await player.contact('hit')
+   assert(!player.html.includes(title))
+  }
+  await host.contact('poll');assert.equal(host.r.phase,'done')
+  await host.contact('close')
+ }
+ assert.deepEqual(seen,new Set(standard))
+ console.log('Verified all',seen.size,'cards in rooms, with hidden guest and host views')
+}
 const next=await (await api({op:'create',pool:Array.from({length:10},(_,i)=>i)})).json()
 for(let i=1;i<=8;i++)assert.equal((await api({id:next.id,op:'join',token:crypto.randomUUID().replaceAll('-','')})).status,i<8?200:403)
 DB.db.exec('UPDATE rooms SET expires=0')

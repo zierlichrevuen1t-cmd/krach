@@ -50,7 +50,7 @@ function roomScreen(){
  }else{
   html+='<p>Karte '+(r.log.length+1)+' von 10 · '+r.log.filter(Boolean).length+' Treffer</p>'
   if(myTurn){
-   html+=revealed?'<article><strong>Nur für dich</strong><h2>'+safeName(words[r.card])+'</h2></article>'+actingTip(r.card):'<h2>Du bist dran!</h2><p>Halte deinen Bildschirm verdeckt.</p>'
+   html+=revealed?'<article><strong>Nur für dich</strong><h2>'+safeName(words[r.card])+'</h2></article>':'<h2>Du bist dran!</h2><p>Halte deinen Bildschirm verdeckt.</p>'
    buttons=revealed?action('netHit','Erraten · +1')+action('netMiss','Passen','skip'):action('netReveal','Karte aufdecken')
   }else{
    html+='<h2>Nr. '+(r.active+1)+' ist dran</h2>'+dots(r.log,10)+'<p>Hör zu und rate mit!</p>'

@@ -10,7 +10,7 @@ if(require('node:fs').existsSync('index.html')){
  assert(require('node:fs').readFileSync('index.html','utf8')===html,'Run node scripts/build.mjs --html to refresh index.html')
 }
 const location={protocol:'https:',hash:''}
-const make=new Function('location','document','window','sessionStorage','localStorage','confirm',code+';return {play,tap,goHome,cover,canSwap,importData,featured,soundGroups,cues,cardKey,overlaps,freeDeck,get game(){return game},get view(){return mode},get id(){return current},words,get meta(){return meta},roomDeck,backupData,get pref(){return pref},eligible,get resume(){return resume},extend}')
+const make=new Function('location','document','window','sessionStorage','localStorage','confirm',code+';return {play,tap,goHome,cover,canSwap,importData,featured,soundGroups,previousTitles,cardKey,overlaps,freeDeck,get game(){return game},get view(){return mode},get id(){return current},words,get meta(){return meta},roomDeck,backupData,get pref(){return pref},eligible,get resume(){return resume},extend}')
 const store=()=>{let m=new Map();return {setItem:(k,v)=>m.set(k,v),getItem:k=>m.get(k)||null,removeItem:k=>m.delete(k)}}
 let ls=store(),ss=store(),names=['Blitz','blitz','<Test>','X & Y']
 const els={},element={addEventListener(){},querySelector(){return null},querySelectorAll:()=>names.map(value=>({value})),insertAdjacentHTML(){}}
@@ -77,15 +77,20 @@ for(const group of a.soundGroups){
  assert(group.every(id=>standard.has(id)))
  for(const id of group)assert(group.every(other=>a.overlaps(id,other)))
 }
-for(const [id,tip] of Object.entries(a.cues)){
- assert(standard.has(+id))
- assert(tip.length>0&&tip.length<=40&&!/[<>]/.test(tip))
+assert.doesNotMatch(html,/\bTipps?\b|\bSpielideen?\b|actingTip|\bcues\b/i)
+assert(titles.every(t=>t===t.trim()&&a.cardKey(t)))
+for(const [id,oldTitle] of Object.entries(a.previousTitles)){
+ assert(standard.has(Number(id)))
+ assert.equal(a.cardKey(oldTitle),a.cardKey(a.words[id]))
 }
-assert.deepEqual(new Set(Object.keys(a.cues).map(Number)),standard)
-const cueKeys=Object.values(a.cues).map(a.cardKey)
-assert.equal(new Set(cueKeys).size,deckSize)
-assert(!cueKeys.includes(''))
-assert(titles.every(t=>!cueKeys.includes(a.cardKey(t))))
+{
+ const c=make(location,dom,dom,store(),store(),()=>true)
+ c.pref.own=Object.values(c.previousTitles);c.extend()
+ assert.deepEqual(new Set(c.eligible()),standard)
+ c.pref.muted=[41]
+ assert.equal(c.eligible().length,deckSize)
+ assert(c.eligible().some(i=>c.words[i]==='Mixer'))
+}
 assert(titles.every(t=>t.length<=25))
 for(const [x,y] of [[17,79],[24,1036],[43,222],[53,1356],[54,1348],[75,1229],[1051,1052],[177,274],[69,266],[228,229],[334,335],[257,1245],[60,346],[44,1287],[61,428],[1424,1437]]){
  assert(a.overlaps(x,y),a.words[x]+' / '+a.words[y])
@@ -143,13 +148,15 @@ for(let i=0;i<deckSize;i++){
  a.play(i?'skip':'free');deck.add(a.id)
  if(i===89)assert.deepEqual(counts([...deck],a),[30,30,30])
  assert(section.innerHTML.includes('<h2>'+a.words[a.id]+'</h2>'))
- const tip=a.cues[a.id]
- assert(tip)
- assert(section.innerHTML.includes(tip))
- a.cover();assert(!section.innerHTML.includes(tip))
- a.play('show');assert(section.innerHTML.includes(tip))
+ const front=section.innerHTML
+ assert.match(front,/<\/h2><\/article><div class="tools">/)
+ assert(!front.includes('<p>'))
+ a.cover()
+ assert(!section.innerHTML.includes('<article>'))
+ a.play('show')
+ assert.equal(section.innerHTML,front)
 }
-console.log('Standard deck, spacing, duplicate handling and',Object.keys(a.cues).length,'private acting tips passed')
+console.log('All',deckSize,'cards passed title, visibility, spacing and duplicate checks')
 assert.deepEqual(deck,new Set(a.eligible()));assert.equal(deck.size,deckSize);const last=a.id;a.play('skip');assert.notEqual(a.id,last)
 a.goHome();a.play('free');const prev=a.id;a.play('skip');a.cover();a.play('show');a.play('undo');assert.equal(a.id,prev)
 a.play('pass');a.play('card');assert.equal(ss.getItem('krach.turn.1500.v1'),null)
@@ -163,7 +170,8 @@ for(const n of [2,3,4])for(const rounds of [3,5,7])for(const tie of [true,false]
  for(let i=0;i<n*rounds;i++){
  assert.equal(a.view,'pass');assert.equal(a.game.turn,i)
  a.play('card')
- if(a.cues[a.id])assert(section.innerHTML.includes(a.cues[a.id]))
+ assert(section.innerHTML.includes('<h2>'+a.words[a.id]+'</h2>'))
+ assert(!section.innerHTML.includes('<p>'))
  if(i%n===0){roundCards.push(a.id);cards=new Set();level=a.meta[a.id]}
  assert(!seen.has(a.id));seen.add(a.id)
  if(i<n){let old=a.id;a.play('joker');assert.notEqual(a.id,old);assert(!seen.has(a.id));seen.add(a.id);assert.equal(a.game.jokers[i],false)}
@@ -181,13 +189,38 @@ for(const n of [2,3,4])for(const rounds of [3,5,7])for(const tie of [true,false]
  a.play('again');assert(a.game.scores.every(x=>x===0));a.play('card');a.play('hit');a.goHome(true);ss=store();a=load();menu();a.play('setup');assert.match(section.innerHTML,/Partie fortsetzen/);a.play('resume');assert.equal(a.game.scores[0],1);a.goHome(true);runs++
 }
 assert.equal(a.pref.matches,18)
+// Play the complete standard set with four teams, one turn per tier and team.
+{
+ const visited=new Set()
+ for(let start=0;start<tiers[0];start+=4){
+  const c=make(location,dom,dom,store(),store(),()=>true)
+  const batch=c.featured.flatMap(row=>row.slice(start,start+4))
+  c.pref.muted=c.eligible().filter(id=>!batch.includes(id))
+  c.play('setup');els.count.value=4;els.rounds.value=3;els.seats.value=2;els.seconds.value=0;c.play('start')
+  for(let turn=0;turn<batch.length;turn++){
+   assert.equal(c.view,'pass')
+   c.play('card')
+   assert(batch.includes(c.id)&&!visited.has(c.id))
+   visited.add(c.id)
+   const title='<h2>'+c.words[c.id]+'</h2>'
+   assert(section.innerHTML.includes(title+'</article><div class="tools">'))
+   assert(!section.innerHTML.includes('<p>'))
+   c.play('miss')
+   assert(!section.innerHTML.includes(title))
+  }
+  assert.equal(c.view,'result')
+ }
+ assert.deepEqual(visited,standard)
+ console.log('Verified all',visited.size,'reveals and handovers in team play')
+}
 console.log('Passed',runs,'matches, full deck, resume, joker, corrections')
 for(let cat=1;cat<=8;cat++){
- a.play('setup');a.pref.category=cat;a.pref.level=3;els.count.value=4
+ a.play('setup');a.pref.category=cat;a.pref.level=3;els.count.value=4;els.rounds.value=7
  if(cat===7)a.pref.stars=[0,1,2,3]
  if(cat===8){a.pref.own=['a','b','c','d'];a.extend()}
  assert.equal(a.eligible().length,deckSize+a.pref.own.length);a.play('start');assert.equal(a.view,'pass')
  for(let j=0;j<28;j++){a.play('card');assert(a.eligible().includes(a.id));a.play('miss')}
+ assert.equal(a.view,'result')
  a.goHome(true)
 }
 console.log('All legacy filters ignored')
