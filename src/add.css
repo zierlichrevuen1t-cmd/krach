@@ -1,0 +1,25 @@
+.qr{background:white;width:min(245px,72vw);height:auto;max-height:none;shape-rendering:crispEdges;margin:14px auto;aspect-ratio:1}
+#net{overflow-wrap:anywhere;font-weight:bold;margin:8px}
+.prize{font-size:44px;margin:12px auto}.prize span{display:inline-block;font-size:52px;transform:rotate(-8deg)}
+.prize strong{font-size:15px;margin-top:8px}.prize small{font-size:14px}
+#warning{overflow-wrap:anywhere}
+.extraLinks{display:flex;justify-content:center;align-items:center}.extraLinks button{padding:6px;width:auto;font-size:14px}
+#amount{font-weight:bold;font-size:16px}
+@media(max-height:740px){section:has(h1)>svg{max-height:12svh}h1{font-size:46px}.duo button{min-height:48px}section:has(h1) p{margin:5px auto}section:has(h1){padding:4px 0}}
+@media(max-height:630px){section:has(h1)>svg{display:none}section:has(h1) h1{font-size:40px}section:has(h1) small{margin-top:5px}}
+@media(max-width:365px){.extraLinks button{font-size:13px}.duo button{font-size:15px}}
+@media(prefers-reduced-motion:no-preference){.prize span{animation:win .55s ease-out}@keyframes win{0%{transform:scale(.3) rotate(-30deg)}65%{transform:scale(1.18) rotate(6deg)}}}
+
+.seats{display:flex;justify-content:center;gap:6px;margin:12px auto}
+.seats span{display:grid;place-items:center;min-width:0;flex:1;aspect-ratio:1;max-width:34px;border:2px dashed #7f7486;border-radius:50%;font-weight:800;font-size:15px}
+.seats .joined{border:2px solid #241831;background:#a4ecbd}
+#invite{width:100%;font:inherit;background:#fffaf0;color:inherit;padding:10px;border:2px solid;border-radius:12px}
+#net:empty{margin:0}
+#time{font-size:clamp(28px,6svh,42px);line-height:1.15;letter-spacing:0}
+@media(orientation:landscape) and (max-height:520px) and (min-width:560px){
+ section>svg.qr{display:block;width:min(42svh,200px);margin:6px auto}
+ section:has(.qr) h2{font-size:24px;margin-block:4px}
+ .seats{margin-block:5px;max-width:255px}
+ section:has(.qr) p{font-size:15px;line-height:1.25;margin-block:4px}
+}
+@media(max-height:700px){.qr{width:min(36svh,210px);margin:8px auto}}

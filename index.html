@@ -1,4 +1,4 @@
-<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fff6de"><title>Krach! • Geräusche raten</title>
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fff6de"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><title>Krach! • Geräusche raten</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#fff6de;color:#241831;font:17px system-ui,sans-serif;text-align:center}main{max-width:460px;margin:auto;padding: max(16px,env(safe-area-inset-top)) 22px max(24px,env(safe-area-inset-bottom));min-height:100svh;display:flex;flex-direction:column}header,nav{display:flex;align-items:center;justify-content:space-between}button{font:800 18px system-ui;color:inherit;cursor:pointer;background:#fffaf0;border:2.5px solid;border-radius:17px;box-shadow:0 4px #241831;min-height:56px;padding:10px;width:100%;touch-action:manipulation}button:active{transform:translateY(3px);box-shadow:none}header button{width:44px;min-height:44px;padding:0;border-radius:50%;box-shadow:0 2px;font-size:21px}b,h1,h2{font-family:Arial,sans-serif;font-weight:1000;letter-spacing:-.06em}b{font-size:27px;transform:rotate(-5deg)}em{color:#f65137}section{margin:auto 0;padding:16px 0}h1{font-size:clamp(72px,20vw,96px);margin:0;transform:rotate(-5deg);line-height:1;text-shadow:3px 4px #bc9aff;-webkit-text-stroke:2px}h2{font-size:42px;margin:12px 0;line-height:1.04}p{line-height:1.45;margin:16px auto;max-width:340px}small,strong{display:block;font-size:14px;font-weight:750}strong{letter-spacing:.1em;text-transform:uppercase}small{margin-top:16px}footer{display:grid;gap:14px}.go{background:#ff714f;font-size:21px;min-height:62px}svg{display:block;margin:auto;width:100%;height:clamp(155px,32svh,310px)}.mini{height:clamp(100px,21svh,190px)}nav{gap:7px;margin:12px 0 20px}i{height:10px;border:2px solid;border-radius:6px;flex:1;background:#fff}.on{background:#b18bff}.play{background:#bda0ff;width:auto;min-width:175px;margin:8px 0 16px}.yes{background:#aff396}.no{background:#ff9883}button:disabled{opacity:1;color:inherit}dialog{border:3px solid;border-radius:24px;width:min(90%,400px);background:#fff6de;color:inherit;padding:22px}dialog::backdrop{background:#23152c88}dialog button{margin:8px 0}.beat{animation:bop .24s ease infinite alternate}@keyframes bop{to{transform:rotate(4deg) scale(1.05)}}@media(prefers-reduced-motion:reduce){.beat{animation:none}}@media(max-height:650px){section{padding:9px 0}p{margin:10px auto}footer{gap:10px}h2{font-size:34px}}
 
@@ -35,11 +35,1544 @@ section{overflow-wrap:anywhere}
 .plain{background:transparent;box-shadow:none;border:0;text-decoration:underline;font-size:15px;min-height:44px}
 #warning{color:#982d1d;font-weight:bold}
 @media(max-height:700px){footer{gap:9px}section p{margin:10px auto;font-size:16px}}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:4px solid #18589a;outline-offset:3px}
+h1:focus,h2:focus{outline:none}
+.chip{background:#e8dcff;border:2px solid;box-shadow:none;width:auto;padding:8px 18px;font-size:16px;min-height:44px;border-radius:30px}
+.tools{display:flex;justify-content:center;gap:8px}.tools button{width:auto}
+#idea{width:100%;border:0;background:transparent;font:inherit;min-height:40px}
+footer a{color:inherit;font-weight:bold;padding:10px}
+#time{font-size:26px;font-variant-numeric:tabular-nums}.expired{color:#982d1d}
+section>svg{max-height:22svh}h1{font-size:clamp(54px,18vw,78px)}
+small{margin-top:10px}section p{margin:12px auto}footer{gap:10px}
+section>button.skip{margin-top:10px}
+label select{max-width:65%;font-size:16px}
+@media(max-height:740px){section>svg{max-height:14svh}section{padding:10px 0}article{padding:12px 8px;margin:12px auto}h1{font-size:54px}.go,.purple{min-height:52px;font-size:19px}footer{gap:8px}}
+@media(max-width:370px){.board div{padding:6px;font-size:15px}label{padding:5px 8px}main{padding-inline:14px}}
+section .dots{display:flex;gap:4px;justify-content:center;margin:20px auto}
+.dots span{display:grid;place-items:center;flex:1;aspect-ratio:1;max-width:35px;border:2px solid;border-radius:50%;font-weight:900;background:#fffaf0}
+.dots .yesDot{background:#a4ec9c}.dots .noDot{background:#ff997d}
+.scoreRow{border:2px solid;box-shadow:none;display:flex;align-items:center;text-align:left;justify-content:space-between;font-size:16px;gap:12px;margin:9px auto;padding:10px 14px;overflow-wrap:anywhere}
+.scoreRow small{font-size:13px;font-weight:600;margin:0 0 4px}.scoreRow span:last-child{flex:none;font-size:14px}.good{color:#165b34}
+.badge{font-size:16px;border:2px solid;background:#e8dcff;padding:10px;border-radius:16px;font-weight:bold}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}.duo button{font-size:18px;min-height:56px;padding-inline:5px}.mint{background:#a4ecbd}
+#time{font-variant-numeric:tabular-nums}#time.urgent{color:#952707}
+#poolInfo{margin:8px auto;font-size:15px}
+button:active{transition:transform .05s}
+@media(min-height:741px) and (max-height:840px){section>svg{max-height:17svh}}
+@media(max-width:365px){.duo button{font-size:16px}.dots span{font-size:13px}}
+@media(max-height:610px){section>svg{max-height:12svh}.dots{margin-block:12px!important}.duo button{min-height:48px}section .chip{padding-inline:10px}section p{margin-block:9px}}
+@media(max-width:365px){section .badge{font-size:14px;padding:7px}.duo{gap:7px}section .dots{gap:3px}}
+.qr{background:white;width:min(245px,72vw);height:auto;max-height:none;shape-rendering:crispEdges;margin:14px auto;aspect-ratio:1}
+#net{overflow-wrap:anywhere;font-weight:bold;margin:8px}
+.prize{font-size:44px;margin:12px auto}.prize span{display:inline-block;font-size:52px;transform:rotate(-8deg)}
+.prize strong{font-size:15px;margin-top:8px}.prize small{font-size:14px}
+#warning{overflow-wrap:anywhere}
+.extraLinks{display:flex;justify-content:center;align-items:center}.extraLinks button{padding:6px;width:auto;font-size:14px}
+#amount{font-weight:bold;font-size:16px}
+@media(max-height:740px){section:has(h1)>svg{max-height:12svh}h1{font-size:46px}.duo button{min-height:48px}section:has(h1) p{margin:5px auto}section:has(h1){padding:4px 0}}
+@media(max-height:630px){section:has(h1)>svg{display:none}section:has(h1) h1{font-size:40px}section:has(h1) small{margin-top:5px}}
+@media(max-width:365px){.extraLinks button{font-size:13px}.duo button{font-size:15px}}
+@media(prefers-reduced-motion:no-preference){.prize span{animation:win .55s ease-out}@keyframes win{0%{transform:scale(.3) rotate(-30deg)}65%{transform:scale(1.18) rotate(6deg)}}}
+
+.seats{display:flex;justify-content:center;gap:6px;margin:12px auto}
+.seats span{display:grid;place-items:center;min-width:0;flex:1;aspect-ratio:1;max-width:34px;border:2px dashed #7f7486;border-radius:50%;font-weight:800;font-size:15px}
+.seats .joined{border:2px solid #241831;background:#a4ecbd}
+#invite{width:100%;font:inherit;background:#fffaf0;color:inherit;padding:10px;border:2px solid;border-radius:12px}
+#net:empty{margin:0}
+#time{font-size:clamp(28px,6svh,42px);line-height:1.15;letter-spacing:0}
+@media(orientation:landscape) and (max-height:520px) and (min-width:560px){
+ section>svg.qr{display:block;width:min(42svh,200px);margin:6px auto}
+ section:has(.qr) h2{font-size:24px;margin-block:4px}
+ .seats{margin-block:5px;max-width:255px}
+ section:has(.qr) p{font-size:15px;line-height:1.25;margin-block:4px}
+}
+@media(max-height:700px){.qr{width:min(36svh,210px);margin:8px auto}}
 </style>
 <main><header><button type="button" class="logo" aria-label="KRACH! – Zum Hauptmenü" onclick="goHome()"><b>KRACH<em>!</em></b></button><button aria-label="Spielregeln" onclick="showRules()">?</button></header><section></section><footer></footer></main>
-<dialog id="leave"><h2>Spiel beenden?</h2><p>Der Punktestand geht dabei verloren.</p><button class="go" onclick="this.closest('dialog').close()">Weiterspielen</button><button onclick="this.closest('dialog').close();goHome(true)">Zum Hauptmenü</button></dialog>
-<dialog id="rules" aria-labelledby="how"><h2 id="how">So geht’s</h2><p>Mach das Geräusch ohne Wörter oder Gesten vor. Alle anderen raten. Bei längeren Karten reicht die richtige Idee.</p><p><strong>Teamspiel</strong>Nur das eigene Team rät. Pro Runde hat jedes Team einen Versuch. Ein Treffer zählt einen Punkt, Passen gibt keinen Punkt. Vor dem nächsten Aufdecken und im Endstand könnt ihr die letzte Wertung korrigieren. Wer die meisten Punkte hat, gewinnt.</p><p><strong>Freies Spiel · Überspringen</strong>Du bleibst dran und bekommst eine neue Karte. Mit „Zur vorigen Karte“ kannst du den letzten Sprung rückgängig machen.</p><p><strong>Handy weitergeben</strong>Die Karte verschwindet. Gib das Handy weiter. Die nächste Person deckt selbst auf.</p><p>Der Browser merkt sich auf diesem Gerät auch übersprungene Karten. Nach 1.500 Karten wird neu gemischt.</p><button class="go" onclick="rules.close()">Verstanden</button><button onclick="goHome()">Zum Hauptmenü</button></dialog>
+<dialog id="leave"><h2>Partie pausieren?</h2><p>Unter „Teamspiel“ findest du „Partie fortsetzen“.</p><button class="go" onclick="this.closest('dialog').close()">Weiterspielen</button><button onclick="this.closest('dialog').close();goHome(true)">Zum Hauptmenü</button></dialog>
+<dialog id="rules" aria-labelledby="how">
+<h2 id="how">So geht’s</h2>
+<p>Macht Geräusche mit Mund und Körper. Keine Wörter oder Gesten. Der Tipp ist freiwillig. Bei „Elefant niest“ reicht „Elefant“ als Lösung.</p>
+<button id="practice" class="skip" onclick="rules.close();guide(0)">Kurz üben</button>
+<p><strong>Freies Spiel</strong>Mach das Geräusch vor. Sobald jemand richtig rät, gibst du das Handy weiter. Beim Überspringen bleibst du dran. Mit „Zur vorigen Karte“ springst du zurück. Auch Ausblenden lässt sich sofort rückgängig machen.</p>
+<p><strong>Teamspiel</strong>Nur dein Team rät. Pro Runde hat jedes Team einen Zug. Ein Treffer gibt einen Punkt, Passen keinen. Wer die meisten Punkte hat, gewinnt. Bei Gleichstand teilt ihr den Sieg.</p>
+<p>Mit dem Joker darf jedes Team einmal die Karte tauschen, wenn Ersatz da ist. Die Uhr startet dann neu. Bei verdeckter Karte pausiert sie. Ihr könnt Punkte auch im Endstand korrigieren.</p>
+<p><strong>Mehrere Handys</strong>Spielt mit 2 bis 8 Handys am selben Ort. Eine Person erstellt den Raum und lädt die anderen per QR-Code oder Link ein. Macht abwechselnd zehn Geräusche vor. Alle anderen raten. Im selben Tab führt „Mehrere Handys“ zurück in den Raum. Mit „Revanche“ spielt ihr dort direkt weiter.</p>
+<p>Jede Partie startet frisch gemischt. Wir speichern keinen Kartenverlauf. Beim Neuladen im Teamspiel bleiben Punkte erhalten. Die Karten werden neu gemischt.</p>
+<p>Mit dem Stern speicherst du Favoriten. Unter „Meine Karten“ kannst du Karten einblenden und eigene hinzufügen. Die Sicherung findest du unter „Statistik“.</p>
+<button class="go" onclick="rules.close()">Verstanden</button><button onclick="goHome()">Zum Hauptmenü</button></dialog>
 <script>
+/* 
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+==============================================================
+This product also include the following software:
+==============================================================
+
+ QRCode for JavaScript
+
+ Copyright (c) 2009 Kazuhiko Arase
+
+ URL: http://www.d-project.com/
+
+ Licensed under the MIT license:
+   http://www.opensource.org/licenses/mit-license.php
+
+ The word "QR Code" is registered trademark of 
+ DENSO WAVE INCORPORATED
+   http://www.denso-wave.com/qrcode/faqpatent-e.html
+
+Located in ./vendor/QRCode
+- project has been modified to work in Node and some refactoring was done for code cleanup
+ */
+const QRCode=(()=>{const modules={};
+modules['./QR8bitByte']=function(module,require){
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+};
+modules['./QRBitBuffer']=function(module,require){
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+
+	getLengthInBits : function() {
+		return this.length;
+	},
+
+	putBit : function(bit) {
+
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+};
+modules['./QRErrorCorrectLevel']=function(module,require){
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+};
+modules['./QRMaskPattern']=function(module,require){
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+};
+modules['./QRMath']=function(module,require){
+var QRMath = {
+
+	glog : function(n) {
+
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+
+		return QRMath.LOG_TABLE[n];
+	},
+
+	gexp : function(n) {
+
+		while (n < 0) {
+			n += 255;
+		}
+
+		while (n >= 256) {
+			n -= 255;
+		}
+
+		return QRMath.EXP_TABLE[n];
+	},
+
+	EXP_TABLE : new Array(256),
+
+	LOG_TABLE : new Array(256)
+
+};
+
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+};
+modules['./QRMode']=function(module,require){
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+};
+modules['./QRPolynomial']=function(module,require){
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+
+	getLength : function() {
+		return this.num.length;
+	},
+
+	multiply : function(e) {
+
+		var num = new Array(this.getLength() + e.getLength() - 1);
+
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+
+		return new QRPolynomial(num, 0);
+	},
+
+	mod : function(e) {
+
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+
+		var num = new Array(this.getLength() );
+
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+};
+modules['./QRRSBlock']=function(module,require){
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+
+	// 7
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+
+	// 10
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+
+	var list = [];
+
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );
+		}
+	}
+
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+};
+modules['./QRUtil']=function(module,require){
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+
+        switch (maskPattern) {
+
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0;
+        var col = 0;
+
+
+        // LEVEL1
+
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row, col + 1) &&
+                         qrCode.isDark(row, col + 2) &&
+                         qrCode.isDark(row, col + 3) &&
+                         qrCode.isDark(row, col + 4) &&
+                        !qrCode.isDark(row, col + 5) &&
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;
+    }
+
+};
+
+module.exports = QRUtil;
+};
+modules['./index']=function(module,require){
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+
+	makeImpl : function(test, maskPattern) {
+
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+
+		for (var row = 0; row < this.moduleCount; row++) {
+
+			this.modules[row] = new Array(this.moduleCount);
+
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+
+		for (var r = -1; r <= 7; r++) {
+
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+
+			for (var c = -1; c <= 7; c++) {
+
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) ||
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) ||
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}
+		}
+	},
+
+	getBestMaskPattern : function() {
+
+		var minLostPoint = 0;
+		var pattern = 0;
+
+		for (var i = 0; i < 8; i++) {
+
+			this.makeImpl(true, i);
+
+			var lostPoint = QRUtil.getLostPoint(this);
+
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+
+		return pattern;
+	},
+
+	createMovieClip : function(target_mc, instance_name, depth) {
+
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+
+			var y = row * cs;
+
+			for (var col = 0; col < this.modules[row].length; col++) {
+
+				var x = col * cs;
+				var dark = this.modules[row][col];
+
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+
+	setupPositionAdjustPattern : function() {
+
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+
+		for (var i = 0; i < pos.length; i++) {
+
+			for (var j = 0; j < pos.length; j++) {
+
+				var row = pos[i];
+				var col = pos[j];
+
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+
+				for (var r = -2; r <= 2; r++) {
+
+					for (var c = -2; c <= 2; c++) {
+
+						if (Math.abs(r) === 2 ||
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+
+	setupTypeNumber : function(test) {
+
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+
+	setupTypeInfo : function(test, maskPattern) {
+
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+
+		// vertical
+		for (var v = 0; v < 15; v++) {
+
+			mod = (!test && ( (bits >> v) & 1) === 1);
+
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+
+			mod = (!test && ( (bits >> h) & 1) === 1);
+
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+
+	},
+
+	mapData : function(data, maskPattern) {
+
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+
+			if (col === 6) col--;
+
+			while (true) {
+
+				for (var c = 0; c < 2; c++) {
+
+					if (this.modules[row][col - c] === null) {
+
+						var dark = false;
+
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+
+						if (mask) {
+							dark = !dark;
+						}
+
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+
+				row += inc;
+
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+
+	var buffer = new QRBitBuffer();
+
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" +
+            buffer.getLengthInBits() +
+            ">" +
+            totalDataCount * 8 +
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+
+		dcdata[r] = new Array(dcCount);
+
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+};
+const cache={};function load(id){if(!cache[id]){const m={};modules[id](m,load);cache[id]=m.exports}return cache[id]}return load('./index')})()
+
 const body=document.querySelector('section'),foot=document.querySelector('footer')
 const art=`<svg viewBox="0 0 340 245" aria-hidden="true"><g stroke="#241831" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
 <ellipse cx="169" cy="225" rx="97" ry="7" fill="#241831" stroke="none"/>
@@ -50,165 +1583,164 @@ const art=`<svg viewBox="0 0 340 245" aria-hidden="true"><g stroke="#241831" str
 <circle cx="162" cy="119" r="52" fill="#241831"/><circle cx="162" cy="119" r="40" fill="#ff7655"/><path d="M141 112q20 16 42 0-5 44-32 24z" fill="#241831"/><path d="M154 133q9-10 18-3-6 10-18 3" fill="#ffb5cc" stroke="none"/>
 <g fill="#241831"><ellipse cx="142" cy="46" rx="7" ry="13"/><ellipse cx="181" cy="46" rx="7" ry="13"/></g><path stroke="#fff" d="M141 41v3m39-3v3"/><path stroke="#ff583c" stroke-width="8" d="M112 58h11m77 0h11"/></g>
 <path fill="#ffcf39" d="M17 53l24 7-4-21 32 41-24-5 5 19zM264 63l12-38 7 15 26-18-18 33-5-11z"/><path fill="none" stroke="#fb5939" stroke-width="7" d="M53 16l8 13M300 80l19-7M19 113l13-1M305 102l12 4"/></g></svg>`
-const words=`Hund|Katze|Kuh|Schaf|Ente|Pferd|Elefant|Löwe|Affe|Hahn
+const words=`Hund|Katze|Kuh|Schaf|Ente|Pferd wiehert|Elefant|Löwe brüllt|Affe|Hahn
 Frosch|Biene|Eule|Schlange|Schwein|Möwe|Wolf|Specht|Delfin|Ziege
-Feuerwehr|Motorrad|Hubschrauber|Dampflok|Rennwagen|Flugzeug|Traktor|Fahrradklingel|Autohupe|Rakete
-Gewitter|Regen|Wind|Meeresrauschen|Lagerfeuer|Wasserfall|Wecker|Türklingel|Staubsauger|Föhn
-Bohrmaschine|Mixer|Wasserkocher|Toilettenspülung|Telefon|Rasenmäher|Quietschende Tür|Kuckucksuhr|Trompete|Geige
+Martinshorn|Motorrad|Hubschrauber|Dampflok|Rennwagen|Flugzeug|Traktor|Fahrradklingel|Autohupe|Rakete
+Gewitter|Regen|Wind heult|Meeresrauschen|Feuer knistert|Wasserfall|Wecker|Türklingel|Staubsauger|Föhn
+Bohrmaschine|Mixer|Wasserkessel pfeift|Toilettenspülung|Telefon klingelt|Rasenmäher|Tür quietscht|Kuckucksuhr|Trompete|Geige
 Schlagzeug|Operngesang|Schnarchen|Niesen|Schluckauf|Gähnen|Zähneputzen|Gurgeln|Husten|Lachen
-Weinendes Baby|Herzschlag|Kuss|Schlürfen|Kauen|Applaus|Platzender Ballon|Popcorn|Tischtennis|Schreibmaschine
-Kettensäge|Roboter|Gespenst|Laser|Feuerwerk|Flipperautomat|Quietscheente|Fotoapparat|Klirrender Schlüssel|An die Tür klopfen
-Esel|Truthahn|Gans|Küken|Taube|Krähe|Papagei|Nachtigall|Klappernder Storch|Kanarienvogel
-Seehund|Walgesang|Hyäne|Bär|Wildschwein|Hirsch röhrt|Fauchender Tiger|Maus|Meerschweinchen|Fledermaus
-Grille|Stechmücke am Ohr|Fliege am Fenster|Klapperschlange|Galoppierende Pferde|Hund schüttelt sich|Schnurrende Katze|Hühnerstall|Gorilla trommelt|Krokodil schnappt zu
-Hamster im Laufrad|Heulender Welpe|Katze mit Haarballen|Fisch schnappt nach Luft|Kaninchen knabbert|Elefant spritzt Wasser|Adler|Pinguinkolonie|Pfau|Hagel auf dem Dach
-Schneelawine|Vulkanausbruch|Erdbeben|Bachplätschern|Tropfender Wasserhahn|Knackendes Eis|Raschelndes Laub|Knarrender Baum|Steinschlag|Wind heult im Schornstein
-Schritte im Schnee|Sprung in eine Pfütze|Blubbernder Schlamm|Geysir|Echo in den Bergen|Sandsturm|Knackender Ast|Kieselsteine am Strand|Scheibenwischer|Blinker
-Platter Reifen|Quietschende Bremsen|Motor springt nicht an|Autotür zuschlagen|Einparkhilfe|Rückwärtsfahrender Lkw|Waschstraße|Reifen auf Schotter|Moped|Skateboard
-Rollschuhe|Fahrradpumpe|Straßenbahnglocke|U-Bahn fährt ein|Bahnschranke|Zug auf Schienen|Schiffshorn|Motorboot|Ruderboot|Segel flattert
-Anker fällt ins Wasser|Sonar|U-Boot taucht ab|Heißluftballon|Düsenjet|Propellerflugzeug|Drohne|Fallschirm öffnet sich|Bus öffnet die Türen|Müllabfuhr
-Betonmischer|Bagger|Dampfwalze|Gabelstapler|Pferdekutsche|Radkappe rollt davon|Autoalarm|Mikrowelle|Kaffeemühle|Espressomaschine
-Milch aufschäumen|Toaster springt hoch|Dunstabzugshaube|Geschirrspüler|Kühlschrank brummt|Schnellkochtopf|Elektrisches Messer|Spiegelei brät|Wasser kocht über|Suppe umrühren
-Teig kneten|Gemüse hacken|Eier aufschlagen|Kartoffeln schälen|Käsereibe|Pfeffermühle|Dosenöffner|Korkenzieher quietscht|Getränkedose öffnen|Limonade einschenken
-Eiswürfel im Glas|Cocktailshaker|Mit Gläsern anstoßen|Strohhalm im leeren Glas|Durstiges Trinken|In einen Apfel beißen|Chips essen|Knuspriges Brot schneiden|Bonbon auspacken|Kaugummiblase platzt
-Maiskolben abknabbern|Sprühsahne|Ketchupflasche fast leer|Spaghetti durchbrechen|Keks zerbricht|Waschmaschine schleudert|Wäschetrockner|Dampfbügeleisen|Nähmaschine|Elektrorasierer
-Munddusche|Dusche|Badewanne läuft leer|Seifenspender|Sprühflasche|Rollladen hochziehen|Schlüssel im Schloss|Tür fällt ins Schloss|Reißverschluss|Klettverschluss
-Quietschende Matratze|Schaukelstuhl|Treppe knarrt|Streichholz anzünden|Glas zerbricht|Topfdeckel klappert|Besteck fällt herunter|Stuhl über Boden ziehen|Boden fegen|Teppich ausklopfen
-Fenster putzen|Luftmatratze aufpumpen|Ballon verliert Luft|Rauchmelder|Hammer auf Nagel|Handsäge|Presslufthammer|Schleifmaschine|Akkuschrauber|Schweißgerät
-Laubbläser|Rasensprenger|Gartenschere|Schaufel in Kies|Klebeband abrollen|Schere schneidet Papier|Papier zerreißen|Papier zerknüllen|Zeitung aufschlagen|Kugelschreiber klicken
-Bleistift anspitzen|Kreide auf der Tafel|Tacker|Locher|Computertastatur|Mausklick|Drucker|Papierschredder|Kopierer|Faxgerät
-Einwahlmodem|Vibrierendes Handy|Besetztzeichen|Kassette zurückspulen|Supermarktkasse|Münzen zählen|Geldautomat|Automatische Schiebetür|Fahrstuhl kommt an|Rolltreppe
+Baby weint|Herzschlag|Kuss|Schlürfen|Kauen|Applaus|Ballon platzt|Popcorn poppt|Tischtennis|Schreibmaschine
+Kettensäge|Roboter|Gespenst|Laser|Feuerwerk|Flipperautomat|Quietscheente|Fotoapparat|Schlüsselbund|Türklopfen
+Esel|Truthahn|Gans|Küken|Taube|Krähe|Papagei|Vogelgezwitscher|Storch klappert|Zwei Vögel antworten sich
+Seehund|Walgesang|Hyäne lacht|Bär|Wildschwein|Hirsch röhrt|Fauchender Tiger|Maus piepst|Maus knabbert und piepst|Flügel flattern, dann ein schriller Schrei
+Grille|Mücke|Fliege am Fenster|Klapperschlange|Hufgetrappel|Hund schüttelt sich|Katze schnurrt|Hühner gackern|Gorilla trommelt|Krokodil schnappt zu
+Laufrad quietscht immer schneller|Heulender Welpe|Katze würgt|Fisch schnappt nach Luft|Kaninchen knabbert eine Möhre|Elefant spritzt Wasser|Kuckuck|Schnäbel klappern im Takt|Gockel kräht ganz heiser|Hagel
+Schneelawine|Vulkanausbruch|Erdbeben|Bach plätschert|Wasserhahn tropft|Knackendes Eis|Laub raschelt|Baum knarzt im Sturm|Steinschlag|Wind heult im Schornstein
+Schritte im Schnee|Pfützensprung|Blubbernder Schlamm|Wasserfontäne schießt hoch|Echo|Böe wirbelt Sand gegen Glas|Ast knackt|Kiesel rollen mit der Brandung zurück|Scheibenwischer|Blinker
+Platter Reifen|Bremsen quietschen|Motor stottert|Autotür knallt|Einparkhilfe|Rückwärtsfahrender Lkw|Waschstraße|Reifen auf Schotter|Moped|Skateboard
+Rollschuhe|Fahrradpumpe|Straßenbahnglocke|U-Bahn fährt ein|Bahnschranke|Zug rattert|Schiffshorn|Motorboot|Ruderboot|Segel flattert
+Anker werfen|U-Boot-Sonar|Sonar piept, Wasser blubbert|Heißluftballon|Düsenjet|Propellerflugzeug|Drohne surrt über deinen Kopf|Fallschirm öffnet sich|Bus öffnet die Türen|Müllabfuhr
+Trommel dreht sich mit klappernden Steinen|Bagger|Dieselmotor tuckert|Gabelstapler|Pferdekutsche|Rad rollt und eiert aus|Autoalarm|Mikrowelle piept|Kaffeemühle|Espressomaschine
+Milch aufschäumen|Toast springt hoch|Lüfter schaltet drei Stufen hoch|Geschirrspüler|Kühlschrank brummt|Schnellkochtopf|Säge bleibt im Holz stecken|Spiegelei brutzelt|Wasser kocht über|Löffel schabt im Suppentopf
+Klebriger Teig löst sich von den Händen|Gemüse hacken|Eier aufschlagen|Messer wetzen|Käsereibe|Pfeffermühle|Dosenöffner|Korkenzieher quietscht|Dose öffnen|Limonade einschenken
+Eiswürfel klirren|Cocktailshaker|Gläser anstoßen|Strohhalm schlürft|Durstiges Trinken|Apfelbiss|Knäckebrot knackt|Knuspriges Brot schneiden|Bonbon auspacken|Kaugummi platzt
+Maiskolben abknabbern|Sprühsahne|Ketchupflasche spritzt|Spaghetti durchbrechen|Keks zerbricht|Waschmaschine|Wäschetrockner|Dampfbügeleisen|Nähmaschine|Elektrorasierer
+Mund voll Wasser ausspucken|Dusche|Abfluss gluckert|Seifenspender|Sprühflasche|Rollladen hochziehen|Schlüssel im Schloss|Tür fällt ins Schloss|Reißverschluss|Klettverschluss
+Quietschende Matratze|Schaukelstuhl|Treppe knarrt|Streichholz|Glas zerbricht|Topfdeckel klappert|Besteck fällt herunter|Stuhl über Boden ziehen|Boden fegen|Teppich ausklopfen
+Fenster quietscht|Luftmatratze aufpumpen|Ballon verliert Luft|Rauchmelder|Hämmern|Handsäge|Presslufthammer|Schleifmaschine|Akkuschrauber|Schweißgerät
+Laubbläser|Rasensprenger|Gartenschere|Schaufel in Kies|Klebeband abrollen|Schere schneidet Papier|Papier zerreißen|Papier zerknüllen|Zeitung aufschlagen|Kuli klickt
+Bleistift anspitzen|Kreide quietscht|Tacker|Locher|Computertastatur|Mausklick|Drucker|Papierschredder|Kopierer|Faxgerät
+Einwahlmodem|Handy vibriert|Besetztzeichen|Kassette zurückspulen|Supermarktkasse|Münzen zählen|Geldautomat|Automatische Schiebetür|Fahrstuhl kommt an|Rollkoffer auf Treppen
 Bahnhofsdurchsage|Schulgong|Kirchenglocken|Standuhr schlägt zwölf|Windspiel|Metronom|Triangel|Xylophon|Kastagnetten|Tamburin
-Rassel|Gong|Pauke|Becken zusammenschlagen|Bassgitarre|E-Gitarre|Ukulele|Banjo|Harfe|Kontrabass
+Rassel|Gong|Pauke|Becken krachen|Bassgitarre|E-Gitarre|Ukulele|Banjo|Harfe|Kontrabass
 Klavier|Kirchenorgel|Akkordeon|Dudelsack|Mundharmonika|Blockflöte|Panflöte|Saxofon|Klarinette|Posaune
-Tuba|Alphorn|Didgeridoo|Jodeln|Beatboxen|Summen|Pfeifen|Chorprobe|Schallplatte mit Sprung|DJ beim Scratchen
+Tuba|Alphorn|Didgeridoo|Jodeln|Beatboxen|Summen|Pfeifen|Chorprobe|Platte hängt|DJ scratcht
 Mikrofon pfeift|Trommelwirbel|Flüstern|Schluchzen|Kichern|Seufzen|Stöhnen|Keuchen|Zähneklappern|Zähneknirschen
-Räuspern|Nase putzen|Schniefen|Rülpsen|Pupsen|Bauchknurren|Schmatzen|Zunge schnalzen|Prusten|Erschrocken Luft holen
-Auf heißen Tee pusten|Unter Wasser lachen|Yoga-Atmung|Schlucken|Keuchen nach dem Sprint|Kitzelattacke|Baby brabbelt|Mit vollem Mund lachen|Über Flaschenhals pusten|Vor Kälte zittern
-Kerzen auf der Torte|Lippen flattern|High Heels|Flipflops|Gummistiefel im Matsch|Schleichende Schritte|Marschieren|Treppen hochrennen|Durch hohes Gras laufen|Stepptanz
-Fingerknacken|Basketball dribbeln|Fußballschuss|Tennisaufschlag|Golfabschlag|Bowlingstrike|Billardkugeln|Boxsack|Schiedsrichterpfeife|Torjubel
-Vuvuzela|Seilspringen|Trampolin|Schwimmen|Kopfsprung|Taucher mit Atemgerät|Skifahren|Schlittschuhlaufen|Bogenschießen|Hantel fällt zu Boden
-Achterbahn|Geisterbahn|Autoscooter|Karussell|Hau den Lukas|Schaukel quietscht|Losbude mit Glücksrad|Partytröte|Konfettikanone|Wunderkerze
-Würfeln|Karten mischen|Dominosteine fallen um|Spieluhr|Spielzeugauto aufziehen|Bausteinturm stürzt ein|Seifenblasen platzen|Kreisel|Murmelbahn|Luftpolsterfolie
-Hexenlachen|Drache spuckt Feuer|Dinosaurier|Zombie|Vampir beißt zu|Ufo landet|Außerirdischer funkt|Raumschiff im Hyperraum|Zeitmaschine|Schwertkampf
-Ritterrüstung|Holzbein an Deck|Schatztruhe öffnet sich|Kanonenschuss|Pfeil fliegt vorbei|Rasselnde Zugbrücke|Riese stampft|Spukschloss um Mitternacht|Videospiel startet|Extra-Leben
-Endgegner besiegt|Spiel vorbei|Computer stürzt ab|Roboter mit leerem Akku|Fernsehrauschen|Radio sucht Sender|Filmprojektor|Zahnarztbohrer|Pulsmesser|Rollendes Krankenbett
-Pflaster abziehen|Krücken auf Fliesen|Haarschnitt beim Friseur|Tattoomaschine|Massagegerät|Hund trinkt Wasser|Katze kratzt an der Tür|Hund knurrt|Katze faucht|Hund kaut auf Quietschtier
-Papagei pfeift|Hund buddelt|Katzenkampf|Hund hechelt|Katze schleckt Milch|Heulende Hundemeute|Hund an der Leine|Hund jagt Katze|Pferd schnaubt|Hufe auf Asphalt
-Kuh mit Glocke|Kühe melken|Henne legt ein Ei|Ferkel am Trog|Schafe mit Glöckchen|Kuh kaut Gras|Pferd scharrt|Gänse greifen an|Froschkonzert|Enten landen im See
-Hühner picken Körner|Murmeltier pfeift|Fuchs bellt|Elster|Schwarm fliegt auf|Flügelschlag|Brüllaffe|Seelöwen am Hafen|Kojote|Eichhörnchen knackt Nuss
-Wespennest|Biber nagt am Baum|Rentier mit Glöckchen|Wildgänse am Himmel|Wal bläst Wasser|Hai schnappt zu|Krabbe klappert|Hummel brummt|Frosch fängt Fliege|Wölfe im Chor
-Bär frisst Honig|Pferd springt ins Wasser|Esel zieht Wagen|Küken schlüpft|Affen kreischen|Spatz im Vogelbad|Pinguin rutscht ins Meer|Lava blubbert|Sturm am Fenster|Fels stürzt ins Tal
+Räuspern|Nase putzen|Schniefen|Rülpsen|Pupsen|Bauchknurren|Schmatzen|Zunge schnalzen|Prusten|Nach Luft schnappen
+Auf heißen Tee pusten|Unter Wasser lachen|Lang einatmen und summend ausatmen|Schlucken|Hecheln und durstig trinken|Kitzelattacke|Baby brabbelt|Mit vollem Mund lachen|Über Flaschenhals pusten|Vor Kälte zittern
+Geburtstagsgäste singen schief|Lippen flattern|Stöckelschuhe|Schritte in Flipflops|Matschige Schritte|Schleichende Schritte|Marschieren|Treppen hochrennen|Schritte rascheln im hohen Gras|Stepptanz
+Fingerknacken|Basketball|Fußballschuss|Tennisaufschlag|Schläger saust vorbei und trifft einen Ball|Strike beim Bowling|Billardkugeln|Fäuste trommeln auf den Boxsack|Trillerpfeife|Torjubel
+Vuvuzela|Seilspringen|Trampolin|Schwimmen|Kopfsprung|Taucher atmet|Skifahren|Schlittschuhlaufen|Bogenschießen|Hantel fällt zu Boden
+Achterbahn|Geisterbahn|Autoscooter|Karussell|Hammerschlag und heller Glockenton|Schaukel knarzt|Losbude mit Glücksrad|Partytröte|Konfettikanone|Wunderkerze
+Würfeln|Karten mischen|Dominosteine fallen|Spieluhr|Spielzeugauto aufziehen|Bausteinturm stürzt ein|Seifenblasen platzen|Kreisel|Murmelbahn|Luftpolsterfolie
+Hexenlachen|Feuerspeiender Drache|Dinosaurier|Zombie|Vampir beißt zu|Ufo landet|Außerirdischer funkt|Rakete startet und verschwindet im Echo|Uhr tickt rückwärts und klingelt|Schwertkampf
+Ritterrüstung|Holzbein an Deck|Truhe knarzt, Münzen klimpern|Kanonenschuss|Pfeil fliegt vorbei|Rasselnde Zugbrücke|Riese stampft|Spukschloss um Mitternacht|Videospiel startet|Extra-Leben
+Monster brüllt und fällt um|Spiel vorbei|Computer stürzt ab|Roboter verstummt|Fernsehrauschen|Sendersuche|Filmprojektor|Zahnarztbohrer|Herzmonitor|Quietschende Räder und ein Herzmonitor
+Pflaster abziehen|Krücken auf Fliesen|Haarschnitt beim Friseur|Tattoomaschine|Elektrische Zahnbürste|Hund trinkt Wasser|Katze kratzt an der Tür|Hund knurrt|Katze faucht|Hund kaut auf Quietschtier
+Papagei pfeift|Hund buddelt|Katzen streiten|Hund hechelt|Katze schleckt Milch|Heulende Hundemeute|Hund bellt, Halsband klimpert|Hund jagt Katze|Pferd schnaubt|Hufe auf Asphalt
+Kuhglocke|Kühe melken|Henne legt ein Ei|Ferkel am Trog|Schafe mit Glöckchen|Kuh kaut Gras|Pferd scharrt|Gänse greifen an|Froschkonzert|Enten landen im See
+Hühner picken Körner|Küken piepst nach seiner Mutter|Hund winselt und bellt dann laut|Krähe krächzt und flattert weg|Vögel flattern auf|Flügelschlag|Brüllaffe|Seelöwen am Hafen|Wolf heult mit einer Sirene|Nuss knackt, dann schnelles Knabbern
+Wespennest|Biber fällt Baum|Rentier mit Glöckchen|Wildgänse am Himmel|Wal bläst Wasser|Hai schnappt zu|Krabbe klappert|Hummel brummt|Frosch schnappt Fliege|Wölfe im Chor
+Bär brummt und schleckt|Pferd springt ins Wasser|Esel zieht Wagen|Küken schlüpft|Affen kreischen|Spatz im Vogelbad|Vogel rutscht und platscht ins Wasser|Lava blubbert|Sturm am Fenster|Fels stürzt ins Tal
 Donner in der Ferne|Welle trifft Felsen|Regentropfen im Eimer|Regen auf Zelt|Schirm klappt auf|Grölen im Tunnel|Waldbrand|Wasserstrudel|Staudamm bricht|Lawinenwarnsirene
-Baum fällt um|Lagerfeuer auspusten|Ast peitscht zurück|Schritte im Herbstlaub|Schneeball trifft Fenster|Zelt im Wind|Felsbrocken rollt|Sumpf saugt Schuh ein|Tropfsteinhöhle|Hochwasser im Keller
-Auf Eis einbrechen|Luft aus Reifen lassen|Reifen aufpumpen|Zentralverriegelung|Motor aufheulen lassen|Motor abwürgen|Handbremse anziehen|Autofenster hochfahren|Gänge schalten|Auspuff knallt
-Tanken|Auto schleudert|Motorhaube zuknallen|Blechschaden|Reifenwechsel|Starthilfe geben|Auto im Tunnel|Drängler hupt|Truckhupe|Mautschranke
-Cabrioverdeck|Auto im Schlamm|Auto auf Kopfsteinpflaster|Auspuff mit Loch|Motorradkorso|Roller springt an|Fahrradkette springt ab|Fahrrad schalten|Speichen mit Spielkarte|Bremsendes Fahrrad
-Dreirad mit Hupe|E-Scooter entsperren|Longboard auf Pflaster|Inlineskater bremst|Skateboard springt|Fahrrad über Bordstein|Fahrradschloss öffnen|Zugpfeife|Zug bremst|Schaffner pfeift
-Güterwagen kuppeln|Zugtüren piepsen|Zug fährt vorbei|Schlafwagen|Straßenbahn in der Kurve|Zug über Brücke|Ticket entwerten|Lok lässt Dampf ab|Zug holpert beim Anfahren|Zwei Züge kreuzen sich
-Flugzeug landet|Flieger hebt ab|Anschnallzeichen|Flugzeugturbulenzen|Fahrwerk ausfahren|Propeller springt an|Flugshow|Segelflieger im Wind|Koffer auf Förderband|Passkontrolle stempelt
-Gepäck fällt um|Notrutsche bläst sich auf|Sicherheitskontrolle piept|Schiff legt ab|Quietschendes Steuerrad|Schiff im Sturm|Schiffsglocke|Paddeln im Kanu|Jetski|Bootsmotor startet
-Seil durch Flaschenzug|Schiff rammt Eisberg|Wasser im Boot|Schaufelraddampfer|Fährrampe fällt|Aufblasbare Schwimmweste|Mähdrescher|Kran schwenkt|Schneepflug|Abschleppwagen
-Dampfmaschine|Kehrmaschine|Schneemobil|Oldtimerhupe|Eiswagen|Polizeisirene|Panzerketten|Quad im Gelände|Seifenkistenrennen|Türsummer
+Baum fällt um|Lagerfeuer auspusten|Ast peitscht zurück|Schritte im Herbstlaub|Schneeball trifft Fenster|Zelt im Wind|Felsbrocken rollt|Sumpf saugt Schuh ein|Tropfsteinhöhle|Wasser schwappt Stufen hinunter
+Auf Eis einbrechen|Luft aus Reifen lassen|Reifen aufpumpen|Auto abschließen|Motor aufheulen lassen|Motor abwürgen|Handbremse anziehen|Elektrische Scheibe surrt bis zum Anschlag|Gänge schalten|Auspuff knallt
+Benzin gluckert, Zapfpistole klickt|Auto schleudert|Motorhaube zuknallen|Blechschaden|Radmuttern mit dem Schlagschrauber lösen|Motor stottert und springt endlich an|Auto im Tunnel|Drängler hupt|Truckhupe|Schranke piept und hebt sich
+Dach klappt mit Motorsurren auf|Auto im Schlamm|Auto auf Kopfsteinpflaster|Auspuff mit Loch|Motorradkorso|Roller springt an|Fahrradkette springt ab|Fahrradkette rattert beim Schalten|Speichen mit Spielkarte|Bremsendes Fahrrad
+Dreirad mit Hupe|E-Roller piept und summt los|Kleine Rollen klackern über Pflaster|Inlineskater bremst|Skateboard springt|Fahrrad springt, Klingel scheppert|Fahrradschloss öffnen|Zugpfeife|Zug bremst|Schaffner pfeift
+Güterwagen kuppeln|Zugtüren piepsen|Zug fährt vorbei|Schnarchen im Zug|Straßenbahn in der Kurve|Zug über Brücke|Ticket entwerten|Lok lässt Dampf ab|Zug holpert beim Anfahren|Zwei Züge kreuzen sich
+Flugzeug landet|Flieger hebt ab|Anschnallzeichen|Flugzeugturbulenzen|Flugzeug setzt mit quietschenden Reifen auf|Propeller springt an|Zwei Jets sausen nacheinander vorbei|Wind saust am offenen Autofenster|Koffer auf Förderband|Passkontrolle stempelt
+Koffer poltert die Treppe hinunter|Notrutsche bläst sich auf|Sicherheitskontrolle piept|Schiff legt ab|Quietschendes Steuerrad|Schiff im Sturm|Schiffsglocke|Paddeln im Kanu|Jetski|Bootsmotor startet
+Seil durch Flaschenzug|Schiff rammt Eisberg|Boot knarrt und Wasser gluckert hinein|Dampfpfeife und rhythmisches Planschen|Metallschiene kracht auf Beton|Rettungsweste bläst sich zischend auf|Mähdrescher|Stahlseil wird knarrend aufgerollt|Motor brummt, Schaufel schabt über Asphalt|Abschleppseil spannt sich und reißt
+Dampfmaschine|Motor läuft, Bürsten schrubben|Schneemobil|Oldtimerhupe|Eiswagen|Polizeisirene|Panzerketten|Quad im Gelände|Räder rattern bergab immer schneller|Türsummer
 Gegensprechanlage|Schlüssel fällt runter|Briefschlitz klappert|Türkette einhängen|Türstopper federt|Zahlenschloss drehen|Schloss schnappt zu|Drehtür quietscht|Perlenvorhang|Vorhang aufziehen
-Fenster knallt zu|Klingelstreich|Badlüfter|Zahnpastatube ausdrücken|Mund ausspülen|Badewasser einlassen|Duschvorhang zuziehen|Nasse Füße auf Fliesen|Sprudelbad|Abfluss verstopft
-Saugglocke|Gluckerndes Waschbecken|Wasserrohr platzt|Toilettendeckel fällt|Klopapier abrollen|Kleiderbügel fällt|Gürtel schließen|Druckknöpfe öffnen|Hose reißt|Gummiband schnalzt
-Jacke ausschütteln|Reißverschluss klemmt|Schmuck klimpert|Armbanduhr aufziehen|Papiertuchspender|Schuhsohle quietscht|Wecker wegdrücken|Federbett aufschütteln|Kissenschlacht|Bett bricht ein
-Aus dem Bett fallen|Schlaflied summen|Schlafwandler|Schlafsack schließen|Wasserbett|Babyfon rauscht|Wiege schaukelt|Zahnbürste surrt im Koffer|Schnarcher schreckt auf|Wischmopp auswringen
-Schwamm ausdrücken|Staubsauger frisst Socke|Saugroboter stößt an|Wäscheleine reißt|Waschmaschine hüpft|Hemden im Wind|Bügelbrett aufklappen|Abfalleimer mit Pedal|Mülltüte schütteln|Mülleimer umwerfen
-Sprühdose schütteln|Schrubber auf Fliesen|Flaschen im Altglas|Wanduhr tickt|Ventilator|Klimaanlage|Heizung gluckert|Heizkörper klopft|Wärmflasche füllen|Lichtschalter
-Sicherung fliegt raus|Glühbirne platzt|Neonröhre flackert|Stromausfall|Feuerzeug|Kerze auspusten|Holz nachlegen|Eimer läuft über|Kaffeefilter gluckert|Teebeutel ausdrücken
-Zuckerwürfel fällt|Löffel in der Tasse|Kaffeevollautomat|Kaffee einschenken|Sahne schlagen|Schneebesen in Schüssel|Milch kocht über|Honig aus der Flasche|Cornflakes einschütten|Milch gluckert aus Tüte
-Geschirr stapeln|Spülmaschine einräumen|Teller zerbricht|Blech fällt zu Boden|Topf auskratzen|Schublade mit Besteck|Salatschleuder|Küchenmaschine blockiert|Messerschärfer|Mörser
-Backofen öffnen|Salzstreuer|Küchenwaage piept|Pfannkuchen wenden|Frittieren|Schnitzel klopfen|Grill anzünden|Bratwurst brutzelt|Fleischwolf|Deckel hüpft auf Kochtopf
-Pizza schneiden|Nudeln abgießen|Waffeleisen piept|Suppe pusten|Teig ausrollen|Kronkorken abhebeln|Sprudelwasser öffnen|Wein eingießen|Trinkflasche quetschen|Trinkpäckchen anstechen
-Korken zieht Luft|Blechdose zerdrücken|Gluckern im Flaschenhals|Eiswürfel aus der Form|Milchshake schlürfen|Singendes Weinglas|Nüsse knacken|Karotte durchbeißen|In Zitrone beißen|Scharfe Chili essen
-Zunge verbrannt|An einer Gräte husten|Eiswaffel knacken|Zahn fällt ins Glas|Zahnstocher bricht|Chipstüte öffnen|Schokolade zerbrechen|Wassermelone essen|Kirschkern spucken|Brötchentüte
-Alufolie knittern|Frischhaltefolie abreißen|Milchtüte aufreißen|Joghurtdeckel abziehen|Vakuumbeutel öffnen|Brotmaschine|Ei platzt beim Kochen|Kühlschrankalarm|Müllschlucker|Schraube fällt in Dose
-Werkzeugkoffer öffnen|Nagel herausziehen|Blech verbiegen|Blechschere|Stemmeisen|Schraubstock|Bandsäge|Lötkolben zischt|Nagelpistole|Axt trifft Holz
-Schleifpapier|Tapete abziehen|Farbrolle|Farbeimer fällt um|Leiter ausklappen|Leiter kippt um|Bohrer trifft Metall|Fliesen abschlagen|Dachziegel rutschen|Beton wird gegossen
-Rüttelplatte|Abrissbirne|Gerüst bricht ein|Gießkanne|Gartenschlauch|Heckenschere|Schubkarre|Laub harken|Spaten sticht in Erde|Äste häckseln
-Gummihammer|Brunnenpumpe|Wasser aus Regentonne|Gartenzaun quietscht|Hängematte reißt|Blumentopf fällt um|Luftpumpe quietscht|Aktenordner schließen|Briefumschlag aufreißen|Briefmarke ablecken
-Stempel auf Papier|Korrekturroller|Kugelschreiber fällt|Radiergummi|Buch fällt zu|Lineal am Tischrand|Rechenmaschine|Tafel wischen|Schulranzen zuklicken|Klasse begrüßt Lehrkraft
-Stifte kratzen auf Papier|Flüstern im Unterricht|Pausenhof|Kreide bricht|Papierflieger landet|Schulstuhl kippt um|Schüler schläft ein|Sporthalle hallt|Schulbus fährt ab|Lautsprecher knackt
-Um Ruhe bitten|Bürostuhl rollt|Klebebandspender|Diktiergerät|Anrufbeantworter|Warteschleife|Besprechung mit Schnarcher|Papierstau|Scanner|Drucker ohne Papier
-Mausrad|Festplatte rattert|Diskette einwerfen|Nachrichtenton|Handy fällt aufs Gesicht|Akkuwarnung|Telefon wählt|Drehscheibentelefon|Freizeichen|Schlechter Empfang
-Anruf abgelehnt|Flipperkugel klemmt|Fehlermeldung|Spracherkennung hängt|Computer fährt hoch|Videocall friert ein|Schallplatte auflegen|Videorekorder|Ton rückwärts|Zeitlupe
-Zeitraffer|Lautstärke aufdrehen|Kratzen im Kopfhörer|Boxen dröhnen|Radiowecker|Funkgerät|Morsezeichen|Feuermelder testen|Alarmanlage abschalten|Tresor knacken
-Code eingeben|Kartenleser piept|Kasse öffnet sich|Warenband|Einkaufswagen rumpelt|Tüte reißt|Flaschen im Einkaufswagen|Kassenzettel drucken|Fahrkartenautomat|Drehkreuz
-Münze fällt in Automaten|Snackautomat|Kaugummiautomat|Parkticket ziehen|Schranke schlägt zu|Rolltor klemmt|Hotelklingel|Hoteltür fällt zu|Eiswürfelmaschine|Staubsauger zieht Vorhang
-Großstadtverkehr|Hupkonzert|Menschenmenge|Marktschreier|Tauben fliegen auf|Baustelle am Morgen|Briefkasten klappert|Paket wird abgestellt|Schirm im Sturm|Autoscooter stoßen zusammen
-Zuckerwattemaschine|Jahrmarktsirene|Achterbahn bergauf|Freier Fall|Riesenrad knarzt|Berg-und-Tal-Bahn|Dosenwerfen|Kinder im Bällebad|Clownshupe|Feuerspucker
-Peitschenknall|Jongleur patzt|Zaubertrick misslingt|Publikum klatscht im Takt|Publikum buht|Bühnenvorhang|Orchester stimmt sich ein|Theaterdonner|Pianist verspielt sich|Mikrofontest
-Orgelpfeife|Kazoo|Flöte aus einer Karotte|Glockenspiel|Holzblock|Bongos|Cajón|Schuhplattler|Löffel als Trommelstöcke|Waschbrett als Instrument
-Regenmacher|Klangschale|Ratsche|Bassdrum|Blaskapelle|Marschmusik|Polka|Walzer|Jazzgesang|Rap ohne Worte
-Stimme nach Helium|Stimmbruch|Schiefer Gesang|Brummender Basschor|Singen unter der Dusche|Cello|Mandoline|Spieluhr läuft aus|Verstimmte Gitarre|Gitarrensaite reißt
-Klavierdeckel knallt|Spielzeugklavier|Schiefe Blockflöte|Tusch für den Sieger|Großer Jubel|Anerkennendes Raunen|Enttäuschtes Publikum|Grillen nach dem Witz|Erleichterung|Angstschrei
-Böses Knurren|Verblüfftes Staunen|Verliebter Seufzer|Ungeduldig auf Tisch tippen|Unterdrücktes Lachen|Wutanfall|Kind quengelt|Baby quietscht|Baby trinkt Fläschchen|Kind imitiert Auto
-Kind will nicht schlafen|Baby mit Schluckauf|Baby lacht|Baby schläft ein|Baby rasselt|Schnuller fällt raus|Kindergeburtstag|Schnaufen beim Heben|Treppensteigen außer Atem|Muskelkater
-Zeh angestoßen|Rücken knackt|Schmerzhafte Massage|Schuh drückt|Bauchweh|Schluckauf beim Trinken|Sich verschlucken|Hustenanfall beim Lachen|Auf die Zunge beißen|Sprechen mit Schnupfen
-Niesen unterdrücken|An Pfeffer riechen|Gähnen beim Sprechen|Albtraum|Im Schlaf lachen|Aufwachen mit Schreck|Badewasser zu heiß|Luftpumpe am Blutdruckgerät|Tief ein- und ausatmen|Zahnarztsauger
-Defibrillator lädt|Rollstuhl|Krankenhausdurchsage|EKG-Alarm|Krankenwagen fährt vorbei|MRT|Inhaliergerät|Gips wird abgesägt|Verband abrollen|Spritze beim Arzt
-Brausetablette im Glas|Fitnessstudio|Kniebeugen|Liegestütze|Rudergerät|Laufband|Heimtrainer|Gewichtheben|Boxkampf|Karateschrei
-Kung-Fu-Film|Boxer geht zu Boden|Fechtduell|Judowurf|Schiedsrichter pfeift dreimal|Lattenknaller|Elfmeter|Torwart hält|Fußball prallt ab|Fangesang
-Schlusspfiff und Jubel|Basketball im Netz|Basketball am Ring|Volleyballaufschlag|Handballtor|Gummiball hüpft|Badminton|Tennisschrei|Squash|Golfball im Loch
-Minigolf|Bowlingkugel in der Rinne|Kugel fällt ins Loch|Dartpfeil trifft|Hockeyschläger|Baseballschlag|Kricket|Frisbee fliegt|Hundertmeterlauf|Startschuss
-Staffelwechsel|Weitsprung in Sand|Stab bricht beim Sprung|Marathonziel|Pferderennen|Radrennen|Boxenstopp|Rennstart|Schneekanone|Skispringen
-Skisturz|Ski anschnallen|Snowboard|Eishockey|Puck gegen Bande|Bobbahn|Schnee schippen|Eiskratzer|Schneematsch|Freibad
+Fenster knallt zu|Klingeln und wegrennen|Ventilator schlägt bei jeder Drehung an|Zahnpastatube ausdrücken|Gurgeln endet mit einem Hustenanfall|Badewasser einlassen|Duschvorhang zuziehen|Nasse Füße auf Fliesen|Sprudelbad|Abfluss verstopft
+Saugglocke ploppt|Gluckerndes Waschbecken|Wasserrohr platzt|Toilettendeckel fällt|Klopapierrolle kullert die Treppe hinunter|Kleiderbügel fällt|Gürtelschnalle klirrt und schnappt ein|Druckknöpfe öffnen|Hose reißt|Gummiband schnalzt
+Jacke ausschütteln|Reißverschluss klemmt|Schmuck klimpert|Armbanduhr aufziehen|Papierspender surrt, Papier reißt|Schuhsohle quietscht|Wecker wegdrücken|Federbett aufschütteln|Dumpfe Kissenschläge und Kichern|Bett bricht ein
+Bett kracht zusammen|Schlaflied summen|Schlurfende Schritte und Schnarchen|Schnarchen wird vom Wecker unterbrochen|Wasserbett quietscht|Babyfon rauscht|Leises Summen und rhythmisches Knarren|Zahnbürste surrt im Koffer|Schnarchen endet mit einem Schreck|Wischmopp auswringen
+Schwamm ausdrücken|Staubsauger frisst Socke|Saugroboter stößt an|Schnur reißt, Klammern prasseln herunter|Waschmaschine hüpft|Segeltuch schlägt im Sturm|Bügelbrett aufklappen|Abfalleimer mit Pedal|Mülltüte schütteln|Mülleimer umwerfen
+Spraydose schütteln|Schrubber auf Fliesen|Flaschen im Altglas|Wanduhr tickt|Ventilator|Klimaanlage springt ratternd an|Heizung gluckert|Heizkörper klopft|Wärmflasche füllen|Lichtschalter
+Sicherung knallt, Musik bricht ab|Glühbirne platzt|Neonröhre flackert|Fernseher geht plötzlich aus|Feuerzeug|Kerze auspusten|Holz nachlegen|Eimer läuft über|Kaffeefilter gluckert|Einzelne Tropfen werden zum Regen
+Würfel plumpst in eine Teetasse|Löffel in der Tasse|Milchschaum zischt und spritzt|Kaffee schwappt auf die heiße Herdplatte|Sahne schlagen|Schneebesen in Schüssel|Milch wird laut aufgeschäumt|Zähe Flüssigkeit schmatzt aus der Flasche|Cornflakes einschütten|Milch gluckert aus Tüte
+Geschirr stapeln|Spülmaschine einräumen|Teller zerbricht|Blech fällt zu Boden|Topf auskratzen|Schublade mit Besteck|Kurbel dreht sich immer schneller|Küchenmaschine blockiert|Messerschärfer|Mörser
+Ofentür knarzt, Blech scheppert|Salzstreuer|Küchenwecker rasselt|Teig zischt, fliegt hoch und klatscht zurück|Frittieren|Schnitzel klopfen|Grill anzünden|Bratwurst brutzelt|Handkurbel knirscht und klemmt|Deckel hüpft auf Kochtopf
+Knusprige Kruste mit dem Messer sägen|Nudeln abgießen|Waffeleisen zischt und piept|Suppe pusten|Teigrolle klopft und rollt hin und her|Kronkorken abhebeln|Sprudelwasser öffnen|Korken ziehen|Trinkflasche quetschen|Strohhalm sticht durch Folie, Saft spritzt
+Korken zieht Luft|Blechdose zerdrücken|Gluckern im Flaschenhals|Eiswürfel aus der Form|Milchshake schlürfen|Singendes Weinglas|Nüsse knacken|Karotte durchbeißen|In einen Keks beißen und husten|Chili brennt
+Zunge verbrannt|An einer Gräte husten|Eiswaffel knacken|Münze fällt klirrend ins Glas|Dünnes Holz splittert|Chipstüte öffnen|Schokolade zerbrechen|Wassermelone essen|Kirschkern spucken|Brötchentüte
+Alufolie knittern|Frischhaltefolie abreißen|Milchtüte aufreißen|Joghurtdeckel abziehen|Vakuumbeutel öffnen|Brötchen fällt in den Toaster und springt hoch|Ei knackt und zischt in der Pfanne|Kühlschrankalarm|Deckel klappt auf, Müll rumpelt hinunter|Schraube fällt in Dose
+Werkzeugkoffer öffnen|Nagel herausziehen|Blech verbiegen|Blechschere|Meißel auf Stein|Schraube quietscht beim Festdrehen|Bandsäge|Heißes Metall zischt im Wasser|Nagelpistole|Axt trifft Holz
+Schleifpapier|Tapete abziehen|Nasse Farbrolle schmatzt an der Wand|Farbeimer fällt um|Leiter ausklappen|Leiter kippt um|Bohrer trifft Metall|Fliesen abschlagen|Dachziegel rutschen|Kies und Wasser plumpsen in einen Eimer
+Motor vibriert, Boden bebt|Abrissbirne|Gerüst bricht ein|Gießkanne|Gartenschlauch|Heckenschere|Schubkarre|Laub harken|Spaten sticht in Erde|Äste häckseln
+Hammer trifft Daumen|Brunnenpumpe|Regentonne füllt sich und läuft über|Gartenzaun quietscht|Seil knarzt, reißt und jemand landet im Gras|Blumentopf fällt um|Luftpumpe quietscht|Ordnerbügel schnappt laut zu|Briefumschlag aufreißen|Stempel schlägt dreimal aufs Papier
+Stempel auf Papier|Kleines Zahnrad rattert auf Papier|Kugelschreiber fällt|Radieren und wegpusten|Buch fällt zu|Lineal am Tischrand|Tasten klackern, Papierstreifen rattert heraus|Tafel wischen|Schulranzen zuklicken|Schulgong und viele Stühle auf einmal
+Stifte kratzen auf Papier|Kreide quietscht, die Klasse stöhnt|Pausenhof|Kreide bricht|Papier segelt und knickt beim Aufprall|Schulstuhl kippt um|Schüler schläft ein|Ball hüpft in einer hallenden Turnhalle|Schulbus fährt ab|Lautsprecher knackt
+Um Ruhe bitten|Bürostuhl rollt|Klebebandspender|Aufnahme piept, Stimme läuft zu schnell|Telefon klingelt, dann ein langer Piepton|Wartemusik|Verstärker brummt|Papierstau|Scanner|Drucker rattert und piept dreimal
+Mausrad|Festplatte rattert|Kassette rastet ein und Musik beginnt|Nachrichtenton|Handy vibriert, fällt herunter, jemand jault|Akkuwarnung|Telefon wählt|Telefon mit Wählscheibe|Freizeichen|Schlechter Empfang
+Telefon klingelt nur einmal|Stahlkugel hüpft zwischen zwei Glocken|Fehlermeldung|Roboter bleibt auf einem Ton hängen|Computer fährt hoch|Lachen stockt wie bei schlechtem Empfang|Schallplatte auflegen|Kassette wird knatternd ausgeworfen|Ton rückwärts|Zeitlupe beim Lachen
+Tickende Uhr wird schneller|Lautstärke aufdrehen|Kratzen im Kopfhörer|Boxen dröhnen|Radiowecker|Funkgerät|Morsezeichen|Feuerlöscher sprüht|Alarmanlage abschalten|Tresor knacken
+Code eingeben|Kartenleser piept|Kasse öffnet sich|Supermarktkasse piept, Band fährt an|Einkaufswagen rumpelt|Tüte reißt|Flaschen im Einkaufswagen|Kassenzettel drucken|Automat nimmt Münze und druckt Ticket|Drehkreuz
+Münze fällt in Automaten|Snackautomat|Kurbel klickt, Kugel kullert heraus|Ticket wird eingezogen, Schranke öffnet sich|Schranke schlägt zu|Rolltor klemmt|Hotelklingel|Hotelkarte piept, Schloss klickt|Eiswürfelmaschine|Staubsauger zieht Vorhang
+Großstadtverkehr|Hupkonzert|Menschenmenge|Marktschreier|Tauben fliegen auf|Baustelle am Morgen|Briefkasten klappert|Schwerer Karton landet mit einem dumpfen Schlag|Schirm im Sturm|Autoscooter stoßen zusammen
+Maschine surrt, Zucker knistert|Jahrmarktsirene|Achterbahn bergauf|Freier Fall|Riesenrad knarzt|Achterbahn rattert hoch, alle kreischen|Dosenwerfen|Kind lacht und taucht in Plastikbälle|Clownshupe|Feuerspucker
+Peitschenknall|Bälle fallen nacheinander, Publikum stöhnt|Zauberstab knallt, Publikum lacht|Publikum klatscht im Takt|Publikum buht|Vorhang rauscht auf, Orchester beginnt|Orchester stimmt sich ein|Theaterdonner|Pianist verspielt sich|Mikrofontest
+Orgelpfeife|Kazoo|Flöte quietscht und spielt dann klar|Glockenspiel|Holzstäbe schlagen im Takt|Bongos|Cajón|Auf die Knie klatschen und stampfen|Löffel als Trommelstöcke|Waschbrett als Instrument
+Regenmacher|Klangschale|Ratsche|Bassdrum|Blaskapelle|Marschmusik|Steppschuhe klackern immer schneller|Walzer|Jazzgesang|Rap ohne Worte
+Sehr hohe Piepsstimme|Stimmbruch|Schiefer Gesang|Brummender Basschor|Singend duschen|Cello|Mandoline|Spieluhr wird langsamer|Verstimmte Gitarre|Gitarrensaite reißt
+Klavierdeckel knallt|Spielzeugklavier|Schiefe Blockflöte|Tusch für den Sieger|Großer Jubel|Anerkennendes Raunen|Enttäuschtes Publikum|Grillen nach dem Witz|Vor Schreck nach Luft schnappen|Angstschrei
+Böses Knurren|Verblüfftes Staunen|Verliebter Seufzer|Ungeduldig auf Tisch tippen|Lachen verkneifen|Wutanfall|Kind quengelt|Baby quietscht|Baby trinkt Fläschchen|Kind imitiert Auto
+Kind will nicht schlafen|Baby mit Schluckauf|Baby lacht|Baby schläft ein|Baby rasselt|Baby saugt, dann weint es plötzlich|Kinder jubeln und pusten Kerzen aus|Schnaufen beim Heben|Treppensteigen außer Atem|Stöhnen beim Aufstehen
+Zeh angestoßen|Rücken knackt|Seufzen beim Rückenknacken|Quietschende Turnschuhe|Schluckauf beim Lachen|Gluckern und Schluckauf|Husten nach einem Schluck|Hustenanfall beim Lachen|Auf die Zunge beißen|Sprechen mit Schnupfen
+Niesen unterdrücken|Schnuppern und dreimal niesen|Gähnen beim Sprechen|Albtraum|Im Schlaf lachen|Aufwachen mit Schreck|Badewasser zu heiß|Gummiball pumpt Luft, Ventil zischt|Tief ein- und ausatmen|Zahnarztsauger
+Defibrillator lädt|Rollende Räder auf Kopfsteinpflaster|Lautsprecher knackt und eine Stimme hallt|EKG-Alarm|Krankenwagen fährt vorbei|Klopfender Magnet im MRT|Inhaliergerät|Säge stoppt und eine Schale bricht entzwei|Stoff reißt in langen Streifen|Kurzer Pieks und erschrockenes Quieken
+Brausetablette|Hanteln klirren, jemand keucht|Schnaufen im Takt|Keuchen und auf die Matte fallen|Rudern mit rhythmischem Ausatmen|Laufband|Pedale quietschen bei jeder Umdrehung|Gewichtheben|Boxkampf|Karateschrei
+Kung-Fu-Film|Boxer geht zu Boden|Fechtduell|Aufprall auf einer Turnmatte|Schiedsrichter pfeift dreimal|Ball durch Fensterscheibe|Pfiff, Schuss und Torjubel|Fußball knallt in Handschuhe|Fußball prallt ab|Fangesang
+Schlusspfiff und Jubel|Basketball im Netz|Basketball am Ring|Volleyballaufschlag|Ball knallt gegen den Pfosten|Gummiball hüpft|Badminton|Tennisschrei|Ball prallt immer schneller von einer Wand ab|Golfball im Loch
+Golfball rollt durch ein Rohr|Bowlingkugel in der Rinne|Kugel fällt ins Loch|Drei Pfeile schlagen in Holz ein|Schläger kratzt über Eis und trifft den Puck|Baseballschlag|Holzschläger trifft harten Ball|Scheibe surrt durch die Luft und wird gefangen|Startschuss und schnelle Schritte|Startschuss
+Metallstab fällt und rollt davon|Weitsprung in Sand|Stab bricht beim Sprung|Jubel und erschöpftes Keuchen|Pferderennen|Radrennen|Boxenstopp|Rennstart|Schneekanone|Ski sausen los, Wind pfeift, Landung im Schnee
+Skisturz|Ski anschnallen|Snowboard|Eishockey|Puck gegen Bande|Bobbahn|Schnee schippen|Eiskratzer|Schneematsch|Planschen und Trillerpfeife
 Sprungbrett federt|Bauchklatscher|Wasserrutsche|Bademeister pfeift|Arschbombe|Schnorcheln|Luftblasen unter Wasser|Wasser ausspucken|Handtuch ausschlagen|Wildwasserfahrt
-Boot kentert|Kiesel hüpft auf Wasser|Krabben im Eimer|Angelrolle surrt|Fisch zappelt|Wasser aus dem Stiefel|Strandball im Wind|Wanderstock|Bergsteiger am Seil|Kletterhaken einschlagen
-Seil surrt durch Karabiner|Steine im Schuh|Rucksack abwerfen|Wanderer außer Atem|Zelt aufbauen|Zeltreißverschluss|Campingkocher|Eule weckt Camper|Mücken im Zelt|Fahnenmast im Wind
-Kreisel stößt gegen Glas|Kugelbahn mit Glocke|Baukasten auskippen|Kuscheltier quietscht|Luftballon aufblasen|Luftballon fliegt weg|Ballon reibt am Pulli|Badewanne läuft über|Blechroboter|Aufziehmaus
-Spielzeugzug|Trillerpfeife|Wasserfarbe ausspülen|Springteufel|Brettspiel auspacken|Spielfigur ziehen|Würfelbecher|Geld auf den Tisch werfen|Pokerchips|Kartenspiel auffächern
-Schachfigur umwerfen|Schachuhr|Sand rieselt auf Blech|Tischkicker|Airhockey|Kugel im Labyrinth|Hüpfseil schlägt auf|Kinderrutsche|Kinderkarussell dreht|Wippe
-Sandkasten|Fangen spielen|Versteckspiel|Blind gegen Tür laufen|Reise nach Jerusalem|Abzählreim summen|Drachen steigen lassen|Gummitwist|Seilziehen|Dosenstelzen
-Kino beginnt|Popcorntüte raschelt|Kinozuschauer schnarcht|Horrorfilm-Schreck|Lachspur im Fernsehen|Filmklappe|Actionfilm-Explosion|Stummfilmklavier|Western-Duell|Cowboystiefel mit Sporen
-Lasso kreist|Pferd jagt Dampflok|Flucht auf dem Pferd|Dieb im Museum|Alarm im Museum|Tresortür öffnet sich|Verfolgungsjagd|Polizeifunk|Handschellen klicken|Gefängnistür
-Ausbruch mit Feile|Wachhund schlägt an|Glas wird geschnitten|Gitter verbiegt sich|Kettenrasseln|Knarrender Sarg|Werwolf|Hexenkessel|Hexenbesen fliegt|Klapperndes Skelett
-Tür im Gruselkeller|Schritte auf dem Dachboden|Poltergeist|Flüsternde Geister|Kreischende Fledermäuse|Horrorclown|Zauberstab explodiert|Qualmender Hexenbesen|Riese gähnt|Meerjungfrau singt
-Zwerg im Bergwerk|Verwandlung in eine Maus|Drachenflügel|Brücke bricht ein|Zerplatzter Zauber|Kristallkugel springt|Zauberer verschwindet|Ritterturnier|Ritter fällt vom Pferd|Bogensehne reißt
-Flammender Pfeil|Burg wird gestürmt|Königliche Fanfare|Barde singt|Kutsche rast davon|Schleifstein|Markt im Mittelalter|Wirtshausrauferei|Piratenlied|Entern eines Schiffes
-Säbel rasseln|Schatz wird ausgegraben|Goldmünzen rieseln|Pirat lacht|Pirat fällt ins Meer|Fass rollt über Deck|Mast bricht|Schiff geht unter|Korken ploppt ins Wasser|Urzeitvogel
-Dinosaurier stampft|Dino schlüpft|Raubsaurier jagt|Mammut|Feuer mit Steinen|Steinwerkzeug|Trommeln im Dschungel|Liane schwingt|Tiger schleicht|Tempelfalle
-Rollender Fels im Tunnel|Astronaut atmet|Raketenstufe löst sich|Raumstation funkt|Raumschiff dockt an|Luftschleuse|Meteor schlägt ein|Alien lacht|Laserduell|Schutzschild
-Raumschiffalarm|Raumschiff wird eingesaugt|Roboter geht|Roboter stottert|Roboter tanzt|Roboter fährt hoch|Roboter wird geölt|Computer piept|Funken sprühen|Maschine fährt herunter
-Hydraulikarm|Zahnräder rattern|Förderband stoppt|Spielkonsole startet|Figur springt|Bonusmünzen im Spiel|Spiel pausieren|Falsche Antwort|Quizbuzzer|Jackpot
-Timer läuft ab|Level geschafft|Schatztruhe voller Münzen|Rennspiel-Crash|Laserkanone lädt|Silvester um Mitternacht|Tischfeuerwerk|Böller|Rakete pfeift|Knallerbsen
-Silvesterrakete zündet nicht|Neujahrsjubel|Weihnachtsglocken|Weihnachtsmann lacht|Rentierschlitten|Geschenk auspacken|Weihnachtspapier schneiden|Nussknacker|Kinder reißen Pakete auf|Geburtstagslied summen
-Geburtstagsgäste klingeln|Überraschungsparty|Geschenkschleife öffnen|Party im Nachbarhaus|Discobeat|Karaoke|Polonaise|Tänzer stolpert|Partytröte geht kaputt|Gähnender Partygast
-Hochzeitsglocken|Dosen am Hochzeitsauto|Hochzeitsmarsch|Schluchzen bei der Trauung|Buffet eröffnet|Besteck ans Glas klopfen|Niesen beim Gruppenfoto|Fotoblitz lädt|Serienaufnahme|Selfie-Timer
-Sofortbildkamera|Fotoalbum durchblättern|Ballonhund knoten|Schüssel dreht sich|Löffel fällt ins Spülbecken|Schranktür klemmt|Schublade fällt raus|Messer fällt zu Boden|Topf kocht trocken|Deckel fliegt vom Topf
-Fisch in der Pfanne|Übervolle Einkaufstasche|Missglückter Toast|Kuchen fällt runter|Kekse heimlich essen|Katze sieht Staubsauger|Maus trifft Katze|Papagei imitiert Telefon|Hahn weckt Hund|Hund rennt im Schlaf
-Pferd scheut|Hund frisst Schuhe|Wachhund schläft ein|Hund beim Tierarzt|Katze jagt Vogel|Maus in der Küche|Hund fährt Auto|Baby trifft Hund|Baby hört Staubsauger|Baby mag Brei nicht
-Papa tritt auf Baustein|Opa schläft vorm Fernseher|Mama singt Baby in Schlaf|Kissen platzt|Wecker fällt runter|Niesen in der Kirche|Lachen bei der Beerdigung|Schluckauf beim Singen|Lachen in der Bibliothek|Handy in der Badewanne
-Leise Tür knallt zu|Föhn gegen Fliege|Mücke beim Einschlafen|Bonbon im Kino auspacken|Limonade schäumt über|Zahnbürste fällt ins Klo|Toaster löst Alarm aus|Staubsauger gegen Vorhang|Socken auf glattem Boden|Tellerstapel kippt
-Badeente im Abfluss|Radio unter der Dusche|Mit Papprolle trompeten|Sänger hat Schluckauf|Schlagzeug fällt um|Orchester endet zu früh|Trompeter geht Luft aus|Schallplatte bremst ab|Gitarre fällt um|Frosch singt Oper
+Boot kentert|Kiesel hüpft auf Wasser|Krabbenscheren klicken|Angelrolle surrt|Fisch zappelt|Wasser aus dem Stiefel|Wind treibt einen hüpfenden Ball davon|Stock klopft auf Stein|Kletterer keucht, Karabiner klickt|Kletterhaken einschlagen
+Seil surrt durch Karabiner|Kies knirscht unter Stiefeln|Rucksack landet mit klirrenden Flaschen|Wanderer außer Atem|Zelthering einschlagen|Zeltreißverschluss|Campingkocher|Eule weckt Camper|Mücken im Zelt|Fahnenmast im Wind
+Kreisel stößt gegen Glas|Kugelbahn mit Glocke|Baukasten auskippen|Kuscheltier quietscht|Luftballon aufblasen|Ballon saust davon|Ballon reibt am Pulli|Badewanne läuft über|Blechroboter|Aufziehmaus
+Spielzeugzug|Stadionwelle mit Jubel|Pinsel im Wasserglas ausklopfen|Springteufel|Schachtel öffnet sich, Spielsteine purzeln|Magnet schnappt an die Kühlschranktür|Würfelbecher|Geld auf den Tisch werfen|Pokerchips|Kartenspiel auffächern
+Spielautomat spuckt Münzen aus|Zwei Uhren ticken gegeneinander|Sand rieselt auf Blech|Tischkicker|Airhockey|Murmel rollt im Kreis und fällt ins Loch|Hüpfseil schlägt auf|Rutschen und unten ins Wasser platschen|Kinderkarussell dreht|Wippe quietscht auf und ab
+Sanduhr kippt um und zerbricht|Schnelle Schritte und Lachen|Kichern hinter einer Tür|Tür schlägt mit einem Knall zu|Musik stoppt, Stühle scharren|Abzählreim summen|Papier flattert im Wind|Bogensehne schwirrt, Pfeil trifft|Dicker Strick knarrt und reißt|Schritte auf Blechdosen
+Kinogong und Gemurmel|Popcorntüte raschelt|Kinosessel klappt hoch|Horrorfilm-Schreck|Lachspur im Fernsehen|Filmklappe|Actionfilm-Explosion|Stummfilmklavier|Sporen klingeln, dann ein Schuss|Cowboystiefel mit Sporen
+Lasso kreist|Pferd jagt Dampflok|Flucht auf dem Pferd|Einbruch mit Alarm|Alarm im Museum|Tresortür öffnet sich|Verfolgungsjagd|Polizeifunk|Handschellen klicken|Gefängnistür
+Ausbruch mit Feile|Wachhund schlägt an|Glas wird geschnitten|Gitter verbiegt sich|Kettenrasseln|Knarrender Sarg|Mensch verwandelt sich heulend in einen Wolf|Hexenkessel|Hexenbesen fliegt|Skelett klappert
+Tür im Gruselkeller|Schritte auf dem Dachboden|Poltergeist|Flüsternde Geister|Kreischende Fledermäuse|Horrorclown|Zauberstab explodiert|Hexe hustet, Besenmotor stottert|Riese gähnt|Meerjungfrau singt
+Spitzhacke hallt in einer Höhle|Verwandlung in eine Maus|Drachenflügel|Brücke bricht ein|Zaubertrank blubbert und platzt|Glaskugel rollt und zerspringt|Magisches Klingeln und ein lauter Plopp|Ritterturnier|Ritter fällt vom Pferd|Bogensehne reißt
+Flammender Pfeil|Burg wird gestürmt|Fanfare|Barde singt|Kutsche rast davon|Schleifstein|Pferdegetrappel und Marktrufe ohne Wörter|Krüge klirren, Tisch kracht zusammen|Piratenlied|Pirat brüllt und schwingt einen Säbel
+Säbel rasseln|Schatz wird ausgegraben|Goldmünzen rieseln|Pirat lacht|Pirat über Bord|Fass rollt über Deck|Mast bricht|Schiff geht unter|Korken ploppt ins Wasser|Kreischen und schwere Flügelschläge
+Dinosaurier stampft|Dino schlüpft|Raubsaurier jagt|Elefant trompetet mit tiefer Stimme|Feuer mit Steinen|Zwei Steine schlagen im Takt|Trommeln im Dschungel|Dschungelschrei beim Schwingen|Tiger schnurrt und niest|Steintür knirscht, Pfeile zischen
+Rollender Fels im Tunnel|Astronaut atmet|Raketenmotor verstummt, Metall kracht ab|Raumstation funkt|Raumschiff dockt an|Luftschleuse|Meteor schlägt ein|Alien lacht|Laserduell|Laser prallt am Schild ab
+Raumschiffalarm|Raumschiff wird eingesaugt|Schwere Roboterschritte|Roboter stottert|Roboter macht Beatbox|Roboter fährt hoch|Quietschendes Roboterknie|Computer piept|Funken sprühen|Maschine fährt herunter
+Hydraulik zischt und hebt eine schwere Last|Zahnräder rattern|Förderband stoppt|Spielkonsole startet|Comicfigur hüpft auf einer Feder|Bonusmünzen im Spiel|Spielmusik bleibt hängen|Tiefer Fehlerton|Quizbuzzer|Jackpot
+Timer läuft ab|Level geschafft|Schatztruhe voller Münzen|Rennspiel-Crash|Laserkanone lädt|Sektkorken knallt, Menschen jubeln|Tischfeuerwerk|Böller|Rakete pfeift|Knallerbsen
+Silvesterrakete zündet nicht|Neujahrsjubel|Weihnachtsglocken|Weihnachtsmann|Rentierschlitten|Geschenk auspacken|Geschenkband schnellt zurück|Holz knarrt und eine Nuss knackt|Spielzeugauto rast aus der Verpackung|Geburtstagslied summen
+Geburtstagsgäste klingeln|Überraschungsparty|Luft aus einer quietschenden Luftmatratze lassen|Party im Nachbarhaus|Discobeat|Schiefer Gesang mit Echo|Stampfen und Klatschen im Takt|Steppschuhe geraten aus dem Takt|Partytröte geht kaputt|Gähnen steckt die ganze Runde an
+Hochzeitsglocken|Dosen am Hochzeitsauto|Hochzeitsmarsch|Schluchzen bei der Trauung|Geschirr klappert in der Kantine|Besteck ans Glas klopfen|Kamera klickt dreimal|Fotoblitz lädt|Serienaufnahme|Selfie-Timer
+Sofortbildkamera|Fotoalbum durchblättern|Luftballon quietscht bei jeder Drehung|Schüssel dreht sich|Löffel fällt ins Spülbecken|Schranktür klemmt|Schublade fällt raus|Messer klopft schnell auf ein Schneidebrett|Letzte Tropfen verdampfen im heißen Topf|Deckel fliegt vom Topf
+Öl spritzt, Koch schreit auf|Einkaufstüte reißt, Äpfel kullern weg|Gläser stoßen an und eines zerspringt|Kuchen klatscht auf den Boden, alle seufzen|Kekse heimlich essen|Katze sieht Staubsauger|Maus trifft Katze|Papagei imitiert Telefon|Hahn weckt Hund|Hund rennt im Schlaf
+Pferd scheut|Hund knurrt und kaut|Wachhund schläft ein|Hund beim Tierarzt|Katze jagt Vogel|Maus in der Küche|Hund fährt Auto|Baby trifft Hund|Baby hört Staubsauger|Baby mag Brei nicht
+Papa tritt auf Baustein|Opa schläft vorm Fernseher|Mama singt Baby in Schlaf|Kissen platzt|Wecker fällt runter|Singende Säge|Lachen unterdrücken und losprusten|Schluckauf unterbricht einen langen Ton|Bibliothekarin zischt, ein Buch fällt um|Handy in der Badewanne
+Tür knarzt und knallt dann zu|Föhn gegen Fliege|Mücke beim Einschlafen|Kinopublikum zischt um Ruhe|Limonade schäumt über|Zahnbürste fällt ins Klo|Toaster löst Alarm aus|Vorhangringe klappern|Füße rutschen und landen mit einem Knall|Tellerstapel kippt
+Quietscheente im gurgelnden Abfluss|Radio unter der Dusche|Mit Papprolle trompeten|Opernsänger verliert die Stimme|Schlagzeug fällt um|Orchester stoppt, eine Trompete spielt weiter|Trompeter schnappt Luft|Schallplatte bremst ab|Gitarre fällt um|Frosch singt Oper
 Geiger reißt Saite|Gesang im Tunnel|Schlagzeug mit Kochtöpfen|Rhythmus mit Flaschen|Pfeifen beim Wandern|Konzert im Regen|Traktor beim Rennen|Lkw verliert Ladung|Fahrrad fährt in Pfütze|Roller mit Fehlzündung
-Rückwärts in die Mülltonne|Autotür auf Finger|Hund im Beiwagen|Auto mit leerem Tank|Moped vor Ampel|Radfahrer bergauf|Zug fährt vor der Nase ab|Tauchender Elefant|Ente mit Schluckauf|Ziege im Chor
-Affe spielt Trommel|Pferd mit Schnupfen|Schwein im Schlamm|Hahn verschläft|Kuh auf Glatteis|Maus mit Megafon|Elefant niest|Schlange mit Schluckauf|Frosch mit Echo|Biene im Glas
-Huhn läuft vor Fuchs weg|Hexe hat Husten|Skelett tanzt|Gespenst bekommt Angst|Vampir beim Zahnarzt|Drache hat Schluckauf|Zombie im Fahrstuhl|Riese schleicht|Werwolfwelpe|Piraten mit Seekrankheit
-Roboter verliebt sich|Ritter auf Treppe|Monster frisst Chips|Dinosaurier niest|Zeitreise zu den Dinos|Bergsteiger ruft ins Tal|Skifahrer im Tiefschnee|Schneeball im Kragen|Rentier mit Schnupfen|Winterstiefel ausziehen
-Eis fällt vom Dach|Schlittschuhsturz|Zähneklappern im Eisbad|Skistock bricht|Schlitten gegen Baum|Eishockeytor|Lawine nach einem Ruf|Urlauber schnarcht am Pool|Taucher niest|Bademeister springt rein
-Seehund klatscht|Möwe klaut Pommes|Wal taucht ab|Sonnencreme fast leer|Schlauchboot sinkt|Flaschen im Picknickkorb|Sandburg wird weggespült|Kokosnuss fällt|Surfer stürzt ins Meer|Sommergewitter am Strand
-Fahrstuhlmusik|Kind pustet ins Mikrofon|Nudelsuppe schlürfen|Katze auf Feuerwehrleiter|Gurgelnder Opernsänger|Esel beim Zahnarzt|Hündchen baden|Zelt bricht zusammen|Gebiss fällt ins Glas|Drahtesel mit Achter
-Karaoke im Auto|Elefant im Porzellanladen|Trampolin reißt|Wecker im Froschteich|Polizeihund auf Spur|Schlagzeug im Treppenhaus|Schnupfen beim Trompeten|Ritter niest im Helm|Affe schält Banane|Pferd zieht Pflug
-Quietschendes Gummihuhn|Münze dreht sich|Luftballon an den Lippen|Schnippender Blechfrosch|Sparschwein zerschlagen|Jo-Jo|Knallfrosch|Wundertüte aufreißen|Pfeil mit Saugnapf|Springseil im Ventilator
-Kaffee durch die Nase|Strohhalm macht Blasen|Eiswürfel im Mixer|Kaffeemaschine verkalkt|Senftube spritzt|Niesen im Schlaf|Zahnlücke pfeift|Gläser zersingen|Brezel zerbricht|Glückskeks aufbrechen
-Einkaufswagen eiert|Koffer platzt auf|Schnarcher im Flugzeug|Schluckauf im Aufzug|Türklingel bleibt hängen|Sprung aufs Sofa|Staubwolke löst Niesen aus|Trommeln auf dem Bauch|Schlüssel bricht ab|Lampe fällt um
-Fahrrad mit rostiger Kette|Pferd im Tunnel|Bellen durch die Wand|Klapperndes Fenster|Wind pfeift durchs Schloss|Pfeifender Wind im Kamin|Flatterndes Sonnensegel|Klopfen an der Scheibe|Wespe in der Limo|Wasser in der Gießkanne
-Taucher mit Schluckauf|Kanu fährt über Steine|Anker wird eingeholt|Seil reißt|Schiff wird getauft|Flaschenpost entkorken|Krake versprüht Tinte|Pirat spielt Akkordeon|Meerjungfrau taucht ab|Möwenschwarm am Hafen
-Schnarchender Drache|Vampir zischt im Licht|Kobold kichert|Geist in der Flasche|Riese hustet|Hund wird zum Frosch|Fliegendes Pferd|Zauberspiegel zerbricht|Frosch wird geküsst|Dino im Hühnerstall
-Quietschendes Raumschiff|Roboter frisst Schrauben|Druckluft zischt|Raumhelm öffnet sich|Satellit sendet Signale|Alien macht Musik|Roboter lernt bellen|Computer wird überlastet|Flugauto landet|Zeitlupe beim Niesen
-Käfer auf dem Rücken|Igel schnauft|Specht auf Blech|Schwein grunzt im Schlaf|Hund jagt Staubsauger|Katze schnuppert|Bär erwacht im Frühling|Greifvogel im Sturzflug|Entenküken im Wasser|Schlange im Gras`.split(/[|\n]/)
+Rückwärts in die Mülltonne|Autotür auf Finger|Hund im Beiwagen|Auto mit leerem Tank|Moped tuckert und rast dann los|Radfahrer bergauf|Zug fährt vor der Nase ab|Tauchender Elefant|Ente mit Schluckauf|Ziege im Chor
+Affe spielt Trommel|Pferd schnaubt und wiehert|Schwein im Schlamm|Hahn verschläft|Kuh muht und rutscht quietschend weg|Maus mit Megafon|Elefant niest|Schlange mit Schluckauf|Frosch mit Echo|Biene im Glas
+Huhn läuft vor Fuchs weg|Hexe hustet|Skelett tanzt|Gespenst bekommt Angst|Vampir beim Zahnarzt|Drache hat Schluckauf|Zombie im Fahrstuhl|Erst leise Schritte, dann ein Riesenstampfer|Werwolfwelpe|Piraten mit Seekrankheit
+Roboter piepst im Herzschlagrhythmus|Ritter auf Treppe|Monster frisst Chips|Dinosaurier niest|Zeitreise zu den Dinos|Bergsteiger ruft ins Tal|Skifahrer im Tiefschnee|Schneeball im Kragen|Rentier mit Schnupfen|Stiefel löst sich mit einem Plopp
+Eis fällt vom Dach|Schlittschuhsturz|Eiskalte Dusche mit einem spitzen Schrei|Skistock bricht|Schlitten gegen Baum|Eishockeytor|Lawine nach einem Ruf|Basketball dreht sich auf dem Ring|Taucher niest|Bademeister springt rein
+Seehund klatscht|Möwe klaut Pommes|Wal taucht ab|Leere Flasche spuckt Luft|Schlauchboot sinkt|Flaschen klimpern im Takt der Schritte|Welle rauscht heran, Sand rieselt weg|Kokosnuss fällt und bricht auf|Surfer stürzt ins Meer|Sommergewitter am Strand
+Fahrstuhlmusik|Kind pustet ins Mikrofon|Nudelsuppe schlürfen|Katze miaut zur Sirene|Gurgelnder Opernsänger|Esel beim Zahnarzt|Hündchen baden|Zelt bricht zusammen|Zähne klappern und fallen ins Wasser|Fahrradreifen schleift bei jeder Umdrehung
+Karaoke im Auto|Elefant im Porzellanladen|Trampolin reißt|Kuckucksuhr bleibt beim Rufen hängen|Polizeihund auf Spur|Trommelstock bricht mitten im Solo|Schnupfen beim Trompeten|Ritter niest im Helm|Affe schmatzt und kreischt|Pferd wiehert, Metall schabt über Erde
+Quietschendes Gummihuhn|Münze dreht sich|Luftballon an den Lippen|Blechfeder springt mit einem Klick zurück|Sparschwein zerschlagen|Jo-Jo saust auf und ab|Feuerwerksbatterie mit fünf Paukenschlägen|Wundertüte aufreißen|Pfeil mit Saugnapf|Springseil im Ventilator
+Schlürfen und losprusten|Strohhalm blubbert|Eiswürfel im Mixer|Kaffeemaschine verkalkt|Senftube spritzt|Einschlafendes Murmeln|Zahnlücke pfeift|Glas zersingen|Brezel zerbricht|Glückskeks aufbrechen
+Einkaufswagen eiert|Koffer platzt auf|Turbinen fahren hoch|Aufzug ruckelt, Alarm ertönt|Türklingel klemmt|Sprung aufs Sofa|Staubwolke löst Niesen aus|Trommeln auf dem Bauch|Schlüssel bricht ab|Lampe fällt um
+Fahrrad mit rostiger Kette|Pferd im Tunnel|Bellen durch die Wand|Klapperndes Fenster|Wind pfeift durchs Schloss|Regentropfen trommeln auf eine Blechdose|Flatterndes Sonnensegel|Klopfen an der Scheibe|Wespe in der Limo|Wasser gluckert aus der Gießkanne
+Taucher klopft unter Wasser an Glas|Kanu fährt über Steine|Anker wird eingeholt|Seil reißt|Flasche zerbricht, Schiffshorn ertönt|Flaschenpost entkorken|Wasser gluckert aus einer großen Flasche|Pirat spielt Akkordeon|Platschen und Blubbern|Möwenschwarm am Hafen
+Drache röchelt Rauch|Vampir zischt und flattert davon|Kobold kichert|Geist in der Flasche|Riese hustet|Bellen geht in Quaken über|Pferd wiehert im Echo|Zauberspiegel wiederholt dein Lachen|Frosch küsst|Dino brüllt, Hühner gackern
+Quietschendes Raumschiff|Roboter frisst Schrauben|Druckluft zischt|Raumhelm öffnet sich|Funksignal aus dem All wird schwächer|Alien macht Musik|Roboter bellt|Computerlüfter dreht hoch, Warnton piept|Flugauto landet|Zeitlupe beim Niesen
+Käfer brummt und prallt gegen Glas|Schnaufen und Rascheln im Laub|Specht auf Blech|Schwein schnarcht|Hund jagt Staubsauger|Katze schnuppert|Bär gähnt und brummt|Vogel schreit und saust herab|Entenküken im Wasser|Schlange im Gras`.split(/[|\n]/)
 const help=document.getElementById('rules')
-const historyKey='krach.history.1500.v1', sessionKey='krach.turn.1500.v1'
-let state={used:[],recent:[],first:-1}, mode='home',current=-1,lastTap=-Infinity,unsaved=false
-const ids=words.map((_,i)=>i)
+const sessionKey='krach.turn.1500.v1'
+let mode='home',current=-1,lastTap=null,freeDraw=null
 const valid=id=>Number.isInteger(id)&&id>=0&&id<words.length
 // Similar sounds are spaced apart in one shared deck.
 const themes=[
  /hund|welpe|bell|hechel|dogge/,/katz|miau|schnurr/,/pferd|hufe|galopp|pony|reiten|kutsche/,
- /eule|hahn|henne|küken|papagei|vogel|möwe|taube|krähe|specht|gans|ente\b|gänse|huhn|hühner/,
+ /eule|\bhahn|truthahn|henne|küken|papagei|vogel|möwe|taube|krähe|specht|gans|ente\b|gänse|huhn|hühner/,
  /biene|fliege\b|mücke|grille|wespe|hummel/,/frosch|kröte/,/schwein|kuh|ziege|schaf|esel/,
  /flugzeug|flieger|turbinen|düsenjet|borddurchsage|fahrwerk|abheben|propeller|landung/,
  /\bzug|bahn|lokomotive|dampflok|schaffner|güterwagen/,/schiff|boot|segel|paddel|fähre/,
@@ -229,219 +1761,1226 @@ const themes=[
  /schritt|treppe|laufen|stiefel|schuh|stampf|marsch/,/feuerwerk|böller|explosion|knall|silvester/,
  /karussell|achterbahn|jahrmarkt|zirkus/,/spielautomat|videospiel|bonus|spielkonsole|level|endgegner/
 ]
-const tags=words.map((w,i)=>{
+// Stable IDs in the standard deck. Each row is an internal difficulty tier.
+const featured=[
+ [
+  0, 1, 2, 3, 5, 7, 8, 9, 11, 12, 13, 14, 16, 17, 20, 21,
+  22, 23, 27, 28, 30, 31, 32, 36, 37, 40, 43, 44, 46, 47, 48, 50,
+  51, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 65, 66, 67, 71,
+  72, 74, 76, 79, 84, 85, 87, 97, 104, 107, 124, 134, 141, 205, 271, 282,
+  291, 321, 322, 325, 328, 330, 331, 333, 334, 336, 337, 368, 369, 387, 939, 1243
+ ],
+ [
+  15, 18, 24, 25, 26, 29, 33, 34, 41, 42, 49, 68, 69, 70, 73, 77,
+  78, 81, 91, 100, 130, 138, 142, 144, 151, 156, 158, 177, 181, 187, 193, 198,
+  202, 204, 209, 218, 221, 228, 229, 245, 246, 257, 259, 274, 278, 280, 286, 287,
+  295, 313, 314, 323, 327, 335, 346, 352, 356, 366, 371, 375, 380, 390, 401, 403,
+  409, 430, 464, 628, 641, 663, 717, 894, 941, 945, 990, 999, 1015, 1051, 1228, 1390
+ ],
+ [
+  75, 108, 146, 154, 160, 161, 169, 179, 191, 192, 201, 212, 222, 251, 261, 266,
+  267, 276, 279, 293, 303, 319, 320, 354, 359, 363, 365, 385, 391, 392, 405, 425,
+  428, 432, 471, 483, 544, 553, 581, 594, 651, 654, 660, 674, 780, 793, 810, 846,
+  849, 861, 890, 898, 921, 927, 997, 998, 1036, 1052, 1081, 1093, 1133, 1137, 1144, 1229,
+  1245, 1287, 1329, 1348, 1356, 1371, 1372, 1381, 1394, 1405, 1412, 1424, 1428, 1431, 1437, 1440
+ ]
+]
+
+// Sound families keep similar performances apart, even across different names.
+// A card may belong to several families. These are never menu filters.
+const soundGroups=[
+ [0,7,401,1372], // Hund · Löwe brüllt · Feuerspeiender Drache · Monster frisst Chips
+ [0,1390], // Hund · Seehund klatscht
+ [1,9,14,76,97], // Katze · Hahn · Schwein · Quietscheente · Maus piepst
+ [3,81,1405], // Schaf · Truthahn · Esel beim Zahnarzt
+ [5,104], // Pferd wiehert · Hufgetrappel
+ [8,108,945], // Affe · Gorilla trommelt · Wutanfall
+ [9,107,483], // Hahn · Hühner gackern · Küken schlüpft
+ [11,40,41,271,641,651], // Biene · Bohrmaschine · Mixer · Handy vibriert · Schlaflied summen · Staubsauger frisst Socke
+ [12,16,32,72,91], // Eule · Wolf · Wind heult · Gespenst · Walgesang
+ [12,84], // Eule · Taube
+ [13,32,198,251,401,1394], // Schlange · Wind heult · Dose öffnen · Rasensprenger · Feuerspeiender Drache · Schlauchboot sinkt
+ [14,81,107], // Schwein · Truthahn · Hühner gackern
+ [15,33,158,1051,1052,1394], // Möwe · Meeresrauschen · Ruderboot · Bauchklatscher · Wasserrutsche · Schlauchboot sinkt
+ [15,85,87,464], // Möwe · Krähe · Vogelgezwitscher · Vögel flattern auf
+ [15,85,1287], // Möwe · Krähe · Papagei imitiert Telefon
+ [17,79,191,192,780], // Specht · Türklopfen · Gemüse hacken · Eier aufschlagen · Hammer trifft Daumen
+ [17,79,191,320,328,780], // Specht · Türklopfen · Gemüse hacken · Mikrofon pfeift · Zähneklappern · Hammer trifft Daumen
+ [17,104,328,337], // Specht · Hufgetrappel · Zähneklappern · Zunge schnalzen
+ [18,87,97,100,483], // Delfin · Vogelgezwitscher · Maus piepst · Grille · Küken schlüpft
+ [20,1133,1137], // Martinshorn · Einbruch mit Alarm · Polizeifunk
+ [21,24,26,142,169,594,1036], // Motorrad · Rennwagen · Traktor · Motor stottert · Müllabfuhr · Eiswagen · Boxenstopp
+ [22,25,29,405], // Hubschrauber · Flugzeug · Rakete · Ufo landet
+ [23,154,553], // Dampflok · Bahnschranke · Schnarchen im Zug
+ [27,37,44,278,594,1287], // Fahrradklingel · Türklingel · Telefon klingelt · Fahrstuhl kommt an · Eiswagen · Papagei imitiert Telefon
+ [28,48,156,387,581,1356], // Autohupe · Trompete · Schiffshorn · Partytröte · Schiff rammt Eisberg · Elefant niest
+ [29,30,66,74,890], // Rakete · Gewitter · Ballon platzt · Feuerwerk · Peitschenknall
+ [31,33,130,146,221,251], // Regen · Meeresrauschen · Schritte im Schnee · Waschstraße · Dusche · Rasensprenger
+ [34,187,198,674,990], // Feuer knistert · Spiegelei brutzelt · Dose öffnen · Feuerzeug · Brausetablette
+ [34,401,674], // Feuer knistert · Feuerspeiender Drache · Feuerzeug
+ [36,44,47,663], // Wecker · Telefon klingelt · Kuckucksuhr · Wanduhr tickt
+ [37,161,278,286], // Türklingel · U-Boot-Sonar · Fahrstuhl kommt an · Triangel
+ [40,41,70,320,1405], // Bohrmaschine · Mixer · Kettensäge · Mikrofon pfeift · Esel beim Zahnarzt
+ [41,179,266], // Mixer · Espressomaschine · Drucker
+ [42,87,141,261,320,368], // Wasserkessel pfeift · Vogelgezwitscher · Bremsen quietschen · Kreide quietscht · Mikrofon pfeift · Trillerpfeife
+ [43,57,222,375,1394,1431], // Toilettenspülung · Gurgeln · Abfluss gluckert · Taucher atmet · Schlauchboot sinkt · Strohhalm blubbert
+ [43,63,204,1431], // Toilettenspülung · Schlürfen · Durstiges Trinken · Strohhalm blubbert
+ [44,271,1287], // Telefon klingelt · Handy vibriert · Papagei imitiert Telefon
+ [46,76,138,141,261,385,1440], // Tür quietscht · Quietscheente · Scheibenwischer · Bremsen quietschen · Kreide quietscht · Schaukel knarzt · Einkaufswagen eiert
+ [48,303,387,1356], // Trompete · Dudelsack · Partytröte · Elefant niest
+ [49,91,295,405], // Geige · Walgesang · E-Gitarre · Ufo landet
+ [50,108,314,321], // Schlagzeug · Gorilla trommelt · Beatboxen · Trommelwirbel
+ [51,553,641,927], // Operngesang · Schnarchen im Zug · Schlaflied summen · Spieluhr wird langsamer
+ [51,921,1329,1437], // Operngesang · Stimmbruch · Frosch singt Oper · Glas zersingen
+ [53,54,58,330,331,1356], // Niesen · Schluckauf · Husten · Räuspern · Nase putzen · Elefant niest
+ [54,1348], // Schluckauf · Ente mit Schluckauf
+ [55,325,327,997], // Gähnen · Seufzen · Keuchen · Gewichtheben
+ [56,138,193,245,793], // Zähneputzen · Scheibenwischer · Messer wetzen · Handsäge · Radieren und wegpusten
+ [57,212,375,990,1431], // Gurgeln · Ketchupflasche spritzt · Taucher atmet · Brausetablette · Strohhalm blubbert
+ [59,346,1243], // Lachen · Baby brabbelt · Weihnachtsmann
+ [60,323,346], // Baby weint · Schluchzen · Baby brabbelt
+ [61,428,663], // Herzschlag · Herzmonitor · Wanduhr tickt
+ [62,205,209,336,354,1372], // Kuss · Apfelbiss · Kaugummi platzt · Schmatzen · Matschige Schritte · Monster frisst Chips
+ [65,369,371,1390], // Applaus · Torjubel · Seilspringen · Seehund klatscht
+ [66,67,209,212,717,1428], // Ballon platzt · Popcorn poppt · Kaugummi platzt · Ketchupflasche spritzt · Korken ziehen · Pfeil mit Saugnapf
+ [68,363,366,1015], // Tischtennis · Tennisaufschlag · Billardkugeln · Gummiball hüpft
+ [68,1015,1412,1428], // Tischtennis · Gummiball hüpft · Trampolin reißt · Pfeil mit Saugnapf
+ [69,77,259,276,674,849], // Schreibmaschine · Fotoapparat · Kuli klickt · Geldautomat · Feuerzeug · Tresor knacken
+ [69,154,218,266,267], // Schreibmaschine · Bahnschranke · Nähmaschine · Drucker · Papierschredder
+ [70,218,246,266,267], // Kettensäge · Nähmaschine · Presslufthammer · Drucker · Papierschredder
+ [71,73,405,846], // Roboter · Laser · Ufo landet · Morsezeichen
+ [75,1081,1093,1229], // Flipperautomat · Kugelbahn mit Glocke · Springteufel · Jackpot
+ [76,107,1348], // Quietscheente · Hühner gackern · Ente mit Schluckauf
+ [78,160,201,202,1144,1371], // Schlüsselbund · Anker werfen · Cocktailshaker · Gläser anstoßen · Kettenrasseln · Ritter auf Treppe
+ [104,279,352,356,359,1133,1371], // Hufgetrappel · Rollkoffer auf Treppen · Stöckelschuhe · Marschieren · Stepptanz · Einbruch mit Alarm · Ritter auf Treppe
+ [108,356,654,945], // Gorilla trommelt · Marschieren · Waschmaschine hüpft · Wutanfall
+ [124,158,179,222], // Wasserhahn tropft · Ruderboot · Espressomaschine · Abfluss gluckert
+ [130,354,356,359], // Schritte im Schnee · Matschige Schritte · Marschieren · Stepptanz
+ [130,354,544,1381], // Schritte im Schnee · Matschige Schritte · Skateboard springt · Schlittschuhsturz
+ [138,151,251], // Scheibenwischer · Fahrradpumpe · Rasensprenger
+ [141,1036,1381], // Bremsen quietschen · Boxenstopp · Schlittschuhsturz
+ [144,177,274,276,428,846,861,1228], // Einparkhilfe · Mikrowelle piept · Supermarktkasse · Geldautomat · Herzmonitor · Morsezeichen · Snackautomat · Quizbuzzer
+ [146,179,218,267,651,654], // Waschstraße · Espressomaschine · Nähmaschine · Papierschredder · Staubsauger frisst Socke · Waschmaschine hüpft
+ [154,280,291,322,1137], // Bahnschranke · Bahnhofsdurchsage · Gong · Flüstern · Polizeifunk
+ [156,160,581], // Schiffshorn · Anker werfen · Schiff rammt Eisberg
+ [160,1051,1052,1394], // Anker werfen · Bauchklatscher · Wasserrutsche · Schlauchboot sinkt
+ [161,278,282,286,594], // U-Boot-Sonar · Fahrstuhl kommt an · Kirchenglocken · Triangel · Eiswagen
+ [169,279,1440], // Müllabfuhr · Rollkoffer auf Treppen · Einkaufswagen eiert
+ [177,181,274,278], // Mikrowelle piept · Toast springt hoch · Supermarktkasse · Fahrstuhl kommt an
+ [181,717,1093,1428], // Toast springt hoch · Korken ziehen · Springteufel · Pfeil mit Saugnapf
+ [187,192,205,471], // Spiegelei brutzelt · Eier aufschlagen · Apfelbiss · Biber fällt Baum
+ [193,245,409], // Messer wetzen · Handsäge · Schwertkampf
+ [198,251,660], // Dose öffnen · Rasensprenger · Spraydose schütteln
+ [198,660,717,990], // Dose öffnen · Spraydose schütteln · Korken ziehen · Brausetablette
+ [201,202,390,660], // Cocktailshaker · Gläser anstoßen · Würfeln · Spraydose schütteln
+ [205,209,336,471,1372], // Apfelbiss · Kaugummi platzt · Schmatzen · Biber fällt Baum · Monster frisst Chips
+ [212,354,1431], // Ketchupflasche spritzt · Matschige Schritte · Strohhalm blubbert
+ [228,229,430,628,1245,1412], // Reißverschluss · Klettverschluss · Pflaster abziehen · Hose reißt · Geschenk auspacken · Trampolin reißt
+ [229,257,267,391], // Klettverschluss · Papier zerknüllen · Papierschredder · Karten mischen
+ [257,266,267,793,1245], // Papier zerknüllen · Drucker · Papierschredder · Radieren und wegpusten · Geschenk auspacken
+ [274,276,861,1440], // Supermarktkasse · Geldautomat · Snackautomat · Einkaufswagen eiert
+ [276,849,861,1229,1424], // Geldautomat · Tresor knacken · Snackautomat · Jackpot · Sparschwein zerschlagen
+ [279,380,1052], // Rollkoffer auf Treppen · Achterbahn · Wasserrutsche
+ [279,544,1440], // Rollkoffer auf Treppen · Skateboard springt · Einkaufswagen eiert
+ [282,286,291,594,998], // Kirchenglocken · Triangel · Gong · Eiswagen · Boxkampf
+ [287,898,927], // Xylophon · Pianist verspielt sich · Spieluhr wird langsamer
+ [291,293,409,997], // Gong · Becken krachen · Schwertkampf · Gewichtheben
+ [313,921], // Jodeln · Stimmbruch
+ [314,319,321,425], // Beatboxen · DJ scratcht · Trommelwirbel · Sendersuche
+ [322,425,810,1137], // Flüstern · Sendersuche · Um Ruhe bitten · Polizeifunk
+ [330,810], // Räuspern · Um Ruhe bitten
+ [333,334,335], // Rülpsen · Pupsen · Bauchknurren
+ [352,356,359,371,1133], // Stöckelschuhe · Marschieren · Stepptanz · Seilspringen · Einbruch mit Alarm
+ [363,939,945,999], // Tennisaufschlag · Angstschrei · Wutanfall · Karateschrei
+ [365,366,390,392,861,1081], // Strike beim Bowling · Billardkugeln · Würfeln · Dominosteine fallen · Snackautomat · Kugelbahn mit Glocke
+ [369,894,939,941,945], // Torjubel · Publikum buht · Angstschrei · Verblüfftes Staunen · Wutanfall
+ [390,391,392,1081], // Würfeln · Karten mischen · Dominosteine fallen · Kugelbahn mit Glocke
+ [401,403,1372], // Feuerspeiender Drache · Zombie · Monster frisst Chips
+ [430,628,780], // Pflaster abziehen · Hose reißt · Hammer trifft Daumen
+ [890,1428], // Peitschenknall · Pfeil mit Saugnapf
+ [997,998,999], // Gewichtheben · Boxkampf · Karateschrei
+ [1015,1093,1412], // Gummiball hüpft · Springteufel · Trampolin reißt
+ [1229,1424,1437], // Jackpot · Sparschwein zerschlagen · Glas zersingen
+ [1329,1348,1356,1405], // Frosch singt Oper · Ente mit Schluckauf · Elefant niest · Esel beim Zahnarzt
+]
+
+// One short sound cue per active card, visible only when revealed.
+const cues={
+ 0:"Zweimal bellen, dann leise knurren.", // Hund
+ 1:"Ein langes Miau, ein kurzes hinterher.", // Katze
+ 2:"Tief muhen und den Ton hochziehen.", // Kuh
+ 3:"Ein langes Mäh mit zitternder Stimme.", // Schaf
+ 5:"Hoch ansetzen, flatternd wiehern.", // Pferd wiehert
+ 7:"Leise grollen, dann voll losbrüllen.", // Löwe brüllt
+ 8:"Kurze Uh-Laute, dann hoch kreischen.", // Affe
+ 9:"Weit ausholen, dann hoch krähen.", // Hahn
+ 11:"Heransummen und leiser wegfliegen.", // Biene
+ 12:"Zweimal hohl rufen, dann lange warten.", // Eule
+ 13:"Luft durch die Zähne zischen lassen.", // Schlange
+ 14:"Nasal grunzen, dann kurz quieken.", // Schwein
+ 15:"Helle, klagende Schreie über den Wellen.", // Möwe
+ 16:"Mit einem langen Heulen höher steigen.", // Wolf
+ 17:"Ein kurzer Wirbel aus harten Klopfern.", // Specht
+ 18:"Hoch quietschen, dann rasch klicken.", // Delfin
+ 20:"Tatü, tata im gleichmäßigen Wechsel.", // Martinshorn
+ 21:"Zweimal Gas geben, dann losbrausen.", // Motorrad
+ 22:"Schnelles Wupp-wupp über tiefem Brummen.", // Hubschrauber
+ 23:"Im Takt schnaufen, dann lang pfeifen.", // Dampflok
+ 24:"Hoch aufdrehen, im Vorbeifahren tiefer.", // Rennwagen
+ 25:"Tiefes Dröhnen schwillt beim Start an.", // Flugzeug
+ 26:"Tief und gleichmäßig tuckern.", // Traktor
+ 27:"Zwei helle Triller kurz nacheinander.", // Fahrradklingel
+ 28:"Zwei kurze, ungeduldige Huptöne.", // Autohupe
+ 29:"Erst grollen, dann nach oben pfeifen.", // Rakete
+ 30:"Ein Knall, dann rollt der Donner weg.", // Gewitter
+ 31:"Leise tippen, dann dichter prasseln.", // Regen
+ 32:"Luft mal sanft, mal pfeifend ausblasen.", // Wind heult
+ 33:"Lang anrauschen, zischend zurückweichen.", // Meeresrauschen
+ 34:"Leise rauschen, trocken knacken lassen.", // Feuer knistert
+ 36:"Schrill rasseln, ein Klaps, dann Ruhe.", // Wecker
+ 37:"Ein hohes Ding, ein tieferes Dong.", // Türklingel
+ 40:"Fein surren, bei Druck tiefer brummen.", // Bohrmaschine
+ 41:"In drei Stufen immer schneller surren.", // Mixer
+ 42:"Vom Blubbern zum hohen Pfeifton.", // Wasserkessel pfeift
+ 43:"Wasser rauscht, am Ende schlürft es.", // Toilettenspülung
+ 44:"Ring-ring, Pause, wieder ring-ring.", // Telefon klingelt
+ 46:"Lang quietschen, zum Schluss klack!", // Tür quietscht
+ 47:"Erst ticken, dann zweimal Kuckuck rufen.", // Kuckucksuhr
+ 48:"Mit den Lippen eine Fanfare tröten.", // Trompete
+ 49:"Hoch summen, den Ton vibrieren lassen.", // Geige
+ 50:"Bum, ts, klack, ts im selben Takt.", // Schlagzeug
+ 51:"Einen Vokal hoch und kräftig schmettern.", // Operngesang
+ 53:"Zweimal Luft holen, dann hatschi!", // Niesen
+ 54:"Mitten im Atem kurz hicksen.", // Schluckauf
+ 55:"Mit offenem Mund seufzend ausatmen.", // Gähnen
+ 56:"Mit kurzen Sch-Lauten schrubben.", // Zähneputzen
+ 57:"Ein rollendes R wie mit Wasser im Mund.", // Gurgeln
+ 58:"Zwei kurze Huster, ein langer hinterher.", // Husten
+ 59:"Erst kichern, dann laut losprusten.", // Lachen
+ 60:"Hell wimmern, Luft holen, losheulen.", // Baby weint
+ 61:"Immer zwei dumpfe Schläge, dann Pause.", // Herzschlag
+ 62:"Lippen spitzen und laut schmatzen.", // Kuss
+ 63:"Hörbar Luft durch die Lippen saugen.", // Schlürfen
+ 65:"Erst zögernd, dann begeistert klatschen.", // Applaus
+ 66:"In Schüben pusten, ein lauter Knall.", // Ballon platzt
+ 67:"Erst nur ein Plopp, dann ganz viele.", // Popcorn poppt
+ 68:"Ping und Pong im Wechsel, immer flotter.", // Tischtennis
+ 69:"Tasten klappern, am Ende klingelt es.", // Schreibmaschine
+ 70:"Grob knattern, beim Sägen aufheulen.", // Kettensäge
+ 71:"Abgehackt und blechern Laute formen.", // Roboter
+ 72:"Ein hohles Huuu leise verhallen lassen.", // Gespenst
+ 73:"Helle Piu-Laute, blitzschnell abwärts.", // Laser
+ 74:"Hochpfeifen, knallen und nachknistern.", // Feuerwerk
+ 75:"Kugel losschießen, dann wild bimmeln.", // Flipperautomat
+ 76:"Ein hohes Quiek und gleich noch eins.", // Quietscheente
+ 77:"Kurz surren, dann klick und klack.", // Fotoapparat
+ 78:"Viele kleine Metalltöne durcheinander.", // Schlüsselbund
+ 79:"Dreimal hohl klopfen, warten, noch mal.", // Türklopfen
+ 81:"Schnell und tief im Hals glucksen.", // Truthahn
+ 84:"Mit geschlossenem Mund tief gurren.", // Taube
+ 85:"Dreimal heiser krächzen.", // Krähe
+ 87:"Zwitschern, kurze Pausen, weiterpfeifen.", // Vogelgezwitscher
+ 91:"Tief singen, sanft auf und ab gleiten.", // Walgesang
+ 97:"Sehr hoch und ganz kurz fiepen.", // Maus piepst
+ 100:"Kurz zirpen, Pause, zweimal zirpen.", // Grille
+ 104:"Mit der Zunge im Galopp klackern.", // Hufgetrappel
+ 107:"Laut gackern, ein Ton sticht heraus.", // Hühner gackern
+ 108:"Auf die Brust trommeln und tief grunzen.", // Gorilla trommelt
+ 124:"Plipp, lange Pause, plopp.", // Wasserhahn tropft
+ 130:"Bei jedem Schritt knirscht es trocken.", // Schritte im Schnee
+ 134:"Denselben Ruf immer leiser wiederholen.", // Echo
+ 138:"Einmal wischen, kurz quietschen, zurück.", // Scheibenwischer
+ 141:"Vom Rollen ins schrille Kreischen.", // Bremsen quietschen
+ 142:"Anlassen, stottern, abrupt verstummen.", // Motor stottert
+ 144:"Immer schneller piepen, dann Dauerton.", // Einparkhilfe
+ 146:"Wasser zischt, Bürsten brummen vorbei.", // Waschstraße
+ 151:"Kurze Luftstöße, am Ende ein Zischen.", // Fahrradpumpe
+ 154:"Erst bimmeln, dann rattert der Zug.", // Bahnschranke
+ 156:"Ein langer, tiefer Ton mit viel Luft.", // Schiffshorn
+ 158:"Plätschern, tropfen, wieder eintauchen.", // Ruderboot
+ 160:"Kette rasselt, ein schwerer Platsch.", // Anker werfen
+ 161:"Ein heller Ping mit langem Echo.", // U-Boot-Sonar
+ 169:"Motor brummt, Tonne kippt und scheppert.", // Müllabfuhr
+ 177:"Leise brummen, dann dreimal piepen.", // Mikrowelle piept
+ 179:"Mahlen, brummen, tröpfeln.", // Espressomaschine
+ 181:"Leise ticken, dann ein helles Klack!", // Toast springt hoch
+ 187:"Stetig zischen, zwischendurch spritzen.", // Spiegelei brutzelt
+ 191:"Auf Holz klopfen, immer schneller.", // Gemüse hacken
+ 192:"Zweimal klopfen, knacken, platsch.", // Eier aufschlagen
+ 193:"Zwei lange, scharfe Schabgeräusche.", // Messer wetzen
+ 198:"Lasche knackt, ein kurzes Zischen.", // Dose öffnen
+ 201:"Eiswürfel im Takt klappern lassen.", // Cocktailshaker
+ 202:"Ein heller Doppelklang mit Nachhall.", // Gläser anstoßen
+ 204:"Große Schlucke, dann zufrieden seufzen.", // Durstiges Trinken
+ 205:"Laut abbeißen, knackig weiterkauen.", // Apfelbiss
+ 209:"Erst kauen, Blase pusten, dann plopp.", // Kaugummi platzt
+ 212:"Erst pff, noch mal pff, dann platsch!", // Ketchupflasche spritzt
+ 218:"Rattern, stoppen, weiterrattern.", // Nähmaschine
+ 221:"Hahn aufdrehen, prasseln, zudrehen.", // Dusche
+ 222:"Hohl gluckern, am Ende Luft einsaugen.", // Abfluss gluckert
+ 228:"Surrend hoch und wieder runter.", // Reißverschluss
+ 229:"Erst Knistern, dann ein raues Ratsch.", // Klettverschluss
+ 245:"Beim Ziehen und Schieben rau schaben.", // Handsäge
+ 246:"Dumpf und ohne Pause drauflosrattern.", // Presslufthammer
+ 251:"Im Takt zischen, dann zurückrattern.", // Rasensprenger
+ 257:"Mit jedem Knüllen leiser knistern.", // Papier zerknüllen
+ 259:"Zweimal klicken, dann kurz kritzeln.", // Kuli klickt
+ 261:"Erst kratzen, dann ganz hoch quietschen.", // Kreide quietscht
+ 266:"Hin und her surren, Papier raschelt.", // Drucker
+ 267:"Papier knirscht, der Motor ächzt.", // Papierschredder
+ 271:"Kurz brummen, Pause, länger brummen.", // Handy vibriert
+ 274:"Piep, piep, dann springt die Kasse auf.", // Supermarktkasse
+ 276:"Tasten piepen, Scheine rascheln heraus.", // Geldautomat
+ 278:"Ein heller Ton, Türen gleiten auf.", // Fahrstuhl kommt an
+ 279:"Rollen, dann über Stufen poltern.", // Rollkoffer auf Treppen
+ 280:"Ein Gong, dann blechern murmeln.", // Bahnhofsdurchsage
+ 282:"Zwei tiefe Glocken versetzt läuten.", // Kirchenglocken
+ 286:"Ein sehr helles Ting lange halten.", // Triangel
+ 287:"Kurze, helle Töne wie auf Holzstäben.", // Xylophon
+ 291:"Ein Schlag hallt tief und lange nach.", // Gong
+ 293:"Laut scheppern und lange nachzischen.", // Becken krachen
+ 295:"Verzerrt jaulen und den Ton verbiegen.", // E-Gitarre
+ 303:"Tief brummen, dann lang nasal quäken.", // Dudelsack
+ 313:"Schnell in die Kopfstimme und zurück.", // Jodeln
+ 314:"Bass, Zischen und Trommel im Wechsel.", // Beatboxen
+ 319:"Kurze Wik-wik-Laute, vor und zurück.", // DJ scratcht
+ 320:"Zweimal klopfen, dann hoch fiepen.", // Mikrofon pfeift
+ 321:"Immer schneller trommeln, dann Schluss.", // Trommelwirbel
+ 322:"Ganz leise murmeln, ohne Wörter.", // Flüstern
+ 323:"Stockend Luft holen und leise wimmern.", // Schluchzen
+ 325:"Lang ausatmen, die Stimme sinkt ab.", // Seufzen
+ 327:"In kurzen Stößen außer Atem schnaufen.", // Keuchen
+ 328:"Kleine Klacklaute in schnellen Schüben.", // Zähneklappern
+ 330:"Ein trockenes, kehliges Hm-hm.", // Räuspern
+ 331:"Schniefen und dann kräftig trompeten.", // Nase putzen
+ 333:"Einen tiefen, rauen Ton hochdrücken.", // Rülpsen
+ 334:"Locker die Lippen flattern lassen.", // Pupsen
+ 335:"Tief im Hals gluckern und rumoren.", // Bauchknurren
+ 336:"Laut kauen, die Lippen kleben zusammen.", // Schmatzen
+ 337:"Zunge am Gaumen festsaugen und lösen.", // Zunge schnalzen
+ 346:"Mit lockeren Lippen ba, da, ga mischen.", // Baby brabbelt
+ 352:"Hart und spitz auf Fliesen klackern.", // Stöckelschuhe
+ 354:"Im Takt schmatzen und klebrig saugen.", // Matschige Schritte
+ 356:"Stramm im Takt stampfen, links betonen.", // Marschieren
+ 359:"Mit den Fingern einen Rhythmus steppen.", // Stepptanz
+ 363:"Ball auftippen, stöhnen, satt treffen.", // Tennisaufschlag
+ 365:"Kugel rollt, alle Kegel poltern um.", // Strike beim Bowling
+ 366:"Ein Stoß, dann prallen Kugeln zusammen.", // Billardkugeln
+ 368:"Ein scharfer Pfiff mit rollendem R.", // Trillerpfeife
+ 369:"Erst gespannt raunen, dann losjubeln.", // Torjubel
+ 371:"Surren und Klatschen pro Sprung.", // Seilspringen
+ 375:"Tief einatmen, blubbernd ausatmen.", // Taucher atmet
+ 380:"Ratternd hoch, kreischend runter.", // Achterbahn
+ 385:"Bei jedem Schwung auf und ab knarzen.", // Schaukel knarzt
+ 387:"Kurz tröten, den Ton abwärts biegen.", // Partytröte
+ 390:"Schütteln, rollen, auf Holz klackern.", // Würfeln
+ 391:"Zwei Stapel ineinanderrattern lassen.", // Karten mischen
+ 392:"Klack für Klack in einer langen Kette.", // Dominosteine fallen
+ 401:"Knurren, dann lange wie Feuer zischen.", // Feuerspeiender Drache
+ 403:"Ein langes Stöhnen, Füße schleifen.", // Zombie
+ 405:"Ein schwebender Ton wird immer tiefer.", // Ufo landet
+ 409:"Klingen sausen, treffen sich, klirren.", // Schwertkampf
+ 425:"Zwischen dem Rauschen kurz summen.", // Sendersuche
+ 428:"Ein heller Piepton je Herzschlag.", // Herzmonitor
+ 430:"Kurz reißen, dann scharf Luft holen.", // Pflaster abziehen
+ 432:"Schnipp, schnipp, dann rauscht der Föhn.", // Haarschnitt beim Friseur
+ 464:"Wild flattern, dabei leiser werden.", // Vögel flattern auf
+ 471:"Nagen, knacken, dann kracht der Baum.", // Biber fällt Baum
+ 483:"Leise klopfen, Schale knackt, piepsen!", // Küken schlüpft
+ 544:"Rollen, abspringen, hart aufsetzen.", // Skateboard springt
+ 553:"Im Takt der ratternden Räder schnarchen.", // Schnarchen im Zug
+ 581:"Horn, langes Schrammen, Eis bricht.", // Schiff rammt Eisberg
+ 594:"Ein Glöckchen bimmelt über Motorbrummen.", // Eiswagen
+ 628:"Beim Bücken ächzen, dann ratsch!", // Hose reißt
+ 641:"Sanft summen, wiegend und immer leiser.", // Schlaflied summen
+ 651:"Saugen, stocken, dumpf weiterbrummen.", // Staubsauger frisst Socke
+ 654:"Erst schleudern, dann im Takt poltern.", // Waschmaschine hüpft
+ 660:"Metallkugel klackert, Farbe zischt.", // Spraydose schütteln
+ 663:"Langsames Tick und Tack, immer gleich.", // Wanduhr tickt
+ 674:"Mehrmals klicken, dann leise fauchen.", // Feuerzeug
+ 717:"Erst quietscht es, dann macht es plopp.", // Korken ziehen
+ 780:"Gleichmäßig klopfen, plötzlich jaulen.", // Hammer trifft Daumen
+ 793:"Schnell rubbeln, dann zweimal pusten.", // Radieren und wegpusten
+ 810:"Kurz räuspern, dann ein langes Pssst!", // Um Ruhe bitten
+ 846:"Einen hellen Ton mal kurz, mal lang.", // Morsezeichen
+ 849:"Zahlenrad klickt, schwerer Riegel fällt.", // Tresor knacken
+ 861:"Münze klirrt, Motor surrt, Tüte fällt.", // Snackautomat
+ 890:"Ein Luftzug, dann ein scharfer Knall.", // Peitschenknall
+ 894:"Tief Luft holen und lange buhen.", // Publikum buht
+ 898:"Pling, plong, schiefer Ton, Neustart.", // Pianist verspielt sich
+ 921:"Die Stimme kippt von tief zu hoch.", // Stimmbruch
+ 927:"Hell klingeln, die Pausen werden länger.", // Spieluhr wird langsamer
+ 939:"Nach Luft schnappen, dann hell schreien.", // Angstschrei
+ 941:"Kurz Luft holen, dann ein langes Ooooh!", // Verblüfftes Staunen
+ 945:"Laut stampfen und wütend kreischen.", // Wutanfall
+ 990:"Plumps ins Glas, dann fein sprudeln.", // Brausetablette
+ 997:"Angestrengt stöhnen, Metall scheppert.", // Gewichtheben
+ 998:"Gong, schnelle Fausthiebe, Gong.", // Boxkampf
+ 999:"Ein kurzes, scharfes Haa beim Ausatmen.", // Karateschrei
+ 1015:"Immer schneller und leiser aufprallen.", // Gummiball hüpft
+ 1036:"Bremsen, viermal rattern, Vollgas.", // Boxenstopp
+ 1051:"Flach aufs Wasser patschen, dann jaulen.", // Bauchklatscher
+ 1052:"Juchzend abwärts sausen, dann platsch!", // Wasserrutsche
+ 1081:"Rollen, klackern, am Ende bimmeln.", // Kugelbahn mit Glocke
+ 1093:"Leise kurbeln, plötzlich boing!", // Springteufel
+ 1133:"Leise Schritte, dann heult die Sirene.", // Einbruch mit Alarm
+ 1137:"Knacken, dumpf murmeln, wieder knacken.", // Polizeifunk
+ 1144:"Metall schleift rasselnd über Stein.", // Kettenrasseln
+ 1228:"Ein tiefer, langer Fehlerton.", // Quizbuzzer
+ 1229:"Drei helle Töne, dann regnet es Münzen.", // Jackpot
+ 1243:"Dreimal ein tiefes, fröhliches Ho.", // Weihnachtsmann
+ 1245:"Papier aufreißen, dann hörbar staunen.", // Geschenk auspacken
+ 1287:"Klingeln, krächzen, wieder klingeln.", // Papagei imitiert Telefon
+ 1329:"Das Quaken wird zum langen, hohen Ton.", // Frosch singt Oper
+ 1348:"Quaken und Hicksen im Wechsel.", // Ente mit Schluckauf
+ 1356:"Beim Tröten plötzlich niesen.", // Elefant niest
+ 1371:"Bei jedem Schritt klappert Metall.", // Ritter auf Treppe
+ 1372:"Tief knurren, laut knuspern.", // Monster frisst Chips
+ 1381:"Auf Eis schaben, rutschen, plumps!", // Schlittschuhsturz
+ 1390:"Heiser rufen, im Takt dazu klatschen.", // Seehund klatscht
+ 1394:"Luft entweicht, Wasser blubbert.", // Schlauchboot sinkt
+ 1405:"Hoch surren, Pause, laut I-ah rufen.", // Esel beim Zahnarzt
+ 1412:"Zweimal federn, dann reißt der Stoff.", // Trampolin reißt
+ 1424:"Es kracht, dann klimpern die Münzen.", // Sparschwein zerschlagen
+ 1428:"Erst sausen, dann festploppen.", // Pfeil mit Saugnapf
+ 1431:"Wie im fast leeren Glas blubbern.", // Strohhalm blubbert
+ 1437:"Ein hoher Ton, dann klirren Scherben.", // Glas zersingen
+ 1440:"Beim Rollen quietscht ein Rad im Takt.", // Einkaufswagen eiert
+}
+
+function soundTags(w){
  const text=w.toLowerCase()
  const labels=new Set(text.split(/[^a-zäöüß]+/).filter(t=>t.length>=4).map(t=>t.slice(0,5)))
  themes.forEach((pattern,k)=>{if(pattern.test(text))labels.add(k)})
  return labels
-})
-function sync(){
- if(unsaved)return
- try{
-  const data=JSON.parse(localStorage.getItem(historyKey))
-  if(data&&Array.isArray(data.used)&&data.used.every(valid)&&new Set(data.used).size===data.used.length&&Array.isArray(data.recent)&&data.recent.every(valid)){
-   state={used:data.used,recent:data.recent.slice(-12),first:valid(data.first)?data.first:-1}
-  }
- }catch{}
 }
-function persist(){
- try{localStorage.setItem(historyKey,JSON.stringify(state));unsaved=false}
- catch{unsaved=true}
-}
+// Keep stable numeric IDs for archived cards, without preparing their sounds.
+const standardIds=featured.flat().sort((a,b)=>a-b)
+const active=new Set(standardIds),ids=standardIds.slice()
+const tags=new Array(words.length)
+for(const i of standardIds)tags[i]=soundTags(words[i])
+soundGroups.forEach((g,k)=>g.forEach(i=>tags[i].add("sound"+k)))
 function overlaps(i,j){
  for(const tag of tags[i])if(tags[j].has(tag))return true
  return false
 }
+const dbKey='krach.plus.12', backupKey='krach.resume.12'
+// Read only supported fields. Recover unaffected settings if one field in
+// local storage is damaged. File imports are validated before any write.
+function preferences(value){
+ const p=value||{}
+ // Keep favorites and exclusions pointing to the same personal cards
+ // even when a damaged entry has to be skipped.
+ const own=[],remap=new Map()
+ if(Array.isArray(p.own))p.own.slice(0,500).forEach((name,index)=>{
+  if(typeof name!=='string'||!name.trim()||name.length>58)return
+  remap.set(1500+index,1500+own.length);own.push(name)
+ })
+ function list(a){
+  if(!Array.isArray(a))return []
+  const ids=a.filter(i=>Number.isInteger(i)&&i>=0).map(i=>i<1500?i:remap.get(i))
+  return [...new Set(ids.filter(i=>i!==undefined))]
+ }
+ const count=x=>Number.isSafeInteger(x)&&x>=0?x:0
+ const turns=count(p.turns)
+ return {category:0,level:0,own,stars:list(p.stars),muted:list(p.muted),
+  seconds:[30,60,90].includes(p.seconds)?p.seconds:0,
+  seats:Number.isInteger(p.seats)&&p.seats>=2&&p.seats<=12?p.seats:2,
+  matches:count(p.matches),turns,hits:Math.min(count(p.hits),turns),
+  days:Array.isArray(p.days)?p.days.filter(Number.isFinite).slice(0,12):[],
+  rounds:Array.isArray(p.rounds)?p.rounds.filter(x=>typeof x==='string').slice(0,5):[]}
+}
+let storageError=false,resume=null,clock,deadline=0,left=0
+const by=id=>document.getElementById(id)
+function read(key){try{return JSON.parse(localStorage.getItem(key))}catch{storageError=true;return null}}
+function write(key,obj){try{localStorage.setItem(key,JSON.stringify(obj))}catch{storageError=true}}
+function savePref(){write(dbKey,pref)}
+let pref=preferences(read(dbKey))
+resume=read(backupKey)
+// One rating per standard card, indexed by permanent card ID.
+const ratings=`11111111111111111111111111111111111111111111111111
+11111111111111111111111111111112111111212222221111
+11211211231233131111222112112313212111112132132312
+22222111223112121332111221112221122212211211222311
+32131313231231232211111221331132211233222311311222
+21221311232312112122211312231121131212221123212222
+12212122222231111233111111111211111111133311121332
+11223312111122111311122223222312221131221131333221
+13112233112211332322122311212123321231131211311123
+12223222233111212211213322213313222312233333232222
+23333323212323323122123211321113332231323113213122
+22113221332223231133133233232233111121112121212311
+23322332222213133322232312121123231313123211121333
+23313133221331212221122111223113112311332313231322
+12122222131212131131233331131323211232222333321213
+32221121222212223231122222223212132331313131212231
+31221331232221122221221122211211213131333332221132
+22213233123212321123211223323312222121121113113232
+22121231332221221222331332222332211333111323111132
+33122113332233133333133223213223123321113133121213
+23233131223323312223333122323112331222222222321223
+11122131322312231313331332223333331333222132111323
+13322133331333323133333232321323333322323333123223
+33223233221332111232232222112123223322333221333111
+32323223232332323123222333311212322121223221221113
+32232333312323333222231332321311123323232333232233
+33323113131331333312333332332223333333333333123233
+33321323333223333223133233333122123231232223211133
+23333323313323333331323131133333332322233231323332
+33333133333332131333332323333333231331231133321133`.replace(/\s/g,'')
+function describe(w,i){return Number(ratings[i])||2}
+// Each game draws without replacement in memory. Shuffle the difficulty
+// order too, keeping the same schedule for all teams in a match.
+function shuffled(list){
+ const result=list.slice()
+ for(let n=result.length-1;n>0;n--){
+  const j=Math.floor(Math.random()*(n+1))
+  const temp=result[j];result[j]=result[n];result[n]=temp
+ }
+ return result
+}
+const mix=(turn,order)=>order[[0,1,2,1,0,2,0,2,1][turn%9]]
+function balanced(list,turn,order){
+ const target=mix(turn,order)
+ const matching=list.filter(i=>meta[i]===target)
+ return matching.length?matching:list
+}
+function spaced(list,recent){
+ for(const prev of recent.slice().reverse()){
+  const fresh=list.filter(i=>i!==prev&&!overlaps(i,prev))
+  if(fresh.length)list=fresh
+  if(list.length===1)break
+ }
+ return list[Math.floor(Math.random()*list.length)]
+}
+// Plan the full cycle in RAM. Greedily postponing related sounds can
+// otherwise leave a cluster of them at the very end of a long game.
+function freeDeck(pool,last=-1){
+ const order=shuffled([1,2,3]),tiers=[null,[],[],[]]
+ for(const id of shuffled(pool))tiers[meta[id]].push(id)
+ const deck=pool.map((_,turn)=>{
+  const target=mix(turn,order)
+  const tier=tiers[target].length?target:order.find(k=>tiers[k].length)
+  return tiers[tier].pop()
+ })
+ const n=deck.length
+ function fits(id,pos,gap){
+  if(!pos&&valid(last)&&(id===last||overlaps(id,last)))return false
+  for(let k=Math.max(0,pos-gap);k<=Math.min(pos+gap,n-1);k++){
+   if(k!==pos&&overlaps(id,deck[k]))return false
+  }
+  return true
+ }
+ // Swap only within a tier. Check both destinations, then relax the gap
+ // for tiny or very repetitive personal packs. Always bound the search.
+ for(const gap of [9,4,1]){
+  if(n<=2*gap)continue
+  for(let i=0;i<n;i++){
+   if(fits(deck[i],i,gap))continue
+   const start=Math.floor(Math.random()*n)
+   for(let k=0;k<Math.min(n,120);k++){
+    const j=(start+k)%n
+    if(Math.abs(i-j)<=gap||meta[deck[i]]!==meta[deck[j]])continue
+    if(!fits(deck[i],j,gap)||!fits(deck[j],i,gap))continue
+    const tmp=deck[i];deck[i]=deck[j];deck[j]=tmp
+    break
+   }
+  }
+ }
+ if(n>1&&deck[0]===last)deck.push(deck.shift())
+ return deck.reverse()
+}
+function roomDeck(){
+ const deck=[],order=shuffled([1,2,3])
+ let pool=eligible().filter(i=>i<1500)
+ while(deck.length<10&&pool.length){
+  const id=spaced(balanced(pool,deck.length,order),deck)
+  deck.push(id)
+  pool=pool.filter(i=>i!==id)
+ }
+ return deck
+}
+const cardKey=text=>text.normalize('NFC').toLocaleLowerCase('de').replace(/[^\p{L}\p{N}]+/gu,'')
+const inDeck=i=>i>=1500||active.has(i)
+let meta=[],namesInDeck=[]
+function extend(){
+ words.length=tags.length=1500;ids.length=standardIds.length
+ for(const name of pref.own){ids.push(words.length);words.push(name);tags.push(soundTags(name))}
+ namesInDeck.length=1500
+ for(const id of ids)namesInDeck[id]??=cardKey(words[id])
+ meta=words.map(describe)
+ featured.forEach((row,k)=>row.forEach(i=>meta[i]=k+1))
+}
+extend()
+function eligible(){
+ // A new standard card can match a personal card in an older collection.
+ // Keep both IDs (and their stars) intact, but draw each visible name once.
+ const muted=new Set(pref.muted),seen=new Set()
+ return ids.filter(i=>{
+  if(muted.has(i))return false
+  const key=namesInDeck[i]
+  if(!key||seen.has(key))return false
+  seen.add(key)
+  return true
+ })
+}
+function gamePool(n){
+ const list=eligible()
+ const ok=[1,2,3].filter(l=>list.filter(i=>meta[i]===l).length>=n)
+ return list.filter(i=>ok.includes(meta[i]))
+}
+function roundStock(){
+ const drawn=new Set([...game.cards,...game.swaps,...game.roundIds])
+ const n=game.labels.length
+ return game.order.map(level=>{
+  const cards=game.pool.filter(i=>meta[i]===level)
+  return {level,total:cards.length,fresh:cards.filter(i=>!drawn.has(i)).length}
+ }).filter(t=>t.total>=n)
+}
+function prepareRound(){
+ game.roundIds=[]
+ const n=game.labels.length,round=Math.floor(game.turn/n)
+ const tiers=roundStock()
+ const target=mix(round,game.order)
+ // Keep teams on one level. A complete unseen round takes priority when
+ // several cards have been hidden and the scheduled tier runs short.
+ const complete=tiers.filter(t=>t.fresh>=n)
+ const candidates=complete.length?complete:tiers.filter(t=>t.fresh===Math.max(...tiers.map(v=>v.fresh)))
+ const preferred=candidates.find(t=>t.level===target)
+ const played=t=>game.cards.filter(i=>valid(i)&&meta[i]===t.level).length
+ game.level=(preferred||candidates.sort((a,b)=>played(a)-played(b))[0]).level
+}
+function canSwap(){
+ if(!game||!game.jokers[game.turn%game.labels.length])return false
+ const n=game.labels.length,tiers=roundStock()
+ const available=tiers.find(t=>t.level===game.level)?.fresh||0
+ const otherRounds=tiers.filter(t=>t.level!==game.level).reduce((sum,t)=>sum+Math.floor(t.fresh/n),0)
+ const remainingRounds=game.rounds-1-Math.floor(game.turn/n)
+ const reserved=n-1-game.turn%n+n*Math.max(0,remainingRounds-otherRounds)
+ return available>=reserved+game.jokers.filter(Boolean).length
+}
 function pick(){
- sync()
- if(state.used.length===words.length)state.used=[]
- const used=new Set(state.used)
- const available=ids.filter(i=>!used.has(i))
- // Pick uniformly from the least similar available cards, relaxing only when needed.
- let choices=available
- for(const prev of state.recent.slice().reverse()){
-  const different=choices.filter(i=>i!==prev&&!overlaps(i,prev))
-  if(different.length)choices=different
-  if(choices.length===1)break
+ pause()
+ if(!game){
+  if(!freeDraw?.length)freeDraw=freeDeck(eligible(),current)
+  if(!freeDraw.length)return goHome(true)
+  current=freeDraw.pop()
+ }else{
+  if(!game.level)prepareRound()
+  const allowed=game.pool.filter(i=>meta[i]===game.level&&!game.roundIds.includes(i))
+  if(!allowed.length)return goHome(true)
+  const drawn=new Set([...game.cards,...game.swaps])
+  const unseen=allowed.filter(i=>!drawn.has(i))
+  const options=unseen.length?unseen:allowed
+  const recent=[...game.swaps,...game.cards,...game.roundIds].filter(valid).slice(-30)
+  current=spaced(options,recent)
+  game.roundIds.push(current)
  }
- if(!state.used.length){
-  const fresh=choices.filter(i=>i!==state.first&&i!==state.recent[state.recent.length-1])
-  choices=fresh.length?fresh:available.filter(i=>i!==state.first&&i!==state.recent[state.recent.length-1])
- }
- current=choices[Math.floor(Math.random()*choices.length)]
- if(!state.used.length)state.first=current
- state.used.push(current)
- state.recent=[...state.recent,current].slice(-12)
- persist()
+ left=(game?.seconds||0)*1000
  draw('open')
 }
-let game=null
+let game=null,previous=-1
 const defaults=['Blitz','Echo','Bass','Funk']
-let previous=-1
-function safeName(value){
- return value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+function safeName(value){return String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')}
+function actingTip(id){
+ return '<p>'+safeName(cues[id]||'Nur Geräusche. Der Kern zählt.')+'</p>'
 }
-function teamNames(){
- return game.scores.map((_,i)=>safeName(game.labels?.[i]||defaults[i]))
-}
-function correction(){
- if(!game.turn||typeof game.hit!=='boolean')return ''
- const i=(game.turn-1)%game.scores.length
- return action('correct',teamNames()[i]+(game.hit?' · Treffer zurücknehmen':' · Treffer nachtragen'),'plain')
-}
-function showInputs(n){
- body.querySelectorAll('input').forEach((input,i)=>input.disabled=i>=n)
-}
+function teamNames(){return game.labels.map(safeName)}
 const action=(id,label,style='go')=>'<button data-act="'+id+'" class="'+style+'">'+label+'</button>'
+const minor=(id,label)=>action(id,label,'plain')
+const back=()=>action('home','Zurück','skip')
+const select=(id,label,opts,val)=>'<label>'+label+'<select id="'+id+'">'+opts.map(([k,v])=>'<option value="'+k+'" '+(k===val?'selected':'')+'>'+v+'</option>').join('')+'</select></label>'
+const pairs=a=>a.map(x=>[x,x])
+function board(){
+ const best=Math.max(...game.scores)
+ return '<div class="board">'+game.scores.map((n,i)=>'<div class="'+((game.turn===game.labels.length*game.rounds?n===best:i===game.turn%game.scores.length)?'active':'')+'">'+teamNames()[i]+' <b>'+n+'</b></div>').join('')+'</div>'
+}
+// Track the exact remaining milliseconds, rounding only the visible clock.
+function pause(){
+ if(deadline)left=Math.max(0,deadline-Date.now())
+ deadline=0;clearInterval(clock)
+}
+function tick(){
+ if(mode!=='open'||!game?.seconds)return
+ left=Math.max(0,deadline-Date.now())
+ const timer=by('time'),seconds=Math.ceil(left/1000)
+ const label=seconds?seconds+' s':'Zeit um!'
+ if(timer.textContent!==label)timer.textContent=label
+ timer.className=seconds<=5?'urgent':''
+ if(!seconds){
+  pause();timer.className='expired';timer.setAttribute('role','alert');saveView()
+ }
+}
+// This is the only durable game representation. Never serialize the
+// in-memory deck, a card ID, an undo target or a list of drawn cards.
+function scoreOnly(snapshot){
+ if(!snapshot?.game)return null
+ const {seats,labels,rounds,scores,turn,log,seconds,jokers,offset,order,level,legacy,archived}=snapshot.game
+ return {view:snapshot.view==='result'?'result':'pass',
+  game:{seats,labels,rounds,scores,turn,log,seconds,jokers,offset,order,level:turn%labels.length?level:0,legacy,archived}}
+}
 function saveView(){
- try{
-  if(mode==='home'||mode==='setup')sessionStorage.removeItem(sessionKey)
-  else sessionStorage.setItem(sessionKey,JSON.stringify({id:current,previous,view:mode==='open'?'hidden':mode,game}))
- }catch{try{sessionStorage.removeItem(sessionKey)}catch{}}
+ if(!game||!['open','hidden','pass','result','review'].includes(mode))return
+ const view=mode==='open'?'hidden':mode==='review'?(game.turn===game.labels.length*game.rounds?'result':'pass'):mode
+ resume={id:current,view,game,left}
+ const saved=scoreOnly(resume)
+ write(backupKey,saved)
+ try{sessionStorage.setItem(sessionKey,JSON.stringify(storageError?saved:{useResume:true}))}catch{storageError=true}
 }
 function display(html,buttons){
- body.innerHTML=html
- foot.innerHTML=buttons
- saveView()
+ stayAwake()
+ body.innerHTML=html;foot.innerHTML=buttons;saveView()
+ if(storageError)foot.insertAdjacentHTML('beforeend','<small role="alert">Speichern eingeschränkt. Sichere deinen Stand vor dem Schließen.</small>')
  window.scrollTo(0,0)
+ const title=body.querySelector('h2,h1')
+ if(title){title.tabIndex=-1;title.focus({preventScroll:true})}
 }
-function board(){
- const names=teamNames()
- const best=Math.max(...game.scores)
- return '<div class="board">'+game.scores.map((n,i)=>'<div class="'+((mode==='result'?n===best:i===game.turn%game.scores.length)?'active':'')+'">'+names[i]+' <b>'+n+'</b></div>').join('')+'</div>'
+function dots(log,length){
+ return '<div class="dots" aria-label="'+log.filter(Boolean).length+' Treffer nach '+log.length+' von '+length+' Karten">'+Array.from({length},(_,i)=>'<span aria-hidden="true" class="'+(i>=log.length?'':log[i]?'yesDot':'noDot')+'">'+(i>=log.length?'':log[i]?'✓':'×')+'</span>').join('')+'</div>'
+}
+function recap(){
+ const rows=game.log.map((hit,i)=>{
+  if(i<(game.legacy||0))return ''
+  const card=game.cards?.[i]
+  const label='Runde '+(1+Math.floor(i/game.labels.length))+' · '+teamNames()[i%game.labels.length]
+  const prompt=valid(card)?'<small>'+label+'</small>'+safeName(words[card]):label
+  return '<button class="scoreRow" data-act="fix'+i+'"><span>'+prompt+'</span><span class="'+(hit?'good':'')+'">'+(hit?'✓ Treffer':'Gepasst')+'</span></button>'
+ }).join('')
+ return display('<strong>Punkte</strong><h2>Wertungen prüfen</h2>'+board()+'<p>Tippe auf einen Zug, um die Wertung zu ändern.</p>'+(game.legacy?'<p>Frühere Züge aus Version 11 sind nur als Punktestand gespeichert.</p>':'')+rows,action('closeReview','Zurück zur Partie'))
+}
+const shelfOptions=()=>[["Eigene",pref.own],["Favoriten",pref.stars],["Ausgeblendet",pref.muted]].map(([label,list],i)=>[i,label+' · '+list.length])
+function collection(){
+ display('<strong>Meine Sammlung</strong><h2>Meine Karten</h2><label><input id="idea" maxlength="58" placeholder="z. B. Piepender Kühlschrank" aria-label="Neuer Begriff"></label><div id="warning" role="alert"></div>'+action('add','Karte hinzufügen')+'<p>Eigene Karten mischen wir im freien Spiel und im Teamspiel mit. Bei „Mehrere Handys“ bleiben sie privat.</p>'+select('shelf','Zeigen',shelfOptions(),shelf)+'<div id="library"></div>','<input type="file" id="pack" hidden accept=".json"><small>Teile alle eingeblendeten eigenen Karten ohne Spielstände oder Namen.</small><div class="duo">'+action('sendPack','Paket teilen','mint')+action('loadPack','Paket laden','skip')+'</div>'+back())
+ by('shelf').onchange=()=>{shelf=Number(by('shelf').value);renderShelf()}
+ by('idea').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)play('add')}
+ renderShelf()
+}
+let shelf=0
+function renderShelf(){
+ const items=[pref.own.map((_,i)=>1500+i),pref.stars,pref.muted][shelf]
+ by('library').innerHTML=items.map(i=>{
+ const hidden=pref.muted.includes(i)
+ if(!inDeck(i))return action((shelf===1?'unstar':'restore')+i,'<span>'+safeName(words[i])+' · Archiv</span><span>Entfernen</span>','scoreRow')
+ const op=shelf===1?'unstar':hidden?'restore':'hideCard'
+ const label=shelf===1?'Entfernen':hidden?'Einblenden':'Ausblenden'
+ return action(op+i,'<span>'+safeName(words[i])+'</span><span>'+label+'</span>','scoreRow')
+ }).join('')||'<p>' + ['Hier erscheinen deine eigenen Karten.','Tippe beim Spielen auf den Stern, um eine Karte zu merken.','Alle Karten sind eingeblendet.'][shelf]+'</p>'
+}
+function updateLibrary(id){
+ const [,op,value]=id.match(/^(unstar|restore|hideCard)(\d+)$/)
+ const i=Number(value)
+ if(op==='unstar')pref.stars=pref.stars.filter(x=>x!==i)
+ else if(op==='restore')pref.muted=pref.muted.filter(x=>x!==i)
+ else if(!pref.muted.includes(i))pref.muted.push(i)
+ savePref()
+ const options=by('shelf').options
+ if(options)for(const [index,label] of shelfOptions())options[index].textContent=label
+ renderShelf()
+}
+function checkPool(){
+ const n=Number(by('count').value)
+ const list=eligible()
+ const sizes=[1,2,3].map(l=>list.filter(i=>meta[i]===l).length).filter(x=>x>=n)
+ const total=sizes.reduce((a,b)=>a+b,0)
+ const need=n*Number(by('rounds').value)
+ const note=!total?'Blendet mehr Karten ein.':sizes.reduce((a,x)=>a+Math.floor(x/n),0)<Number(by('rounds').value)?'Karten werden sich wiederholen.':total<need+n||sizes.some(size=>size<2*n)?'Joker sind eventuell eingeschränkt.':''
+ by('poolInfo').textContent=total+ ' Karten · '+need+' Züge. '+note
+}
+
+
+function setup(){
+ const saved=resume?.game?action('resume',resume.view==='result'?'Letzter Endstand':'Partie fortsetzen','skip'):''
+ const title='<strong>Teamspiel</strong><h2>Wer spielt mit?</h2>'+saved
+ if(!gamePool(2).length)return display(title+'<p>Blendet mehr Karten ein, um ein Teamspiel zu starten.</p>',action('unhide','Karten einblenden')+back())
+ display(title+'<p>Ab zwei pro Team. Euer Team rät.</p>'+select('count','Teams',pairs([2,3,4]),2)+seats().replace('Personen','Je Team')+select('rounds','Runden',pairs([3,5,7]),3)+select('seconds','Zeit pro Zug',[[0,'Ohne Uhr'],[30,'30 s'],[60,'60 s'],[90,'90 s']],pref.seconds)+'<small>Teamnamen · optional</small><div class="aliases">'+defaults.map((n,i)=>'<input maxlength="14" aria-label="Team '+(i+1)+'" placeholder="'+n+'" '+(i>=2?'disabled':'')+'>').join('')+'</div><p>Ein Joker pro Team, solange Ersatz da ist.</p><div id="poolInfo" aria-live="polite"></div><div id="warning" role="alert"></div>',action('start','Teams anzeigen')+back())
+ by('count').onchange=()=>{body.querySelectorAll('input').forEach((el,i)=>el.disabled=i>=+by('count').value);checkPool()}
+ by('rounds').onchange=checkPool;checkPool()
+}
+function start(){
+ const n=+by('count').value, rounds=+by('rounds').value
+ const labels=Array.from(body.querySelectorAll('input')).slice(0,n).map((el,i)=>el.value.trim()||defaults[i])
+ if(new Set(labels.map(x=>x.toLowerCase())).size<n){by('warning').textContent='Bitte wählt unterschiedliche Teamnamen.';return}
+ const pool=gamePool(n)
+ if(!pool.length){by('warning').textContent='Zu wenige passende Karten. Blendet unter „Meine Karten“ Karten wieder ein.';return}
+ if(resume?.game&&resume.view!=='result'&&!confirm('Gespeicherte Partie durch eine neue ersetzen?'))return
+ pref.seats=Number(by('seats').value)||2;pref.seconds=+by('seconds').value;savePref()
+ game={order:shuffled([1,2,3]),swaps:[],seats:pref.seats,cards:[],roundIds:[],labels,rounds,scores:labels.map(()=>0),turn:0,log:[],pool,seconds:pref.seconds,jokers:labels.map(()=>true),level:0}
+ current=-1;draw('pass')
 }
 function draw(view){
- mode=view
+ pause();mode=view
  const names=game?teamNames():defaults
- if(view==='home')return display(art+'<h1>KRACH!</h1><p>Mach ein Geräusch. Wer errät es?</p>',action('free','Freies Spiel')+action('setup','Teamspiel','purple'))
- if(view==='setup'){
-  const select=(title,opts)=>'<label>'+title+'<select>'+opts.map(n=>'<option>'+n+'</option>').join('')+'</select></label>'
-  const inputs=defaults.map((name,i)=>'<input maxlength="14" autocomplete="off" aria-label="Name für Team '+(i+1)+'" placeholder="'+name+'" '+(i>=2?'disabled':'')+'>').join('')
-  display('<strong>Teamspiel</strong><h2>Wer spielt mit?</h2><p>Mindestens zwei Personen je Team. Nur das eigene Team rät.</p>'+select('Teams',[2,3,4])+select('Runden',[3,5,7])+'<small>Teamnamen · optional</small><div class="aliases">'+inputs+'</div><div role="alert" id="warning"></div><p>Eine Karte pro Team und Runde. Jeder Treffer bringt einen Punkt.</p>',action('start','Teams anzeigen')+action('home','Zurück','skip'))
-  body.querySelectorAll('select')[0].onchange=e=>showInputs(Number(e.target.value))
-  return
+ if(view==='home'){
+  const count=eligible().length
+  const badge=count===1?'1 Karte':count+' Karten · Frisch gemischt'
+  const modes=action('free','Freies Spiel')+action('setup','Teamspiel','purple')+action('netIntro','Mehrere Handys','go mint')
+  const info=count?'<small>'+badge+'</small>':minor('unhide','Alle Karten ausgeblendet · Karten einblenden')
+  return display(art+'<h1>KRACH!</h1><p>Du machst Krach. Wer rät’s?</p>'+info,modes+'<div class="extraLinks">'+minor('stats','Statistik · Karten · Sicherung')+'</div>')
  }
+ if(view==='setup')return setup()
+
+ if(view==='own')return collection()
+ if(view==='stats'){
+ return display('<h2>Deine Statistik</h2><div class="board"><div>Partien <b>'+pref.matches+'</b></div><div>Treffer <b>'+pref.hits+'</b></div><div>Züge <b>'+pref.turns+'</b></div><div>Favoriten <b>'+pref.stars.length+'</b></div></div><p>Wochenziel · '+Math.min(3,weekly())+' / 3 Partien</p>'+pref.rounds.map(r=>'<p>'+safeName(r)+'</p>').join('')+'<small>Nur in diesem Browser gespeichert. Für ein anderes Gerät Sicherung exportieren und dort laden. Enthält Teamnamen und eigene Karten.</small><input type="file" id="file" hidden accept=".json"><div id="warning" role="alert"></div>',action('own','Meine Karten','purple')+action('export','Sicherung herunterladen','skip')+minor('import','Sicherung laden')+back())
+ }
+ if(view==='empty')return display('<h2>Alle Karten ausgeblendet</h2>',action('undo','Ausblenden rückgängig')+action('unhide','Karten einblenden','skip')+minor('home','Hauptmenü'))
+ if(view==='review')return recap()
+ const corrections=game?.turn?minor('review','Wertungen prüfen · '+game.turn+(game.turn===1?' Zug':' Züge')):''
  if(view==='result'){
-  const leaders=names.filter((_,i)=>game.scores[i]===Math.max(...game.scores))
-  return display('<strong>Endstand</strong><h2>'+(leaders.length===1?'Team '+leaders[0]+' gewinnt!':'Gleichstand!')+'</h2>'+board()+'<p>'+(leaders.length===1?'Starker Auftritt!':'Gemeinsam vorn · '+leaders.join(' & '))+'</p>',action('again','Revanche')+action('home','Hauptmenü','skip')+correction())
+ const leaders=names.filter((_,i)=>game.scores[i]===Math.max(...game.scores))
+ return display('<strong>Endstand</strong><h2>'+(leaders.length===1?'Team '+leaders[0]+' gewinnt!':'Gleichstand!')+'</h2>'+board()+(leaders.length===1?award(game.log.filter((_,i)=>i%names.length===game.scores.indexOf(Math.max(...game.scores)))):'')+'<p>'+(leaders.length===1?'Starker Auftritt!':'Sieg geteilt · '+leaders.join(' & '))+'</p>',action('again','Revanche')+action('home','Hauptmenü','skip')+corrections)
  }
- const team=game?'Team '+names[game.turn%game.scores.length]:''
- const title=game?'<strong>Runde '+(1+Math.floor(game.turn/game.scores.length))+' / '+game.rounds+'</strong>':''
- if(view==='open')return display(title+'<article><strong>'+(team||'Nur für dich')+'</strong><h2>'+words[current]+'</h2></article><p>'+(game?'Mach das Geräusch für dein Team vor.':'Mach das Geräusch vor. Die anderen raten.')+'</p>',game?action('hit','Erraten · +1')+action('miss','Passen · 0 Punkte','skip'):action('pass','Handy weitergeben')+action('skip','Überspringen','skip')+(valid(previous)?action('undo','Zur vorigen Karte','plain'):''))
+ const team=game?'Team '+names[game.turn%names.length]:''
+ const title=game?'<strong>Runde '+(1+Math.floor(game.turn/names.length))+' / '+game.rounds+'</strong>':''
+ if(view==='open'){
+ const joker=canSwap()
+ const buttons=game?action('hit','Erraten · +1')+action('miss','Passen · 0 Punkte','skip')+(joker?minor('joker','Joker · Karte tauschen'):''):action('pass','Handy weitergeben')+(eligible().length>1?action('skip','Überspringen','skip'):'')+(valid(previous)?minor('undo',pref.muted.includes(previous)?'Ausblenden rückgängig':'Zur vorigen Karte'):'')
+ display(title+'<article><strong>'+(team||'Nur für dich')+'</strong><h2>'+safeName(words[current])+'</h2></article>'+(game?.seconds?'<strong id="time" role="timer" aria-label="Restzeit"></strong>':'')+actingTip(current)+'<div class="tools">'+minor('star',pref.stars.includes(current)?'★ Favorit':'☆ Merken')+(!game?minor('mute','Ausblenden'):'')+'</div>',buttons)
+ if(game?.seconds){deadline=Date.now()+left;clock=setInterval(tick,100);tick()}
+ return
+ }
  if(view==='hidden')return display(title+'<h2>Karte verdeckt</h2><p>'+(team||'Du')+' '+(game?'ist':'bist')+' noch dran.</p>',action('show','Wieder anzeigen'))
- if(game)return display(title+'<h2>'+team+'</h2>'+board()+'<p>'+(game.turn?'Handy an '+team+' weitergeben.':'Teilt euch auf die angezeigten Teams auf. '+team+' beginnt.')+' Wechselt euch beim Vormachen ab.</p>',action('card','Karte aufdecken')+correction())
+ if(game)return display(title+'<h2>'+team+'</h2>'+board()+'<p>'+(game.turn?'Handy an '+team+' weitergeben.':'Teilt euch auf. '+team+' beginnt.')+' '+person(game)+' macht vor.</p>',action('card','Karte aufdecken')+corrections)
  display(art+'<h2>Du bist dran!</h2><p>Halte das Handy so, dass nur du die Karte siehst.</p>',action('card','Karte aufdecken'))
 }
-function play(id){
- switch(id){
-  case 'setup':draw('setup');break
-  case 'start':{
-   const [count,rounds]=Array.from(body.querySelectorAll('select'),s=>Number(s.value))
-   const inputs=body.querySelectorAll('input')
-   const labels=defaults.slice(0,count).map((name,i)=>inputs[i]?.value?.trim()||name)
-   if(new Set(labels.map(n=>n.toLowerCase())).size<count){
-    document.getElementById('warning').textContent='Bitte wählt unterschiedliche Teamnamen.'
-    return
-   }
-   game={scores:Array(count).fill(0),rounds,turn:0,labels}
-   draw('pass');break
-  }
-  case 'correct':{
-   if(!game?.turn||!['pass','result'].includes(mode)||typeof game.hit!=='boolean')return
-   game.scores[(game.turn-1)%game.scores.length]+=game.hit?-1:1
-   game.hit=!game.hit
-   draw(mode);break
-  }
-  case 'again':delete game.hit;game.turn=0;game.scores.fill(0);current=-1;draw('pass');break
-  case 'hit':case 'miss':
-   if(mode!=='open'||!game)return
-   game.hit=id==='hit'
-   if(game.hit)game.scores[game.turn%game.scores.length]++
-   current=-1
-   draw(++game.turn===game.rounds*game.scores.length?'result':'pass');break
-  case 'home':goHome();break
-  case 'pass':previous=-1;draw('pass');break
-  case 'show':draw('open');break
-  case 'undo':
-   if(!game&&mode==='open'&&valid(previous)){current=previous;previous=-1;draw('open')}
-   break
-  case 'skip':previous=current;pick();break
-  case 'free':case 'card':previous=-1;pick();break
- }
+function weekly(){
+ const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-(d.getDay()+6)%7)
+ return pref.days.filter(t=>t>=+d).length
 }
-foot.addEventListener('click',event=>{
- const button=event.target.closest('button')
- if(!button||performance.now()-lastTap<360)return
- lastTap=performance.now()
- play(button.dataset.act)
-})
-function goHome(force=false){
- if(help.open)help.close()
- if(!force&&game&&mode!=='result'){
-  cover()
-  document.getElementById('leave').showModal()
+function record(correction=false){
+ if(!correction){pref.matches++;pref.turns+=game.turn;pref.hits+=game.log.filter(Boolean).length;pref.days=[Date.now(),...pref.days].slice(0,12);pref.rounds.unshift('')}
+ pref.rounds[0]=game.labels.map((x,i)=>x+' '+game.scores[i]).join(' · ')
+ pref.rounds=pref.rounds.slice(0,5);savePref()
+}
+function play(id){
+ if(id==='netIntro')return roomIntro()
+ if(id.startsWith('net'))return onlineAction(id)
+ if(id==='sendPack')return sendPack()
+ if(id==='loadPack'){by('pack').value='';by('pack').onchange=loadPack;by('pack').click();return}
+ if(id.startsWith('guide')){
+  if(id==='guide3')return goHome(true)
+  return guide(Number(id.slice(-1)))
+ }
+ if(/^(unstar|restore|hideCard)\d+$/.test(id))return updateLibrary(id)
+ if(id.startsWith('fix')&&mode==='review'){
+  const i=+id.slice(3),delta=game.log[i]?-1:1
+  game.log[i]=!game.log[i];game.scores[i%game.labels.length]+=delta
+  if(!game.archived&&game.turn===game.labels.length*game.rounds){pref.hits=Math.min(pref.turns,Math.max(0,pref.hits+delta));record(true)}
+  draw('review')
+  const row=body.querySelector('[data-act="fix'+i+'"]')
+  if(row)row.focus()
   return
  }
- game=null
- previous=-1
- current=-1
- draw('home')
+ switch(id){
+ case 'unhide':shelf=2;return draw('own')
+ case 'setup':case 'own':case 'stats':case 'review':return draw(id)
+ case 'closeReview':return draw(game.turn===game.labels.length*game.rounds?'result':'pass')
+ case 'resume':return restore(resume)
+ case 'add':{
+ const w=by('idea').value.trim(),key=cardKey(w)
+ if(!key){by('warning').textContent='Gib einen Begriff mit Buchstaben oder Zahlen ein.';return}
+ const duplicate=ids.find(i=>namesInDeck[i]===key)
+ if(duplicate!==undefined){
+  by('warning').textContent=pref.muted.includes(duplicate)?'Schon vorhanden. Unter „Ausgeblendet“ kannst du die Karte einblenden.':'Diese Karte ist schon im Stapel.'
+  return
+ }
+ if(pref.own.length>=500){by('warning').textContent='Du hast bereits 500 eigene Karten.';return}
+ shelf=0;pref.own.push(w);extend();savePref();draw('own');by('warning').textContent='Karte hinzugefügt.';by('idea').focus();return}
+ case 'export':return download()
+ case 'import':by('file').onchange=importData;by('file').click();return
+ case 'star':{
+ const on=pref.stars.includes(current)
+ pref.stars=on?pref.stars.filter(i=>i!==current):[...pref.stars,current]
+ savePref();body.querySelector('[data-act="star"]').textContent=on?'☆ Merken':'★ Favorit';return}
+ case 'mute':
+ if(game||mode!=='open'||!valid(current))return
+ previous=current
+ if(!pref.muted.includes(current))pref.muted.push(current)
+ savePref();return eligible().length?pick():draw('empty')
+ case 'start':return start()
+ case 'joker':if(mode!=='open'||!canSwap())return;game.swaps.push(current);game.jokers[game.turn%game.labels.length]=false;pause();return pick()
+ case 'again':{
+ const pool=gamePool(game.labels.length)
+ if(!pool.length){goHome(true);shelf=2;return draw('own')}
+ game.pool=pool
+ game.order=shuffled([1,2,3])
+ }
+ game.offset=((Number(game.offset)||0)+game.rounds)%(game.seats||2)
+ game.archived=false;game.legacy=0;game.turn=0;game.log=[];game.cards=[];game.swaps=[];game.roundIds=[];game.jokers.fill(true);game.scores.fill(0);game.level=0;current=-1;return draw('pass')
+ case 'hit':case 'miss':
+ if(mode!=='open'||!game)return
+ if(!game.cards)game.cards=Array(game.turn).fill(null)
+ game.cards.push(current)
+ game.log.push(id==='hit')
+ if(id==='hit')game.scores[game.turn%game.labels.length]++
+ current=-1;game.turn++
+ if(game.turn%game.labels.length===0)game.level=0
+ if(game.turn===game.rounds*game.labels.length){record();draw('result')}else draw('pass')
+ return
+ case 'home':return goHome()
+ case 'pass':previous=-1;if(!eligible().length)return goHome(true);return draw('pass')
+ case 'show':return draw('open')
+ case 'undo':{
+ if(game||!['open','empty'].includes(mode)||!valid(previous))return
+ if(pref.muted.includes(previous)){
+  pref.muted=pref.muted.filter(i=>i!==previous);savePref()
+ }
+ // Return the replacement to the top, even across a shuffle boundary.
+ if(mode==='open')freeDraw.push(current)
+ current=previous;previous=-1
+ return draw('open')}
+ case 'skip':previous=current;break
+ case 'free':freeDraw=null;current=previous=-1;break
+ case 'card':previous=-1;break
+ default:return
+ }
+ if(!game&&!eligible().length){goHome(true);shelf=2;return draw('own')}
+ pick()
 }
-function cover(){if(mode==='open')draw('hidden')}
-function showRules(){cover();help.showModal()}
-document.addEventListener('visibilitychange',()=>{if(document.hidden)cover()})
-window.addEventListener('pagehide',cover)
-// Map unchanged cards from the former 450-card deck to the new deck.
-const legacyIds=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,-1,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,-1,96,97,98,99,100,101,102,-1,103,104,105,106,107,-1,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,-1,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,-1,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,-1,203,204,205,206,207,208,209,210,211,212,213,214,-1,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,-1,230,231,232,233,234,235,236,237,238,239,240,241,-1,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,-1,259,260,261,262,263,264,265,266,267,268,269,270,271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,302,303,304,305,-1,306,307,308,309,310,311,312,313,314,315,316,317,318,-1,320,-1,321,322,323,324,325,326,327,328,329,330,331,332,333,334,335,336,337,338,339,340,341,-1,343,-1,345,346,347,-1,349,-1,351,352,353,354,355,356,-1,357,358,359,360,361,362,363,364,365,366,367,368,369,370,371,372,373,-1,375,376,377,378,-1,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,-1,-1,400,401,402,403,404,405,406,407,408,409,410,-1,412,413,414,-1,416,-1,417,418,419,420,421,-1,422,423,424,425,426,427,-1,428,-1,430,431,-1,432,433,434]
-function init(){
- sync()
- try{
-  const data=JSON.parse(sessionStorage.getItem(sessionKey))
-  const g=data?.game
-  if(g&&Array.isArray(g.scores)&&[2,3,4].includes(g.scores.length)&&[3,5,7].includes(g.rounds)&&Number.isInteger(g.turn)&&g.turn>=0&&g.scores.every(n=>Number.isInteger(n)&&n>=0&&n<=g.rounds)){
-   const end=g.scores.length*g.rounds
-   if((data.view==='result'&&g.turn===end)||(g.turn<end&&(data.view==='pass'||(data.view==='hidden'&&valid(data.id))))){
-    if(!Array.isArray(g.labels)||g.labels.length!==g.scores.length||!g.labels.every(n=>typeof n==='string'&&n.length<=14))delete g.labels
-    game=g;current=data.view==='hidden'?data.id:-1
-    return draw(data.view)
-   }
+function tap(event){
+ const b=event.target.closest('button[data-act]')
+ if(!b)return
+ const id=b.dataset.act,now=performance.now()
+ // Guard scoring and repeated taps without swallowing a fast tap on a
+ // different navigation button, e.g. Rematch followed by Reveal.
+ const score=/^(hit|miss|joker|mute|skip|netHit|netMiss|netSkip|fix[0-9]+)$/.test(id)
+ // The next player must not be exposed by a second tap on the same spot.
+ if(lastTap&&now-lastTap.at<340&&/^(hit|miss|pass)$/.test(lastTap.id)&&/^(card|again)$/.test(id))return
+ if(lastTap&&now-lastTap.at<160&&(id===lastTap.id||event.detail>1||score))return
+ lastTap={id,at:now}
+ play(id)
+}
+foot.addEventListener('click',tap);body.addEventListener('click',tap)
+function goHome(force=false){
+ if(mode==='room')clearRoom()
+ if(help.open)help.close()
+ if(!force&&game&&game.turn<game.rounds*game.labels.length){cover();by('leave').showModal();return}
+ try{sessionStorage.removeItem(sessionKey)}catch{storageError=true}
+ if(resume?.view==='result')resume=scoreOnly(resume)
+ freeDraw=null;game=null;current=previous=-1;draw('home')
+}
+function cover(){
+ if(mode==='open')draw('hidden')
+ if(mode==='room'&&revealed){revealed=false;roomScreen()}
+}
+function showRules(){cover();by('practice').hidden=mode!=='home';help.showModal()}
+function suspend(){
+ clearTimeout(pollTimer)
+ cover();stayAwake()
+}
+function wake(){
+ if(document.hidden)return
+ if(remote)contact('poll')
+ stayAwake()
+}
+document.addEventListener('visibilitychange',()=>document.hidden?suspend():wake())
+window.addEventListener('pagehide',suspend)
+window.addEventListener('pageshow',event=>{if(event.persisted)wake()})
+window.addEventListener('online',wake)
+function restore(data){
+ if(!data?.game)return goHome(true)
+ const g=data.game
+ if(!g.pool){
+  // A reload resumes the score with a new deck. A pause in this tab
+  // keeps the live hand, timer and review rows in RAM.
+  const pool=gamePool(g.labels.length)
+  if(data.view!=='result'&&!pool.length){
+   goHome(true);shelf=2;return draw('own')
   }
-  if(data&&!g&&valid(data.id)&&['pass','hidden'].includes(data.view)){
-   previous=data.view==='hidden'&&valid(data.previous)?data.previous:-1
-   current=data.id
-   return draw(data.view)
-  }
- }catch{}
+  const level=pool.some(i=>meta[i]===g.level)?g.level:0
+  game={...g,pool,order:g.order||[1,2,3],level,cards:Array(g.turn).fill(null),swaps:[],roundIds:[]}
+ }else game=g
+ current=data.id??-1;previous=-1;left=data.left||0;draw(data.view)
+}
+function backupData(){
+ return {version:13,pref,resume:scoreOnly(resume)}
+}
+function download(){
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(backupData())],{type:'application/json'}))
+ a.download='Krach-Sicherung.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}
+function validResume(r){
+ const g=r?.game,n=g?.labels?.length
+ return Array.isArray(g?.labels)&&g.labels.every(x=>typeof x==='string'&&x.length<=14)
+  &&!g.coop&&[2,3,4].includes(n)&&[3,5,7].includes(g.rounds)
+  &&Array.isArray(g.scores)&&g.scores.length===n&&g.scores.every(x=>Number.isInteger(x)&&x>=0&&x<=g.rounds)
+  &&Number.isInteger(g.turn)&&g.turn>=0&&g.turn<=n*g.rounds
+  &&Array.isArray(g.log)&&g.log.length===g.turn&&g.log.every(x=>typeof x==='boolean')
+  &&g.scores.every((score,k)=>score===g.log.filter((hit,i)=>hit&&i%n===k).length)
+  &&Array.isArray(g.jokers)&&g.jokers.length===n&&g.jokers.every(x=>typeof x==='boolean')
+  &&(g.level===undefined||[0,1,2,3].includes(g.level))
+  &&(g.order===undefined||Array.isArray(g.order)&&g.order.length===3&&[1,2,3].every(x=>g.order.includes(x)))
+  &&(g.offset===undefined||Number.isInteger(g.offset)&&g.offset>=0&&g.offset<12)
+  &&(g.seats===undefined||Number.isInteger(g.seats)&&g.seats>=2&&g.seats<=12)
+  &&(g.legacy===undefined||Number.isInteger(g.legacy)&&g.legacy>=0&&g.legacy<=g.turn)
+  &&(g.archived===undefined||typeof g.archived==='boolean')
+  &&[0,30,60,90].includes(g.seconds)&&['result','pass','hidden'].includes(r.view)
+  &&(r.view==='result')===(g.turn===n*g.rounds)
+}
+async function importData(){
  try{
-  const old=JSON.parse(sessionStorage.getItem('krach.free.v1'))
-  if(state.used.length===0){
-   const played=new Set()
-   const remaining=old&&Array.isArray(old.deck)&&old.deck.length>0&&old.deck.length<=450&&old.deck.every(w=>typeof w==='string')&&['pass','hidden'].includes(old.view)
-   if(remaining&&old.size===450&&old.deck.some(w=>words.includes(w))){
-    const available=new Set(old.deck)
-    for(const id of legacyIds)if(valid(id)&&!available.has(words[id]))played.add(id)
-   }
+ const f=by('file').files[0];if(!f||f.size>500000)throw Error()
+ const {version,pref:p,resume:saved}=JSON.parse(await f.text())
+ // Backups of the retired single-group mode still contain usable cards and statistics.
+ const r=saved?.game?.coop?null:saved
+ const size=1500+p.own.length
+ const list=a=>Array.isArray(a)&&a.length<=size&&a.every(i=>Number.isInteger(i)&&i>=0&&i<size)
+ if(p.seats!==undefined&&(!Number.isInteger(p.seats)||p.seats<2||p.seats>12))throw Error()
+ if(![12,13].includes(version)||!Array.isArray(p.own)||p.own.length>500||!p.own.every(x=>typeof x==='string'&&x.length<=58)||![p.stars,p.muted].every(list)||!Array.isArray(p.rounds)||!p.rounds.every(x=>typeof x==='string')||!Array.isArray(p.days)||!p.days.every(Number.isFinite)||![p.matches,p.hits,p.turns,p.category,p.level].every(x=>Number.isSafeInteger(x)&&x>=0)||p.hits>p.turns||p.category>8||p.level>3||![0,30,60,90].includes(p.seconds)||r&&!validResume(r))throw Error()
+ if(p.rounds.length>5||p.days.length>12)throw Error()
+ if(!confirm('Diese Sicherung ersetzt den Spielstand, die Statistik und alle eigenen Karten auf diesem Gerät. Fortfahren?'))return
+ pref=preferences(p);extend()
+ resume=scoreOnly(r);savePref();write(backupKey,resume);goHome(true)
+ }catch{if(by('warning'))by('warning').textContent='Diese Datei ist keine gültige Krach-Sicherung.'}
+}
+let remote=null,pollTimer,remoteBusy=false,epoch=0,revealed=false,endSeen=0
+function renderCode(url){
+ const q=new QRCode(0,0)
+ q.addData(url);q.make()
+ const n=q.getModuleCount()
+ let path=''
+ for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(q.isDark(y,x))path+='M'+x+' '+y+'h1v1h-1z'
+ return '<svg class="qr" role="img" aria-label="QR-Code zum Beitreten" viewBox="-4 -4 '+(n+8)+' '+(n+8)+'"><path d="'+path+'"/></svg>'
+}
+function roomLink(id){return location.origin+location.pathname+'#raum='+id}
+const recentRoomKey='krach.room.last'
+function recentRoom(){
+ try{
+  const id=sessionStorage.getItem(recentRoomKey)
+  return id&&sessionStorage.getItem('krach.room.'+id)?id:null
+ }catch{return null}
+}
+function roomIntro(id){
+ // A static copy has no room server. Open the hosted lobby before creating a room.
+ if(!id&&(location.protocol==='file:'||location.hostname?.endsWith('.github.io'))){
+  location.assign('https://krach-solo-8k3p.tealbroom64.chatgpt.site/#mehrere-handys')
+  return
+ }
+ mode='room';remote=null;revealed=false
+ const ready=eligible().filter(i=>i<1500).length>=10
+ display('<strong>2 bis 8 Handys · Internet nötig</strong><h2>'+(id?'Mitspielen?':'Mehrere Handys')+'</h2><p>Ein Raum, zehn Karten. Wer dran ist, macht vor. Alle anderen raten.</p><p class="badge">'+(id?'Du bist eingeladen.':ready?'Nur Standardkarten':'Blende mindestens zehn Standardkarten ein.')+'</p><small>Wer den Link hat, kann vor Spielbeginn beitreten. Spielernummern und Spielstand sind zwei Stunden abrufbar. Die Spielleitung kann den Raum vorher schließen.</small><div id="net" role="status"></div>',(!id&&recentRoom()?action('netReturn','Zurück in den Raum','mint'):'')+(id?action('netJoin','Beitreten'):ready?action('netCreate','Raum erstellen'):action('own','Meine Karten'))+back())
+}
+function clearRoom(){
+ clearTimeout(pollTimer);epoch++;queued=null;remote=null;remoteBusy=false;revealed=false
+ if(location.hash.startsWith('#raum='))history.replaceState(null,'',location.pathname+location.search)
+}
+function roomScreen(){
+ const r=remote,host=r.me===0,myTurn=r.active===r.me
+ mode='room'
+ let html='<strong>Du bist Nr. '+(r.me+1)+' · '+r.count+' dabei</strong>',buttons=''
+ if(r.phase==='lobby'){
+  html+='<h2>'+(host?'Einladen':'Du bist dabei!')+'</h2>'
+  html+='<div class="seats" aria-hidden="true">'+Array.from({length:8},(_,i)=>'<span class="'+(i<r.count?'joined':'')+'">'+(i+1)+'</span>').join('')+'</div>'
+  if(host){
+   html+=(r.count<8?renderCode(roomLink(r.id)):'')+'<p>'+(r.count===8?'Alle Plätze belegt.':r.count===1?'QR-Code scannen oder Link öffnen. Ab zwei Handys geht’s los.':'Alle da? Nach dem Start ist der Raum geschlossen.')+'</p>'
+   if(r.count<8)html+='<input id="invite" readonly hidden aria-label="Einladungslink zum Kopieren" value="'+safeName(roomLink(r.id))+'">'
+   buttons=(r.count>=2?action('netStart','Starten'):'')+(r.count<8?action('netShare','Link teilen','skip'):'')
+  }else html+='<p>Nr. 1 startet das Spiel. Lass diese Seite geöffnet.</p>'
+ }else if(r.phase==='done'){
+  html+=award(r.log)+'<h2>'+r.log.filter(Boolean).length+' von 10</h2>'+dots(r.log,10)
+  if(host&&eligible().filter(i=>i<1500).length>=10){
+   html+='<p>Alle bleiben im Raum. Zehn frisch gemischte Karten.</p>'
+   buttons=action('netAgain','Revanche')
+  }else html+='<p>'+(host?'Für die Revanche braucht ihr zehn Standardkarten.':'Bleib für die Revanche hier. Nr. 1 startet.')+'</p>'
+ }else{
+  html+='<p>Karte '+(r.log.length+1)+' von 10 · '+r.log.filter(Boolean).length+' Treffer</p>'
+  if(myTurn){
+   html+=revealed?'<article><strong>Nur für dich</strong><h2>'+safeName(words[r.card])+'</h2></article>'+actingTip(r.card):'<h2>Du bist dran!</h2><p>Halte deinen Bildschirm verdeckt.</p>'
+   buttons=revealed?action('netHit','Erraten · +1')+action('netMiss','Passen','skip'):action('netReveal','Karte aufdecken')
+  }else{
+   html+='<h2>Nr. '+(r.active+1)+' ist dran</h2>'+dots(r.log,10)+'<p>Hör zu und rate mit!</p>'
+   if(host)buttons=minor('netSkip','Zug überspringen')
+  }
+ }
+ display(html+'<div role="status" id="net"></div>',buttons+minor(host?'netClose':'home',host?'Raum schließen':'Zurück zum Menü'))
+}
+function schedule(){
+ clearTimeout(pollTimer)
+ if(!remote||document.hidden)return
+ const interval=remote.phase==='done'&&Date.now()-endSeen>60000?10000:1800
+ pollTimer=setTimeout(()=>contact('poll'),interval)
+}
+let queued=null
+async function contact(op){
+ if(remoteBusy||mode!=='room'||(op==='poll'&&(!remote||document.hidden)))return
+ remoteBusy=true;clearTimeout(pollTimer)
+ const turn=epoch
+ try{
+  let id=remote?.id||location.hash.slice(6),token=remote?.token
+  if(op==='join'){
+   try{token=sessionStorage.getItem('krach.room.'+id)}catch{storageError=true}
+   token||=crypto.randomUUID().replaceAll('-','')
+   try{sessionStorage.setItem('krach.room.'+id,token)}catch{storageError=true}
+  }
+  const input={id,token,op,rev:remote?.rev}
+  if(op==='create'||op==='again')input.pool=roomDeck()
+  const pendingText={create:'Raum wird erstellt …',join:'Verbinde …',again:'Karten werden gemischt …'}
+  if(pendingText[op]&&by('net'))by('net').textContent=pendingText[op]
+  const res=await fetch('/api/room',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(input),signal:AbortSignal.timeout(9000)})
+  const data=await res.json()
+  if(turn!==epoch)return
+  if(res.status===404||data.closed){
    try{
-    const previous=JSON.parse(localStorage.getItem('krach.firstCards.v1'))
-    if(Array.isArray(previous))for(const word of previous){
-     const id=words.indexOf(word)
-     if(valid(id))played.add(id)
-    }
+    if(recentRoom()===id)sessionStorage.removeItem(recentRoomKey)
+    sessionStorage.removeItem('krach.room.'+id)
    }catch{}
-   if(remaining&&old.view==='hidden')current=words.indexOf(old.deck[0])
-   if(valid(current))played.add(current)
-   if(played.size){
-    state.used=[...played]
-    state.first=state.used[0]
-    state.recent=state.used.slice(-12)
-    persist()
-   }
-   if(valid(current))return draw('hidden')
-   if(remaining&&state.used.length){current=state.used[state.used.length-1];return draw('pass')}
+   clearRoom();mode='room';display('<h2>Raum beendet</h2>',back());return}
+  if(!res.ok)throw Error(data.error||'Bitte nochmals versuchen.')
+  if(op==='create'||op==='join'){
+   try{
+    sessionStorage.setItem('krach.room.'+data.id,data.token||token)
+    sessionStorage.setItem(recentRoomKey,data.id)
+   }catch{storageError=true}
+   history.replaceState(null,'','#raum='+data.id)
   }
- }catch{}
- finally{try{sessionStorage.removeItem('krach.free.v1')}catch{}}
- goHome()
+  if(!remote||remote.rev!==data.rev){
+   if(data.phase==='done')endSeen=Date.now()
+   remote={...data,token:data.token||token};revealed=false;roomScreen()
+  }else if(by('net')&&by('net').textContent!=='Link kopiert.'){
+   by('net').textContent=by('invite')?.hidden===false?'Kopiere den markierten Link.':''
+  }
+ }catch(e){
+  if(turn===epoch&&by('net'))by('net').textContent=(e.name==='Error'?e.message:'Verbindung unterbrochen.')+(remote?' Verbindung wird erneut geprüft.':'')
+ }finally{if(turn===epoch){
+   remoteBusy=false
+   const pending=queued;queued=null
+   if(pending&&remote&&remote.rev===pending.rev&&pending.epoch===epoch)contact(pending.op)
+   else schedule()
+  }}
+}
+async function onlineAction(id){
+ if(id==='netReturn'){
+  const last=recentRoom()
+  if(!last||remoteBusy)return
+  history.replaceState(null,'','#raum='+last)
+  roomIntro(last)
+  return contact('join')
+ }
+ if(id==='netReveal'){revealed=true;return roomScreen()}
+ if(id==='netShare'){
+  const url=roomLink(remote.id),turn=epoch
+  if(navigator.share){
+   try{return await navigator.share({title:'Krach!',url})}
+   catch(e){if(e.name==='AbortError')return}
+  }
+  try{
+   await navigator.clipboard.writeText(url)
+   if(turn===epoch&&by('net')&&remote?.phase==='lobby')by('net').textContent='Link kopiert.'
+  }catch{
+   const field=by('invite')
+   if(turn===epoch&&field){
+    field.hidden=false;field.focus();field.select()
+    by('net').textContent='Kopiere den markierten Link.'
+   }
+  }
+  return
+ }
+ if(id==='netClose'&&!confirm('Raum für alle schließen?'))return
+ if(id==='netSkip'&&!confirm('Diesen Zug ohne Punkt beenden?'))return
+ if(remoteBusy){if(remote&&!queued)queued={op:id.slice(3).toLowerCase(),rev:remote.rev,epoch};return}
+ return contact(id.slice(3).toLowerCase())
+}
+function invitation(){
+ if(location.hash==='#mehrere-handys'){
+  history.replaceState(null,'',location.pathname+location.search)
+  roomIntro()
+  return true
+ }
+ const id=(location.hash||'').match(/^#raum=([a-f0-9]{32})$/)?.[1]
+ if(!id)return false
+ roomIntro(id)
+ try{if(sessionStorage.getItem('krach.room.'+id))contact('join')}catch{}
+ return true
+}
+
+let lock=null,locking=false
+const seats=()=>select('seats','Personen',pairs([2,3,4,5,6,7,8,9,10,11,12]),Number(pref.seats)||2)
+function person(g){
+ const n=g.seats||2
+ return 'Nr. '+(1+((g.offset||0)+Math.floor(g.turn/g.labels.length))%n)
+}
+function award(log){
+ let streak=0,best=0
+ for(const x of log){streak=x?streak+1:0;best=Math.max(best,streak)}
+ const title=best===log.length&&best?'Perfekte Runde':best>=5?'Geräuschprofis':best>=3?'Trefferserie':best?'Gutes Gehör':'Mut zum Krach'
+ return '<div class="prize"><span aria-hidden="true">🏆</span><strong>'+title+'</strong>'+(best?'<small>'+best+' in Folge</small>':'')+'</div>'
+}
+async function stayAwake(){
+ if(typeof navigator==='undefined'||!navigator.wakeLock)return
+ const needed=()=>!document.hidden&&(['open','pass'].includes(mode)||mode==='room'&&remote&&remote.phase!=='done')
+ if(!needed()){if(lock){lock.release().catch(()=>{});lock=null}return}
+ if(lock||locking)return
+ locking=true
+ try{
+  const handle=await navigator.wakeLock.request('screen')
+  if(!needed())await handle.release()
+  else{lock=handle;handle.addEventListener('release',()=>{if(lock===handle)lock=null})}
+ }catch{}finally{locking=false}
+}
+function guide(step){
+ mode='guide'
+ const slides=[
+ ['Handy zu dir','Nur du darfst die Karte sehen.',art,'Übung aufdecken'],
+ ['Mach Krach!','Keine Wörter, keine Gesten. Die anderen raten.','<article><strong>Übung</strong><h2>Fahrradklingel</h2></article>','Erraten · weiter'],
+ ['Handy weitergeben','Die nächste Person deckt selbst auf.','<div class="prize" aria-hidden="true">✓</div>','Los geht’s']]
+ const [title,copy,graphic,cta]=slides[step]
+ display('<strong>So geht’s · '+(step+1)+' / 3</strong>'+graphic+'<h2>'+title+'</h2><p>'+copy+'</p>',action('guide'+(step+1),cta)+(step<2?minor('guide3','Überspringen'):''))
+}
+async function sendPack(){
+ const cards=pref.own.filter((_,i)=>!pref.muted.includes(1500+i))
+ if(!cards.length){by('warning').textContent='Füge zuerst eigene Karten hinzu.';return}
+ const file=new File([JSON.stringify({krach:1,cards})],'Krach-Karten.json',{type:'application/json'})
+ try{
+  if(navigator.canShare?.({files:[file]}))return await navigator.share({files:[file],title:'Krach! Kartenpaket'})
+ }catch(e){if(e.name==='AbortError')return}
+ const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=file.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+ by('warning').textContent='Paket heruntergeladen. Du kannst die Datei jetzt verschicken.'
+}
+async function loadPack(){
+ try{
+  const f=by('pack').files[0];if(!f||f.size>300000)throw Error()
+  const data=JSON.parse(await f.text())
+  if(data.krach!==1||!Array.isArray(data.cards)||data.cards.length>500||!data.cards.every(w=>typeof w==='string'&&w.trim()&&w.length<=58))throw Error()
+  const known=new Set(words.filter((_,i)=>inDeck(i)).map(cardKey))
+  const fresh=data.cards.map(w=>w.trim()).filter(w=>{const k=cardKey(w);if(!k||known.has(k))return false;known.add(k);return true})
+  if(!fresh.length){by('warning').textContent='Keine neuen Karten gefunden.';return}
+  if(fresh.length+pref.own.length>500){by('warning').textContent='Zu viele Karten. Es passen insgesamt 500 eigene Begriffe.';return}
+  if(mode!=='own'||!confirm(fresh.length+' neue Karten hinzufügen? Beispiel: '+fresh.slice(0,3).join(' · ')))return
+  pref.own.push(...fresh);extend();savePref();shelf=0;collection();by('warning').textContent=fresh.length+' Karten hinzugefügt.'
+ }catch{if(by('warning'))by('warning').textContent='Bitte wähle ein Krach-Kartenpaket.'}
+}
+
+function init(){
+ // Remove legacy histories before any route, including QR invitations.
+ for(const key of ['krach.firstCards.v1','krach.history.1500.v1','krach.room.history.v1']){
+  try{localStorage.removeItem(key)}catch{storageError=true}
+ }
+ let data
+ try{
+  sessionStorage.removeItem('krach.free.v1')
+  const raw=sessionStorage.getItem(sessionKey)
+  sessionStorage.removeItem(sessionKey)
+  data=JSON.parse(raw)
+ }catch{storageError=true}
+ if(resume){
+  resume=validResume(resume)?scoreOnly(resume):null
+  write(backupKey,resume)
+ }
+ if(data?.useResume)data=resume
+ if(data?.game&&!data.game.log&&Array.isArray(data.game.scores)
+    &&[2,3,4].includes(data.game.scores.length)&&Number.isInteger(data.game.turn)&&data.game.turn>=0&&data.game.turn<=28
+    &&(!data.game.labels||Array.isArray(data.game.labels))){
+  const g=data.game
+  g.labels=g.labels||defaults.slice(0,g.scores.length)
+  g.jokers=g.labels.map(()=>true);g.seconds=0
+  const remaining=g.scores.slice()
+  g.log=Array.from({length:g.turn},(_,i)=>remaining[i%g.labels.length]-->0)
+  g.legacy=g.turn
+ }
+ if(invitation())return
+ if(validResume(data))return restore(scoreOnly(data))
+ goHome(true)
 }
 init()
 </script></html>
